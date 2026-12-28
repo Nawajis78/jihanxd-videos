@@ -91,16 +91,39 @@ def track(t0,t1,src,level=.15,fi=.01,fo=.03):
     x=TRK[int(src*SR):int(src*SR)+int((t1-t0)*SR)].copy();x*=level/np.sqrt((x**2).mean());n=len(x)
     a,b=int(fi*SR),int(fo*SR);x[:a]*=np.linspace(0,1,a)[:,None];x[-b:]*=np.linspace(1,0,b)[:,None]
     i=int(t0*SR);x=x[:N-i];trk[i:i+len(x)]+=x
-S0=at('stop')-.2;BK=L['back']['e']+.05
-track(0,at('friend')-.15,DROP,.17,.002,.12)
-track(at('friend')-.1,at('stole')-.12,QUIET,.06,.5,.05)
-track(at('stole')-.1,S0,BEATS,.14,.005,.02)
-track(at('blind')-.1,BK-.02,DROP-(BK-at('blind')+.08),.07,.8,.02)
-track(BK,T,DROP,.20,.002,.02)
-put(mus,boom(1.6,.9),0,.6,0,.2);put(mus,boom(1.6,.9),at('hook',5)-.06,.6,0,.3)
-put(mus,riser(1.6,200,9000),S0-1.6,.4,0,.3);put(mus,boom(2.6,1),S0,.95,0,.5)
-put(mus,riser(2.0,120,9000),BK-2.0,.36,0,.3);put(mus,boom(3.4,1.1),BK,1.0,0,.4)
-for k in range(3):put(mus,taiko(1.1,46),at('back',k),1.0,0,.5)
+# ---------- soft piano and strings for the emotional scenes (our own) ----------
+def pno(t0,t1,g=.5,prog=((57,60,64,69),(53,57,60,65),(48,55,60,64),(55,59,62,67)),beat=.44,mel=True,st=.13,seed=2):
+    r=np.random.RandomState(seed);t=t0;k=0;bar=beat*8;M=(76,74,72,71,72,69,67,69,72,74,76,79,76,74,72,71)
+    while t<t1-.15:
+        c=prog[(k//8)%len(prog)];j=k%8
+        if j==0:
+            d=min(bar,t1-t);put(mus,piano(c[0]-12,min(3.4,d+.6)),t,g*.8,-.2,.5)
+            for a in c[1:]:put(mus,strings(a,d+.1,1500,.5,.5),t,st*g*2,0,.6)
+        n=c[(0,1,2,3,2,1,2,1)[j]];put(mus,piano(n,1.9),t+r.uniform(0,.012),g*(.42+.12*r.rand()),-.25+.1*j,.6)
+        if mel and j in(0,3,6):put(mus,piano(M[(k//3)%16],2.4),t,g*(.75+.15*r.rand()),.15,.8)
+        k+=1;t+=beat
+def heart(t0,t1,p=.8,g=.6):
+    q=t0
+    while q<t1-.3:put(mus,kick(.9,42,.28),q,g);put(mus,kick(.6,42,.28),q+.2,g*.8);q+=p
+def wind(d):n=filt(rs.randn(int(d*SR)),[250,900],'bp');t=tt(d);return n*(.6+.4*np.sin(2*np.pi*.23*t+1))*env(d,.6,.6)
+def sob(d=.5,f=330,s=1):return voice_ah(d,f,s)*np.interp(tt(d),[0,.1,.2,.3,d],[0,1,.35,.8,0])
+def tickc():t=tt(.06);return np.sin(2*np.pi*1900*t)*np.exp(-t*110)*.5
+at=lambda i,w=0:L[i]['words'][w]['t'];end=lambda i:L[i]['e']
+track(0,at('mine')-.14,DROP,.15,.002,.12);put(mus,boom(1.4,.8),0,.5,0,.2)
+pno(at('mine')-.1,at('rock')-.15,.52,seed=1)
+track(at('rock')-.1,at('sick')-.15,BEATS,.12,.004,.03)
+pno(at('sick')-.05,at('lie',2)+.75,.46,beat=.52,seed=3)
+pno(at('gone')-.2,at('final')-.35,.50,prog=((57,60,64,69),(52,55,59,64),(53,57,60,65),(52,56,59,64)),beat=.58,seed=5)
+track(at('final')-.18,at('jump')-.05,BEATS+4.38,.15,.01,.03);put(mus,boom(1.4,.8),at('final')-.16,.6,0,.3)
+D0=at('sky')-.35;Q0=end('jump')+.5
+track(Q0,D0-.05,DROP-(D0-.05-Q0),.055,.8,.02);heart(at('moved')-.1,at('eye',8)-.2)
+put(mus,riser(1.0,200,8000),at('eye',8)-1.05,.3,0,.3);put(mus,boom(2.4,1),at('eye',8)-.03,.9,0,.5)
+put(mus,riser(1.3,150,9000),D0-1.3,.3,0,.3);put(mus,boom(3,1.1),D0,.9,0,.4)
+MI=at('milo')-.12;track(D0,MI,DROP,.17,.002,.05)
+put(mus,boom(2.8,1.1),MI,1.0,0,.7)
+q=at('name')-.35
+for n,o in((69,0),(72,.5),(76,1.0)):put(mus,piano(n,2.6),q+o,.5,0,.9)
+put(mus,boom(1.2,1),T-.62,.9,0,.2)
 
 # ---------- SFX ----------
 def foot(g=1):t=tt(.12);return (filt(rs.randn(len(t)),900)*np.exp(-t*45)*2+np.sin(2*np.pi*95*t)*np.exp(-t*40))*g*.5
@@ -112,23 +135,27 @@ def crack(d=.35,g=1):
 def splat(d=.6):t=tt(d);x=filt(rs.randn(len(t)),1300)*np.exp(-t*13)*2.4;b_=sum(np.where(t>q,np.sin(2*np.pi*(180+500*(t-q)*6)*(t-q))*np.exp(-np.clip(t-q,0,9)*38),0) for q in(.03,.09,.16,.22,.3));return x+b_*.5+np.sin(2*np.pi*70*t)*np.exp(-t*16)
 def spark(d=.9):t=tt(d);return sum(np.sin(2*np.pi*f*t+i)*np.exp(-t*(3+i*.6)) for i,f in enumerate((740,1108,1480,2217,2960)))*.16
 def flame(d):t=tt(d);n=filt(rs.randn(len(t)),[90,900],'bp')*2.2+filt(rs.randn(len(t)),[900,5000],'bp')*.5;return n*(.75+.25*filt(rs.randn(len(t)),14)*12)*env(d,.12,.35)
-put(fx,spark(1.0),.05,.4,0,.6);put(fx,crack(.4),0,.45,0,.2)
-def tick(d=.05):t=tt(d);return np.sin(2*np.pi*2200*t)*np.exp(-t*120)*.5
-put(fx,roar(1.4,36,1,.62),at('want')+.3,.22,0,.5);put(fx,spark(.8),at('friend')+.1,.35,.1,.6)
-put(fx,roar(2.2,32,1,.55),at('nobody')+.5,.16,0,.6)
-for k in range(8):put(fx,foot(),at('stole')-.05+k*.24,.34,.12*(-1)**k,.15)
-put(fx,spark(.7),at('obey')-.05,.35,.2,.5);put(fx,roar(.8,66,1),at('obey',4)+.1,.26,-.2,.3)
-put2(crowd(1.5,False,26,1.1),at('ran')-.1,.22,.25)
-for k in range(9):put(fx,foot(1.2),at('ran')+k*.15,.34,.4*(-1)**k,.15)
-put(fx,roar(1.7,40,1,.68),at('hand')-.1,.4,0,.5);put(fx,flame(1.5),at('hand')+.1,.25,0,.3)
-put(fx,spark(1.2),at('knew')+.3,.32,0,.7);put(fx,crack(.3),at('warm')+1.9,.2,.1,.3)
-put(fx,roar(1.6,42,1.1,.72),BK-.15,.8,0,.45)
-put(fx,foot(1.5),at('just')-.05,.5,0,.2);put2(crowd(1.2,False,22),at('job')-.05,.14,.2)
-def squeak(f,d=.13):t=tt(d);return np.sin(2*np.pi*np.cumsum(f*(1+.35*t/d))/SR)*env(d,.02,.05)*.4
-for k in range(9):put(fx,squeak(1500 if k%2 else 1250),at('polish')+k*.21,.22,.2,.1)
-put2(crowd(1.7,True,22),at('polish')+.3,.22,.2)
-for k in range(5):put(fx,roar(.22,95,.7,1.2),at('dragon')+.25+k*.26,.24,.2,.2)
-put2(crowd(1.2,True,18),at('spot')+.75,.22,.2);put2(crowd(T-at('loop')+.3,False,22),at('loop')-.3,.13,.2)
+put(fx,crack(.5),0,.6,0,.2);put(fx,roar(1.3,62,1),.2,.38,0,.35);put2(crowd(1.9,False,g=.9),0,.13,.2)
+put(fx,roar(.6,118,1,1.25),at('hook',5)+.1,.22,.3,.3);put(fx,sob(.5,300,2),end('mine')+.02,.10,0,.4)
+put(fx,wind(at('year')-at('lost')+.4),at('lost')-.2,.16,0,.3)
+for k in range(3):put(fx,foot(),at('lost',4)-.3+k*.28,.3,-.3,.2)
+put(fx,spark(.8),at('lost',9),.22,0,.6)
+put(fx,flame(2.2),at('year')-.1,.10,-.5,.2)
+put2(crowd(at('luna')-at('rock',4)+.1,True,26),at('rock',4),.30,.2);put(fx,roar(.8,66,1),at('rock')+.9,.18,.3,.3)
+put(fx,foot(1.6),at('luna')-.05,.6,0,.2)
+put(fx,flame(5),at('sick')-.1,.08,-.6,.2)
+for k in range(10):put(fx,tickc(),at('sick')+k*1.0,.09,.5,.4)
+put(fx,sob(.45,290,4),end('lie')+.12,.15,0,.4);put(fx,sob(.4,310,5),end('lie')+.6,.11,0,.4)
+put(fx,wind(at('final')-at('gone')+.2),at('gone')-.3,.26,0,.4)
+for k in range(4):put(fx,sob(.42,290+12*k,6+k),at('left')+.35+k*.62,.09,0,.45)
+for k in range(4):put(fx,foot(),at('final')+.05+k*.37,.35,.1*(-1)**k,.2)
+put(fx,roar(.9,60,1,.95),at('final')+.6,.36,0,.35);put2(crowd(2.4,False,24),at('final')-.1,.14,.2)
+put(fx,roar(.8,66,1),at('burn')+.2,.32,-.2,.3);put(fx,flame(1.7),at('jump')+.05,.66,-.1,.25);put(fx,foot(1.6),at('jump')+.05,.6,0,.2)
+put(fx,crack(.35),at('moved',3)-.05,.6,.1,.4);put(fx,crack(.4),at('moved',4),.6,.1,.4)
+put(fx,crack(.5),at('eye',8)-.05,.7,0,.4);put(fx,spark(1.2),at('eye',8),.45,0,.7)
+put(fx,roar(2.6,34,1,.62),D0+.3,.42,0,.5)
+for s_ in(-1,1):put(fx,boom(1.3,.8),at('sky',4)+.1*(s_>0),.5,.4*s_,.3)
+put(fx,roar(1.4,30,1,.5),MI+.1,.16,0,.6);put(fx,sob(.4,300,12),at('name')-.3,.10,0,.4)
 W2=int(.4*SR)
 
 # reverb
@@ -137,7 +164,7 @@ rev=np.stack([fftconvolve(wet[:,c],ir[:,c])[:N] for c in(0,1)],1);rev=np.stack([
 v,_=sf.read('audio/voice.wav');v=np.pad(v,(0,N-len(v)))
 v=v+.35*filt(v,3200,'hp')
 # low octave double on the power lines
-for a in('back',):
+for a in():
     i,j=int(L[a]['t']*SR),int(L[a]['e']*SR);s=v[i:j];lo=resample_poly(s,3,2)
     # overlap-add stretch back to the original length
     W=2400;out=np.zeros(len(s)+W);hop=W//2;w=np.hanning(W)

@@ -5,27 +5,31 @@ K=Kokoro('/home/claude/tts/kokoro-v1.0.onnx','/home/claude/tts/voices-v1.0.bin')
 # id, voice, speed, pitch, text, gap after
 H='am_adam';D='am_fenrir'
 P=1.15
-G='bm_george'
+# One fixed voice per character: (Kokoro voice, base pitch)
+G='bm_george'; NANA='bf_emma'; LU='af_heart'; KID1='am_puck'; KID2='af_jessica'
 L=[
-('hook',H,1.04,P,"The rock I hatched was a giant's eye.",.12),
-('want',H,1.04,P,"And the giant only wanted one thing.",.2),
-('friend',H,1.0,P,"A friend.",.3,'soft'),
-('nobody',H,1.06,P,"Nobody had talked to him in a thousand years.",.25,'sad'),
-('stole',H,1.06,P,"But that night, Drake stole his eye.",.12),
-('obey',D,1.04,1.04,"Now he obeys me! Crush him!",.2,'angry'),
-('ran',H,1.04,P,"Everyone ran. I couldn't move.",.15,'scared'),
-('hand',H,1.05,P,"The giant's hand came down on me.",.3,'scared'),
-('stop',H,.98,P,"And it stopped.",.4),
-('blind',H,1.0,P,"He couldn't see me.",.12,'soft'),
-('knew',H,1.0,P,"But he knew my hands.",.15,'soft'),
-('warm',H,1.02,P,"The ones that kept him warm, every single night.",.25,'sad'),
-('back',G,.95,.80,"Give. It. Back.",.7,'epic'),
-('just',D,1.1,1.12,"Wait! It was just a rock!",.2,'scared'),
-('job',H,1.04,P,"So the giant gave Drake a new job.",.12),
-('polish',H,1.04,P,"Polishing that eye. Every single day.",.2),
-('dragon',H,1.04,P,"Even his own dragon laughs.",.2),
-('spot',H,.97,1.12,"You missed a spot, loser.",.4),
-('loop',H,1.04,P,"Because in this world...",.1),
+('hook',H,1.04,P,"My egg was a giant's eye. And he knew my name.",.3),
+('how',H,1.02,P,"How do you know me?",.3,'scared'),
+('heard',G,1.16,.78,"I heard you. Every night, when you cried.",.4,'soft'),
+('nana',H,1.02,P,"Then you heard her too. My grandma.",.35,'cry'),
+('snow',G,1.16,.78,"She found me in the snow. She said, someone will love you.",.4,'soft'),
+('mine',D,1.06,1.02,"Out of my way, Rock Boy! That power is mine!",.15,'angry'),
+('stole',H,1.08,P,"Drake ripped out the eye, and the giant went blind.",.15),
+('fall',H,1.06,P,"He was falling. Right onto the whole school.",.12,'scared'),
+('run',LU,1.08,1.05,"Milo! Run!",.15,'shout'),
+('ran',H,1.04,P,"Everyone ran away. I ran to him.",.25),
+('here',H,1.04,P,"I'm here! Follow my voice! I won't leave you!",.4,'shout'),
+('stop',H,1.1,P,"His hand stopped, one inch above me.",.45,'whisper'),
+('warm',G,1.05,.78,"Warm hands. It is you.",.55,'soft'),
+('dragon',H,1.02,P,"Then Drake's own dragon took the eye, and brought it back to me.",.2),
+('traitor',D,1.08,1.05,"What are you doing? You're my dragon!",.2,'scared'),
+('never',H,1.0,P,"But in all those years, Drake never once hugged him.",.35,'sad'),
+('sorry',D,1.08,1.10,"Please don't crush me! I'm sorry!",.2,'cry'),
+('gift',H,1.1,P,"I won't. But you have to keep this warm. For a whole year.",.2,'soft'),
+('nice',LU,1.02,1.05,"Nice rock, Drake.",.35,'happy'),
+('msg',G,1.12,.78,"Milo. She left you one message.",.5,'soft'),
+('nmsg',NANA,1.02,.95,"I knew he would hatch, my boy. I am so proud of you.",.6,'whisper'),
+('end',H,1.12,P,"That night, Drake's rock moved.",.6,'whisper'),
 ]
 # Emotion presets: speed x, pitch x, gap after x, blend (voice, share), tremble, breath, loudness
 EMO={'':(1,1,1,None,0,0,1),
@@ -35,6 +39,8 @@ EMO={'':(1,1,1,None,0,0,1),
  'scared':(1.10,1.05,1.1,None,.020,.10,.95),
  'angry':(1.06,1.03,1.0,('am_onyx',.30),0,0,1.12),
  'epic':(.86,.93,1.5,('am_onyx',.35),0,.03,1.08),
+ 'shout':(1.0,1.07,1.1,('am_fenrir',.25),.004,.06,1.25),
+ 'whisper':(.86,.99,1.5,('af_nicole',.45),.006,.22,.80),
  'happy':(1.05,1.05,1.0,('am_puck',.35),0,0,1.0)}
 def voice_of(v,b):
     a=K.get_voice_style(v)

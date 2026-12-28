@@ -1,14 +1,15 @@
 <!doctype html><meta charset=utf8><style>@font-face{font-family:LG;src:url(lg.woff2)}body{margin:0;background:#000}</style><canvas id=c width=1080 height=1920></canvas>
 <script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script>window.PXS=(+new URLSearchParams(location.search).get('w')||1080)/1080</script>
 <script type=module>
 import {THREE,clamp,back} from './kit.js';import {buildWorld} from './world.js';import {makePost} from './post.js';import {makeShots} from './shots.js';
-const W=1080,H=1920;await document.fonts.load('100px LG','A0');const TL=await(await fetch('timing.json')).json();
+const K=window.PXS,W=Math.round(1080*K),H=Math.round(1920*K);document.getElementById('c').width=W;document.getElementById('c').height=H;await document.fonts.load('100px LG','A0');const TL=await(await fetch('timing.json')).json();
 const R=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,powerPreference:'high-performance'});R.setSize(W,H,false);R.outputColorSpace=THREE.LinearSRGBColorSpace;R.toneMapping=THREE.NoToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;R.autoClear=false;
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,W/H,.15,420);const world=buildWorld(scene);world.makeEnv(R);const post=makePost(R,W,H),sh=makeShots(world,TL,cam);
 const g=document.getElementById('c').getContext('2d');const words=TL.lines.flatMap(l=>l.words.map(w=>({...w,who:l.who})));
 words.forEach((w,i)=>{const n=words[i+1];w.end=n&&n.t-w.e<.5?n.t:w.e+.25});
-const hot=/^(BEAST|DRAGON|LION|WOLF|THIS|NEVER|ROCK|BOY|MUD|BATTLE|FIRE|OPENED|EYE|THOUSAND|YEARS|BOWED|LOSER|GIANT'S|GIANT|FRIEND|STOLE|CRUSH|STOPPED|HANDS|BACK|SPOT|RAN|NOBODY)$/;
-function cap(t){const w=words.find(w=>t>=w.t-.03&&t<w.end-.03);if(!w)return;const k=back((t-w.t+.03)/.13);const s=lerpS(k);let px=132;g.font=px+'px LG';const m=g.measureText(w.w).width;if(m>900)px=Math.floor(px*900/m);g.save();g.translate(W/2,sh.S.cap);g.scale(s,s);g.font=px+'px LG';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=30;g.strokeStyle='#17101c';g.shadowColor='rgba(0,0,0,.45)';g.shadowOffsetY=9;g.shadowBlur=10;g.strokeText(w.w,0,0);g.shadowColor='transparent';g.fillStyle=w.who[0]==='b'?'#ffd34d':w.who==='am_fenrir'?'#ff6a5a':hot.test(w.w)?'#ffd34d':'#fff';g.fillText(w.w,0,0);g.restore()}
+const hot=/^(BEAST|DRAGON|HEART|GRANDMA|EGG|WARM|YEAR|NEVER|ROCK|EMPTY|LEFT|BATTLE|FIRE|MOVED|EYE|SKY|HUGE|NAME|GIANT|GIANT'S|BLIND|FALLING|RAN|HIM|HANDS|HUGGED|STOPPED|INCH)$/;
+function cap(t){const w=words.find(w=>t>=w.t-.03&&t<w.end-.03);if(!w)return;const k=back((t-w.t+.03)/.13);const s=lerpS(k);let px=104;g.font=px+'px LG';const m=g.measureText(w.w).width;if(m>900)px=Math.floor(px*900/m);g.save();g.scale(K,K);g.translate(540,sh.S.cap);g.scale(s,s);g.font=px+'px LG';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=24;g.strokeStyle='#17101c';g.shadowColor='rgba(0,0,0,.45)';g.shadowOffsetY=9;g.shadowBlur=10;g.strokeText(w.w,0,0);g.shadowColor='transparent';g.fillStyle=({bm_george:'#c9a2ff',bf_emma:'#ffc9a3',am_fenrir:'#ff6a5a',af_heart:'#8fd0ff',am_puck:'#ffb04a',af_jessica:'#9af0b8'})[w.who]||null,g.fillStyle=({bm_george:'#c9a2ff',bf_emma:'#ffc9a3',am_fenrir:'#ff6a5a',af_heart:'#8fd0ff',am_puck:'#ffb04a',af_jessica:'#9af0b8'})[w.who]?g.fillStyle:hot.test(w.w)?'#ffd34d':'#fff';g.fillText(w.w,0,0);g.restore()}
 const lerpS=k=>.72+.28*k;
 window.T=TL.T;window.shots=()=>sh.shots.map(s=>[s.t,s.end]);
 window.draw=(t,q=.93,captions=true)=>{const i=sh.apply(t),S=sh.S;cam.near=.15;cam.updateProjectionMatrix();cam.updateMatrixWorld();

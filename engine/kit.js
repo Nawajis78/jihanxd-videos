@@ -22,19 +22,27 @@ export function drawFace(g,S,f){
     else if(f.eye==='happy'){g.strokeStyle=ink;g.lineWidth=11;g.beginPath();g.arc(0,12,20,Math.PI*1.1,Math.PI*1.9);g.stroke()}
     else if(f.eye==='tight'){g.strokeStyle=ink;g.lineWidth=11;g.beginPath();g.moveTo(-s*-18,-12);g.lineTo(-s*16,2);g.lineTo(s*18,16);g.stroke()}
     else if(f.eye==='closed'||f.blink){g.strokeStyle=ink;g.lineWidth=9;g.beginPath();g.moveTo(-19,4);g.quadraticCurveTo(0,13,19,4);g.stroke()}
-    else{const w=f.eye==='wide'?25:21,h=f.eye==='wide'?33:f.eye==='half'?17:28,lx=(f.look||0)*6,ly=(f.lookY||0)*6;
+    else{const w=f.eye==='wide'?25:f.eye==='tiny'?28:21,h=f.eye==='wide'?33:f.eye==='tiny'?34:f.eye==='half'?17:28,lx=(f.look||0)*6,ly=(f.lookY||0)*6;
       g.fillStyle='#fff';g.beginPath();g.ellipse(0,0,w+4,h+4,0,0,7);g.fill();
-      g.save();g.clip();g.fillStyle=f.iris||'#4b3423';const ir=f.eye==='wide'?13:18;g.beginPath();g.ellipse(lx,ly+2,ir,ir*1.25,0,0,7);g.fill();
-      g.fillStyle=ink;g.beginPath();g.ellipse(lx,ly+2,ir*.6,ir*.85,0,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(lx+6,ly-7,5.5,0,7);g.fill();g.beginPath();g.arc(lx-6,ly+9,2.8,0,7);g.fill();g.restore();
+      g.save();g.clip();g.fillStyle=f.iris||'#4b3423';const ir=f.eye==='tiny'?7:f.eye==='wide'?13:18;g.beginPath();g.ellipse(lx,ly+2,ir,ir*1.25,0,0,7);g.fill();
+      g.fillStyle=ink;g.beginPath();g.ellipse(lx,ly+2,ir*.6,ir*.85,0,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(lx+6,ly-7,5.5,0,7);g.fill();g.beginPath();g.arc(lx-6,ly+9,2.8,0,7);g.fill();if(f.water){g.fillStyle='rgba(120,205,255,'+.62*f.water+')';g.beginPath();g.ellipse(0,h+6,w+8,h*.72,0,0,7);g.fill();g.fillStyle='rgba(255,255,255,.95)';g.beginPath();g.ellipse(lx-7,ly+12,6,4.5,0,0,7);g.fill();g.beginPath();g.arc(lx+9,ly+8,3.4,0,7);g.fill()}g.restore();
       g.strokeStyle=ink;g.lineWidth=8;g.beginPath();g.ellipse(0,0,w+4,h+4,0,Math.PI*1.08,Math.PI*1.92);g.stroke();
       if(f.eye==='half'){g.lineWidth=9;g.beginPath();g.moveTo(-w-4,-9);g.lineTo(w+4,-9);g.stroke()}}
     if(f.tear){g.fillStyle='#8fdcff';g.beginPath();g.ellipse(s*4,36+f.tear*34,7,11,0,0,7);g.fill()}
+    if(f.stream){const L=78*Math.min(1,f.stream);g.fillStyle='rgba(150,218,255,.86)';g.strokeStyle='rgba(60,140,205,.75)';g.lineWidth=2.5;g.beginPath();g.moveTo(s*2-7,26);g.bezierCurveTo(s*2-9,26+L*.5,s*9-9,26+L*.6,s*9-9,26+L);g.arc(s*9,26+L,9,Math.PI,0,true);g.bezierCurveTo(s*9+9,26+L*.6,s*2+9,26+L*.5,s*2+7,26);g.closePath();g.fill();g.stroke();g.fillStyle='rgba(255,255,255,.9)';g.beginPath();g.ellipse(s*9-3,24+L,2.5,4,0,0,7);g.fill()}
+    if(f.bags){g.strokeStyle='rgba(70,30,45,'+.55*f.bags+')';g.lineWidth=4.5;for(const q of[0,1]){g.beginPath();g.moveTo(-20+q*4,36+q*9);g.quadraticCurveTo(0,47+q*9,20-q*4,36+q*9);g.stroke()}}
+    if(f.stress){g.strokeStyle='rgba(60,25,35,'+.6*f.stress+')';g.lineWidth=4;for(const q of[0,1,2]){g.beginPath();g.moveTo(s*(31+q*3),-6+q*13);g.lineTo(s*(41+q*4),-11+q*15);g.stroke()}}
     // brow
-    g.strokeStyle=f.browC||ink;g.lineWidth=12;g.translate(0,-44-(f.browY||0));g.rotate(-s*(f.brow||0));g.beginPath();g.moveTo(-22,2);g.quadraticCurveTo(0,-7,22,2);g.stroke();g.restore()}
+    g.strokeStyle=f.browC||ink;g.lineWidth=12;g.translate(0,-44-(f.browY||0));g.rotate(-s*(f.brow||0));g.beginPath();g.moveTo(-23,2);g.quadraticCurveTo(0,(f.brow||0)<-.3?-13:-7,23,2);g.stroke();g.restore()}
+  if(f.stress){g.strokeStyle='rgba(60,25,35,'+.55*f.stress+')';g.lineWidth=4.5;for(const q of[0,1]){g.beginPath();g.moveTo(96+q*8,38-q*13);g.quadraticCurveTo(128,30-q*13,160-q*8,38-q*13);g.stroke()}for(const q of[-1,1]){g.beginPath();g.moveTo(128+q*8,80);g.lineTo(128+q*6,98);g.stroke()}}
+  if(f.sweat){g.fillStyle='#8fdcff';g.strokeStyle='#3b8fc4';g.lineWidth=3;const x=222,y=70+f.sweat*46;g.beginPath();g.moveTo(x,y-20);g.quadraticCurveTo(x+16,y+6,x,y+13);g.quadraticCurveTo(x-16,y+6,x,y-20);g.fill();g.stroke()}
   if(f.blush){g.fillStyle='rgba(255,90,90,.38)';for(const s of[-1,1]){g.beginPath();g.ellipse(128+s*84,156,20,12,0,0,7);g.fill()}}
   const my=184,o=f.open||0;g.strokeStyle=ink;g.lineWidth=9;g.fillStyle='#5b1522';
   const m=f.mouth||'flat';
   if(m==='beard'){g.beginPath();g.ellipse(128,my+4,24,3+o*22,0,0,7);g.fill()}
+  else if(m==='sob'||(o>.12&&(m==='frown'||m==='quiver'||m==='shout'))){const k=m==='sob'?Math.max(.55,o):o,W=m==='shout'?46:36,H=12+k*(m==='shout'?46:30);const p=new Path2D();p.moveTo(128-W,my+H*.5);p.quadraticCurveTo(128-W*.8,my-H*.55,128,my-H*.55);p.quadraticCurveTo(128+W*.8,my-H*.55,128+W,my+H*.5);p.quadraticCurveTo(128,my+H*.28,128-W,my+H*.5);p.closePath();g.fill(p);g.save();g.clip(p);g.fillStyle='#fff';g.fillRect(80,my-H*.6,96,9);g.fillStyle='#ff7d86';g.beginPath();g.ellipse(128,my+H*.45,20,9,0,0,7);g.fill();g.restore();g.stroke(p)}
+  else if(m==='quiver'){g.beginPath();g.moveTo(98,my+8);g.bezierCurveTo(108,my-10,116,my+6,128,my-4);g.bezierCurveTo(140,my-12,148,my+6,158,my+8);g.stroke()}
+  else if(m==='shout'){g.beginPath();g.moveTo(100,my+10);g.quadraticCurveTo(128,my-16,156,my+10);g.stroke()}
   else if(o>.12&&m!=='laugh'&&m!=='o'){g.beginPath();g.ellipse(128,my,26,6+o*24,0,0,7);g.fill();g.stroke();g.fillStyle='#fff';g.fillRect(110,my-6-o*20,36,7)}
   else if(m==='flat'){g.beginPath();g.moveTo(108,my);g.lineTo(148,my);g.stroke()}
   else if(m==='frown'){g.beginPath();g.moveTo(100,my+10);g.quadraticCurveTo(128,my-16,156,my+10);g.stroke()}
@@ -68,6 +76,7 @@ export function hair(style,c,seed=1){const G=new THREE.Group(),r=rng(seed);const
     for(const s of[-1,1])for(let i=0;i<3;i++)l.push([s*.62,1.0,.34-i*.28,3.1,0,0,1.25,.18]);
     for(let i=0;i<8;i++){const a=r()*6.28;l.push([Math.sin(a)*.3,1.08,Math.cos(a)*.3,Math.cos(a)*1.3,0,-Math.sin(a)*1.3,.4,.2])}}
   if(style==='curly'){for(let i=0;i<34;i++){const a=r()*6.28,e=r()*1.35;const b=add(new THREE.IcosahedronGeometry(.2+r()*.09,0));b.position.set(Math.sin(a)*Math.cos(e)*.62,.86+Math.sin(e)*.36,Math.cos(a)*Math.cos(e)*.55-.06);if(b.position.z>.38&&b.position.y<.98)b.position.y=1.04}cap(.3,.97,.96)}
+  if(style==='granny'){cap(.34);back(.62);const b=add(new THREE.IcosahedronGeometry(.4,1));b.position.set(0,1.42,-.18);const k=add(new THREE.TorusGeometry(.3,.07,6,16));k.rotation.x=Math.PI/2;k.position.set(0,1.16,-.18);for(const s of[-1,1])for(let i=0;i<3;i++){const c=add(new THREE.IcosahedronGeometry(.17,1));c.position.set(s*.57,.86-i*.2,.2)}}
   if(style==='elder'){back(.8);cap(.22,.98,.99);
     for(let i=0;i<9;i++){const x=-.48+i*.12;l.push([x,.32,.54,2.95,0,x*.35,1.15-Math.abs(x)*1.0+r()*.15,.17])}
     for(let i=0;i<7;i++){const x=-.36+i*.12;l.push([x,.3,.63,2.9,0,x*.4,.75-Math.abs(x)*.8,.15])}

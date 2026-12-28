@@ -5,19 +5,24 @@ Everything is code and free: three.js picture, Kokoro voice, sound effects synth
 Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside service, plus the owner's own Google Sheet uploader.
 
 ## The owner's rules
-1. One story a day, told in 2 parts (Part 1 and Part 2), 9:16, 1080x1920, 30 fps, 35-60 s each.
-2. Story shape: humiliation, then power gained, then satisfying revenge. Opens with "In this world..." and one simple rule.
-   Part 1 ends on a real cliffhanger just before the payoff and says "Part 2 is next". Part 2 opens with a 2 s recap, pays off, and ends so that it loops.
-3. Look: block characters with detailed clothes, cinematic lighting, real sets. Match episode 001. New characters, sets and creatures for each story where possible.
-4. Voice: Kokoro `am_adam`, pitch 1.15 (narrator). Other people get other Kokoro voices.
-5. EMOTION: in emotional lines always use an emotion preset (7th value of a line in `voice.py`): sad, soft, cry, scared, angry, epic, happy. Give those lines longer gaps, slower camera, piano, and a matching face.
+1. One story a day, told in 2 parts (Part 1 and Part 2), 9:16, 30 fps, each about 1 minute: 55-59.5 s, never 60 s or more (YouTube blocks longer Shorts that get a music claim). Render at 1440x2560 (`JW=1440 bash all.sh`).
+2. STORY (owner, 28 Dec 2026: "more interesting better story so that people get attached to the character"). Give the hero a name, one person or thing they love, and one simple wish. Show a small kind moment first, then take something away. Humiliation, then power, then satisfying revenge that is funny or kind.
+   The first line may say "In this world..." once. NEVER say "in this world" again at the end, and never end by looping back to it.
+   Part 1 ENDS ON A CLIFFHANGER: a question or shock in the last 3 seconds, then cut to black. Don't explain it. Part 2 answers it, and also ends with a small new hook.
+   Part 2 opens with a 2 s recap.
+3. Look: match episode 001 in its remade form (episodes/001-rock-boy/). Block characters with detailed clothes, real sets, cinematic lighting. New characters, sets and creatures for each story where possible.
+   LIGHT (owner's reference: instagram.com/reel/DhIPnUJTQlO): faces are always lit by a warm key light (`warm()`), so skin looks like skin even in purple or blue scenes. Warm lamp or fire inside, cool blue night outside. Cold light without warmth only for loss.
+   FACES: change the expression inside a shot, and push it: `water` (wet eyes), `stream` (running tears), `bags`, `stress` (wrinkles), `sweat`, eye `tiny` (shock), mouth `quiver`, `sob`, `shout`. Go to an extreme close-up for each strong feeling and hold it 0.5-1 s after the line.
+4. VOICES: every character has their own voice and keeps it. Narrator/hero `am_adam` pitch 1.15. Rock Boy cast: grandma `bf_emma` .95, Drake `am_fenrir` 1.02, Luna `af_heart` 1.05, kids `am_puck` 1.10 and `af_jessica` 1.06, giant `bm_george` .78. At least 4 different voices per story, and characters speak their own lines instead of the narrator telling them. Each voice has its own caption colour (map in index.html).
+5. EMOTION: in emotional lines always use an emotion preset (7th value of a line in `voice.py`): sad, soft, whisper, cry, scared, angry, shout, epic, happy. At least half of all lines need one. Give those lines longer gaps, slower camera, piano, and a matching face.
 6. Music: the owner rejected our own synthesised beats (28 Dec 2026). Use POPULAR tracks that are free to use, from ncs.io (NoCopyrightSounds). Their policy (ncs.io/usage-policy) lets small creators monetise YouTube videos with them.
    - Aura stories: popular phonk, first choice "FAVELA" (slowed) by MXZI, Deno: `bash engine/music.sh favela slowed`. In that version the full drop is at 124.0 s, the build before it starts at about 98 s and the first beat section at 5.45 s. Vary the track between stories; choose ones with high play counts on their ncs.io page.
    - Stories that are not aura (funny, sad, cosy): never the aura phonk. The owner sent instagram.com/reel/DhK7zOrBmt_ as the example of that sound. Instagram calls it only "Original audio", so the song is unknown and not usable. First choice instead: "harinezumi" by waera (nu-jazz, ncs.io/harinezumi, 7.2M Spotify plays). Listen for energy with a loudness plot before cutting it.
-   - Pattern (see `track()` in episodes/001-rock-boy-part-2/audio.py): drop under the hook, quiet part under the humiliation and sad lines, build, silence or a boom, then the drop exactly on the power moment and to the end. Our own code still makes the sound effects.
+   - Sad and warm scenes: soft piano and strings from code (`pno()` in episodes/001-rock-boy/audio.py), then the licensed track for danger, power and the reveal. Leave real silence before the biggest line.
+   - Pattern (see `track()` in episodes/001-rock-boy/part2/audio.py): drop under the hook, quiet part under the humiliation and sad lines, build, silence or a boom, then the drop exactly on the power moment and to the end. Our own code still makes the sound effects.
    - Only cut a track to fit. Never commit the music file to this repo. "No copyright" in a video title is not proof: read the licence on the source's own page.
    - REQUIRED in every description, with the line from the track's own page: "Song: ARTIST - TITLE", "Music provided by NoCopyrightSounds @nocopyrightsounds", "Free Download/Stream: https://ncs.io/..." and #ncs.
-   - Never use a famous track without such a licence. Keep every Short under 60 s.
+   - Never use a famous track without such a licence. 
 7. THUMBNAIL for every Short: made in `studio.html` (see `thumb1`), 1080x1920 JPG under 2 MB, 2-4 huge words, one shocked or powerful face, one glowing object, and a red badge that says PART 1 or PART 2. The title says the part too.
 8. TITLES: short and in the style that is popular now, e.g. "In This World, Every Kid Hatches a Beast. Mine Was a ROCK 😳 (Part 1)". Max 100 characters, 1-2 emojis.
    Hashtags at the end of the description: #inthisworld #inthistown #robloxstory #robloxanimation #roblox #animation #aura #ncs #shorts (at most 10, only true ones).
@@ -41,9 +46,11 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 4. `python3 shoot.py 0.5 3.2 ...` draws stills into `still/`, `bash sheet.sh a.jpg 6 still/*.jpg` makes a contact sheet. LOOK at a still of every shot and fix it: no face covered by a caption (S.cap), nothing clipped or blown out, brow + is angry and brow - is sad.
 5. `audio.py`: score and effects tied to `at(...)`. Then: `ffmpeg -i audio/mix.wav -af "loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000" audio/final.wav`.
 6. `seg/` must be empty for a new part (use a fresh folder copy per part). `bash all.sh` renders in about 25 minutes per 36 s; it resumes if stopped. Run it in the background and wait with commands under 10 minutes. The run must not end before ALLDONE is in log0.txt.
-7. Join `seg/*.mp4` with the concat demuxer (`-c copy`), add `audio/final.wav`, then encode once: crf 20, maxrate 19M, yuv420p, +faststart. Check stills from the finished file.
+7. Join `seg/*.mp4` with the concat demuxer (`-c copy`), add `audio/final.wav`, then encode once: crf 19, maxrate 11M (GitHub refuses files over 100 MB), yuv420p, +faststart. Check stills from the finished file.
 
 ## Publishing
+- A row with Status REVIEW or CANCELLED belongs to the owner's decision: never change it or schedule it.
+- Never more than 2 Shorts a day in total: count every row that is WAITING or SCHEDULED for that date, and use the next free day.
 - Put the two videos and two thumbnails on a new branch `videos-YYYY-MM-DD` of this repo (files under 100 MB, no spaces in names). Links: https://raw.githubusercontent.com/Nawajis78/jihanxd-videos/videos-YYYY-MM-DD/NAME. Check that a range request answers 206.
 - Uploader sheet: "JihanXD Uploader", spreadsheetId 1vyoh4mk90PcGmI22EhpcPqfqj5X4iBK9K24y0StIXoc, tab Sheet1. Columns A-K: Status, Title, Description, Publish at, Video link, Thumbnail link, Video ID, Message, Session, Tries, Tags.
 - Add rows below the last one. Publish at is text like 2026-12-30T17:30:00+05:30, at least 45 minutes ahead. Write column A = WAITING last. Leave G-J empty. TEST in Publish at makes a private test.
