@@ -11,11 +11,22 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
 3. Look: block characters with detailed clothes, cinematic lighting, real sets. Match episode 001. New characters, sets and creatures for each story where possible.
 4. Voice: Kokoro `am_adam`, pitch 1.15 (narrator). Other people get other Kokoro voices.
 5. EMOTION: in emotional lines always use an emotion preset (7th value of a line in `voice.py`): sad, soft, cry, scared, angry, epic, happy. Give those lines longer gaps, slower camera, piano, and a matching face.
-6. Music: original phonk / "aura" beat with a drop at the power moment. Never copy or sample a famous track.
+6. Music: original "aura" score with a drop at the power moment. Never copy, sample or re-play a famous track: YouTube blocks Shorts over one minute that have a copyright claim.
+   From 28 Dec 2026 (owner sent a reel whose music they want) use `aura(t0,t1,mode)` in `engine/audio.py` as the main bed, from Rock Boy Part 2 on:
+   `quiet` under the humiliation and sad lines, `build` for the last 3-5 s before the reveal (it ends in a tiny silence), `drop` exactly on the power moment and until the end.
+   It is 96 BPM, F# minor. The faster `groove()` (132 BPM) is only for mockery or chase scenes. Never let both play at once. Vary `LEAD` for each story so episodes don't sound the same.
 7. THUMBNAIL for every Short: made in `studio.html` (see `thumb1`), 1080x1920 JPG under 2 MB, 2-4 huge words, one shocked or powerful face, one glowing object, and a red badge that says PART 1 or PART 2. The title says the part too.
 8. TITLES: short and in the style that is popular now, e.g. "In This World, Every Kid Hatches a Beast. Mine Was a ROCK 😳 (Part 1)". Max 100 characters, 1-2 emojis.
    Hashtags at the end of the description: #inthisworld #inthistown #robloxstory #robloxanimation #roblox #animation #aura #shorts #viral (at most 10, only true ones).
 9. The picture is Roblox-STYLE. Never use the Roblox logo, official avatars or items, and put this line in every description: "Fan-style animation. Not affiliated with or endorsed by Roblox Corporation."
+
+## Style reference from the owner (28 Dec 2026)
+Reel instagram.com/reel/DhdoBuHEUCm. Learn from its craft, never copy its story, characters or designs:
+- Each world has a strong two-colour look, for example a deep purple night with orange firelight, and embers or snow in the air.
+- Huge scale: a tiny hero in front of towering walls, giants or machines, seen from low and from far away. Big villains get an extreme close-up with glowing eyes.
+- Real feeling under the action: a parent, a sacrifice, a secret kept for years. The quiet scene comes first, so the power moment hits harder.
+- Captions of 1-3 words with one word coloured. Each speaker has their own colour: narrator yellow, each other voice one fixed colour (for example ice blue, red, violet).
+- Music stays low for about the first third, builds, then lands hard on the reveal.
 
 ## Content limits
 Teens and general viewers. No gore, weapons used on people, self-harm, romance, real people, brands or copyrighted characters. Revenge is always funny or clever, never cruel. Never copy another creator's story, title, characters or script. Read `episodes/LOG.md` and never repeat a rule, twist, setting or villain.

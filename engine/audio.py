@@ -117,6 +117,49 @@ def groove(t0,t1,level=1.0,cow_g=.5,drums=1,bass=1,oct=0,pad=0,start=0,double=Fa
             r=ROOT[bar%4];d={0:6,6:4,10:6}[j]*st*.96;put(mus,b808(r+12,min(d,t1-q),r+12+(5 if j==10 else 0) if j==10 else None),q,.62*level*bass)
         if pad and j==0:
             r=ROOT[bar%4]+36;d=min(16*st,t1-q);chord(choir,[r,r+7,r+12,r+15 if bar%4<2 else r+16],q,d,.17*pad*level,.5)
+# ---------- AURA BED: slow, dark, cinematic (96 BPM). Original melody, F# minor. ----------
+# aura(t0,t1,'quiet')  piano + low choir, almost no drums: sad or tense telling, leaves room for the voice
+# aura(t0,t1,'build')  heartbeat, rising strings, sub pulses: the seconds before the reveal (ends in a short silence)
+# aura(t0,t1,'drop')   half-time drums, sliding 808, slowed bell-cowbell lead, choir and brass: the power moment
+AST=60/96/4
+AROOT=[42,38,45,40]   # F#m  D  A  E, one bar each
+ATRI=[(0,3,7),(0,4,7),(0,4,7),(0,4,7)]
+LEAD=[[78,None,None,76,None,None,73,None,76,None,None,None,71,None,73,None],[74,None,None,73,None,None,69,None,71,None,None,None,69,None,66,None],
+      [76,None,None,73,None,None,71,None,73,None,None,None,69,None,71,None],[71,None,None,68,None,None,71,None,73,None,75,None,76,None,None,None]]
+PNO=[(0,0),(4,7),(8,12),(11,7),(14,14)]
+def slowlead(m,d=.9):
+    f=hz(m-12);t=tt(d);w=1+.004*np.sin(2*np.pi*4.5*t);ph=2*np.pi*np.cumsum(f*w)/SR
+    y=np.tanh((np.sin(ph)+.55*np.sin(ph*1.504)+.3*np.sign(np.sin(ph)))*1.8);return filt(y,[f*.7,min(f*7,9000)],'bp')*np.exp(-t*2.6)*np.clip(t/.004,0,1)*np.clip((d-t)/.08,0,1)*.5
+def aura(t0,t1,mode='drop',level=1.0):
+    end=t1-(.18 if mode=='build' else 0);n=int(np.ceil((end-t0)/AST))
+    for i in range(n):
+        q=t0+i*AST
+        if q>=end-.03:break
+        j=i%16;bar=i//16%4;r=AROOT[bar];tri=ATRI[bar];left=end-q;k=(q-t0)/max(.01,t1-t0)
+        if j==0:
+            d=min(16*AST+.15,left)
+            if mode=='quiet':chord(choir,[r+12,r+19],q,d,.10*level,.6);put(mus,b808(r-12 if r>=40 else r,d,None,1.1),q,.20*level)
+            if mode=='build':chord(strings,[r]+[r+12+z for z in tri],q,d,(.12+.16*k)*level,.45,bright=900+2600*k,a=.3)
+            if mode=='drop':
+                chord(choir,[r+12+z for z in tri]+[r+24],q,d,.26*level,.6);chord(strings,[r,r+12,r+19],q,d,.16*level,.4,bright=2200)
+                chord(brass,[r-12 if r>=40 else r,r,r+7],q,min(1.5,left),.24*level,.35)
+        if mode=='quiet':
+            for s_,z in PNO:
+                if j==s_:put(mus,piano(r+24+(z if z!=14 else 12+tri[1]),1.9),q,.40*level,.18*(-1)**s_,.65)
+        if mode=='build':
+            if j in(0,3,8,11):put(mus,kick(.9,42,.28),q,(.35+.45*k)*level*(1 if j%8==0 else .7))
+            if j%4==0:put(mus,b808(r-12 if r>=40 else r,min(3*AST,left),None,1.8),q,(.25+.3*k)*level)
+            if k>.5:put(mus,hat(),q,.22*k*level,.3)
+        if mode=='drop':
+            if j in(0,7,10):put(mus,kick(1,44,.4),q,.95*level*(1 if j==0 else .75))
+            if j==8:put(mus,snare(.45),q,.78*level,0,.35);put(mus,clap(),q,.8*level,.1,.3)
+            if j%2==0:put(mus,hat(.05),q,.42*level,.3)
+            if j in(14,15) and bar%2:put(mus,hat(.04),q,.2*level,-.3);put(mus,hat(.04),q+AST/2,.15*level,-.3)
+            if j in(0,7,10):
+                d={0:7,7:3,10:6}[j]*AST*.97;put(mus,b808(r-12 if r>=45 else r,min(d,left),(r-12 if r>=45 else r)+(7 if j==10 else 0) if j==10 else None,3.2),q,.50*level)
+            if LEAD[bar][j] is not None:put(mus,slowlead(LEAD[bar][j],min(.95,left)),q,1.05*level,.1*(-1)**j,.5)
+    if mode=='build':d=min(2.4,t1-t0);put(mus,riser(d,160,9000),t1-.18-d,.36*level,0,.3)
+    if mode=='drop':put(mus,boom(3.0,1.05),t0,.95*level,0,.45)
 # A hook: straight in
 A1=at('this')-.12
 put(mus,boom(1.6,.9),0,.7,0,.2);groove(0,A1,1.0,.50,1,1,pad=.7)
