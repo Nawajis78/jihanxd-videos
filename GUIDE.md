@@ -49,6 +49,14 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 6. `seg/` must be empty for a new part (use a fresh folder copy per part). `bash all.sh` renders in about 25 minutes per 36 s; it resumes if stopped. Run it in the background and wait with commands under 10 minutes. The run must not end before ALLDONE is in log0.txt.
 7. Join `seg/*.mp4` with the concat demuxer (`-c copy`), add `audio/final.wav`, then encode once: crf 19, maxrate 11M (GitHub refuses files over 100 MB), yuv420p, +faststart. Check stills from the finished file.
 
+### Newer helpers (story 002, use them)
+- An episode can bring its own `world.js` (sets, cast, moods) and `common.js` (camera, posing, numbers, crying, carrying). episodes/002-zero-boy is the cleanest start for a new world: `MOODS` holds sky, light and fog in one line each, `W.mood(a,b,k)` blends them.
+- `serve.py` and `shoot.py` read `JD` (folder) and `JP` (port), so each part gets its own folder: `JP=8131 JD=/home/claude/ep2p1 python3 serve.py`.
+- `stills.py` draws two stills of every shot in one browser (about 1 minute). `shoot.py thumb 1 out.jpg` with `JW=1080` draws the thumbnail from `X.thumb` in shots.js.
+- Caption colours and hot words come from `cap` in the object that `makeShots` returns.
+- Check the voice by machine: `pip install faster-whisper`, model base.en, pass the wav as a 16 kHz array. Do it on the voice and again on the final mix.
+- Music "Fearless" by Lost Sky (ncs.io/fearless, 194M Spotify plays, no singing, D# minor): soft beat at 17.42 s, second beat at 34.93 s, drops at 52.33 s and 139.6 s, calm part at 89 s. Piano from code must be moved to the key of the track.
+
 ## Publishing
 - A row with Status REVIEW or CANCELLED belongs to the owner's decision: never change it or schedule it.
 - Never more than 2 Shorts a day in total: count every row that is WAITING or SCHEDULED for that date, and use the next free day.
