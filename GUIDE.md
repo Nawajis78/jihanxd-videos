@@ -1,7 +1,7 @@
 # JihanXD - how every video is made
 
 Channel: JihanXD-roblox, https://www.youtube.com/channel/UCP4AuW6ZlQiFr7xxj7Rm21A
-Everything is code and free: three.js picture, Kokoro voice, music and sounds synthesised in `audio.py`.
+Everything is code and free: three.js picture, Kokoro voice, sound effects synthesised in `audio.py`, music from ncs.io (rule 6).
 Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside service, plus the owner's own Google Sheet uploader.
 
 ## The owner's rules
@@ -11,13 +11,16 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
 3. Look: block characters with detailed clothes, cinematic lighting, real sets. Match episode 001. New characters, sets and creatures for each story where possible.
 4. Voice: Kokoro `am_adam`, pitch 1.15 (narrator). Other people get other Kokoro voices.
 5. EMOTION: in emotional lines always use an emotion preset (7th value of a line in `voice.py`): sad, soft, cry, scared, angry, epic, happy. Give those lines longer gaps, slower camera, piano, and a matching face.
-6. Music: original "aura" score with a drop at the power moment. Never copy, sample or re-play a famous track: YouTube blocks Shorts over one minute that have a copyright claim.
-   From 28 Dec 2026 (owner sent a reel whose music they want) use `aura(t0,t1,mode)` in `engine/audio.py` as the main bed, from Rock Boy Part 2 on:
-   `quiet` under the humiliation and sad lines, `build` for the last 3-5 s before the reveal (it ends in a tiny silence), `drop` exactly on the power moment and until the end.
-   It is 96 BPM, F# minor. The faster `groove()` (132 BPM) is only for mockery or chase scenes. Never let both play at once. Vary `LEAD` for each story so episodes don't sound the same.
+6. Music: the owner rejected our own synthesised beats (28 Dec 2026). Use POPULAR tracks that are free to use, from ncs.io (NoCopyrightSounds). Their policy (ncs.io/usage-policy) lets small creators monetise YouTube videos with them.
+   - Aura stories: popular phonk, first choice "FAVELA" (slowed) by MXZI, Deno: `bash engine/music.sh favela slowed`. In that version the full drop is at 124.0 s, the build before it starts at about 98 s and the first beat section at 5.45 s. Vary the track between stories; choose ones with high play counts on their ncs.io page.
+   - Stories that are not aura (funny, sad, cosy): never the aura phonk. The owner sent instagram.com/reel/DhK7zOrBmt_ as the example of that sound. Use it only if its licence allows it, otherwise a popular free track with the same feel.
+   - Pattern (see `track()` in episodes/001-rock-boy-part-2/audio.py): drop under the hook, quiet part under the humiliation and sad lines, build, silence or a boom, then the drop exactly on the power moment and to the end. Our own code still makes the sound effects.
+   - Only cut a track to fit. Never commit the music file to this repo. "No copyright" in a video title is not proof: read the licence on the source's own page.
+   - REQUIRED in every description, with the line from the track's own page: "Song: ARTIST - TITLE", "Music provided by NoCopyrightSounds @nocopyrightsounds", "Free Download/Stream: https://ncs.io/..." and #ncs.
+   - Never use a famous track without such a licence. Keep every Short under 60 s.
 7. THUMBNAIL for every Short: made in `studio.html` (see `thumb1`), 1080x1920 JPG under 2 MB, 2-4 huge words, one shocked or powerful face, one glowing object, and a red badge that says PART 1 or PART 2. The title says the part too.
 8. TITLES: short and in the style that is popular now, e.g. "In This World, Every Kid Hatches a Beast. Mine Was a ROCK 😳 (Part 1)". Max 100 characters, 1-2 emojis.
-   Hashtags at the end of the description: #inthisworld #inthistown #robloxstory #robloxanimation #roblox #animation #aura #shorts #viral (at most 10, only true ones).
+   Hashtags at the end of the description: #inthisworld #inthistown #robloxstory #robloxanimation #roblox #animation #aura #ncs #shorts (at most 10, only true ones).
 9. The picture is Roblox-STYLE. Never use the Roblox logo, official avatars or items, and put this line in every description: "Fan-style animation. Not affiliated with or endorsed by Roblox Corporation."
 
 ## Style reference from the owner (28 Dec 2026)

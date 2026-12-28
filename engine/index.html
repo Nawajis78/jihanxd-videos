@@ -7,7 +7,7 @@ const R=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,powe
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,W/H,.15,420);const world=buildWorld(scene);world.makeEnv(R);const post=makePost(R,W,H),sh=makeShots(world,TL,cam);
 const g=document.getElementById('c').getContext('2d');const words=TL.lines.flatMap(l=>l.words.map(w=>({...w,who:l.who})));
 words.forEach((w,i)=>{const n=words[i+1];w.end=n&&n.t-w.e<.5?n.t:w.e+.25});
-const hot=/^(BEAST|DRAGON|LION|WOLF|THIS|NEVER|ROCK|BOY|MUD|BATTLE|FIRE|OPENED|EYE|THOUSAND|YEARS|BOWED|LOSER)$/;
+const hot=/^(BEAST|DRAGON|LION|WOLF|THIS|NEVER|ROCK|BOY|MUD|BATTLE|FIRE|OPENED|EYE|THOUSAND|YEARS|BOWED|LOSER|GIANT'S|GIANT|FRIEND|STOLE|CRUSH|STOPPED|HANDS|BACK|SPOT|RAN|NOBODY)$/;
 function cap(t){const w=words.find(w=>t>=w.t-.03&&t<w.end-.03);if(!w)return;const k=back((t-w.t+.03)/.13);const s=lerpS(k);let px=132;g.font=px+'px LG';const m=g.measureText(w.w).width;if(m>900)px=Math.floor(px*900/m);g.save();g.translate(W/2,sh.S.cap);g.scale(s,s);g.font=px+'px LG';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=30;g.strokeStyle='#17101c';g.shadowColor='rgba(0,0,0,.45)';g.shadowOffsetY=9;g.shadowBlur=10;g.strokeText(w.w,0,0);g.shadowColor='transparent';g.fillStyle=w.who[0]==='b'?'#ffd34d':w.who==='am_fenrir'?'#ff6a5a':hot.test(w.w)?'#ffd34d':'#fff';g.fillText(w.w,0,0);g.restore()}
 const lerpS=k=>.72+.28*k;
 window.T=TL.T;window.shots=()=>sh.shots.map(s=>[s.t,s.end]);

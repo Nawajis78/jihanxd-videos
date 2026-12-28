@@ -1,4 +1,4 @@
-"""Original score + sound effects, synthesised in code. No samples, no copyright."""
+"""Sound effects, synthesised in code. The music is a licensed NCS track (see GUIDE.md rule 6)."""
 import json,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve,resample_poly
 SR=48000;TL=json.load(open('timing.json'));T=TL['T'];N=int(T*SR)+SR
@@ -82,135 +82,25 @@ def pop(f=520,d=.14):t=tt(d);return np.sin(2*np.pi*np.cumsum(f*(1+1.2*t/d))/SR)*
 def chord(fn,ms,t,d,g,send=.25,**k):
     for i,m in enumerate(ms):put(mus,fn(m,d,**k) if k else fn(m,d),t,g,(i/(max(1,len(ms)-1))-.5)*1.1,send)
 
-# ---------- SCORE: original aura phonk ----------
-def cow(m,d=.32,g=1):
-    f=hz(m);t=tt(d);x=np.sign(np.sin(2*np.pi*f*t))*.5+np.sign(np.sin(2*np.pi*f*1.504*t))*.5
-    y=filt(x,[f*.9,min(f*5.5,15000)],'bp')+.4*filt(x,[f*1.4,f*1.62],'bp',1);return np.tanh(y*2.1)*(np.exp(-t*9)*.75+np.exp(-t*42)*.5)*np.clip((d-t)/.03,0,1)*g*.55
-def b808(m,d,to=None,dr=2.6):
-    t=tt(d);f=hz(m)*np.ones(len(t))
-    if to is not None:k=np.clip((t-d*.55)/(d*.3),0,1);f=f*2**((to-m)/12*k*k*(3-2*k))
-    ph=2*np.pi*np.cumsum(f+90*np.exp(-t*45))/SR;x=np.tanh(np.sin(ph)*dr*(.35+.65*np.exp(-t*1.5)));x=x+.22*np.tanh(np.sin(2*ph)*3)
-    return filt(x,2600)*np.clip(t/.003,0,1)*np.clip((d-t)/.05,0,1)*.62
-def snare(d=.3):t=tt(d);return (filt(rs.randn(len(t)),[1400,8500],'bp')*np.exp(-t*19)*.8+np.sin(2*np.pi*(190+60*np.exp(-t*60))*t)*np.exp(-t*26)*.7)
-def bell(m,d=2.4):f=hz(m);t=tt(d);return sum(np.sin(2*np.pi*f*r*t)*np.exp(-t*(1.6+i*1.5))*g for i,(r,g) in enumerate(((1,1),(2.01,.5),(3.02,.28),(4.7,.14))))*.4*np.clip(t/.003,0,1)
-def crackle(d):x=np.zeros(int(d*SR));i=rs.randint(0,len(x)-200,int(d*16));x[i]=rs.uniform(-1,1,len(i));return filt(x,[900,7000],'bp')*2+filt(rs.randn(len(x)),[3000,9000],'bp')*.012
-BPM=132;st=60/BPM/4
-# hook riff: F# minor, syncopated cowbell line (original)
-RIFF=[66,None,66,69,None,66,None,73, None,72,None,69,66,None,64,None]
-RIFF2=[66,None,66,69,None,66,None,74, None,73,None,69,71,None,69,64]
-ROOT=[30,30,26,28]
-def groove(t0,t1,level=1.0,cow_g=.5,drums=1,bass=1,oct=0,pad=0,start=0,double=False):
-    n=int(np.ceil((t1-t0)/st));
-    for i in range(n):
-        q=t0+i*st
-        if q>=t1-.02:break
-        j=(i+start)%16;bar=(i+start)//16;R=RIFF2 if bar%2 else RIFF
-        if cow_g and R[j] is not None:
-            put(mus,cow(R[j]+oct,min(.32,t1-q)),q,cow_g*level*(1 if j%4==0 else .82),.12*(-1)**j,.18)
-            if double:put(mus,cow(R[j]+oct+12,.2),q,cow_g*level*.35,-.3,.3)
-        if drums:
-            if j in(0,3,6,10):put(mus,kick(1,46,.32),q,.85*level*drums)
-            if j in(4,12):put(mus,snare(),q,.62*level*drums,0,.12);put(mus,clap(),q,.32*level*drums,.1,.15)
-            put(mus,hat(.05 if j%4 else .09),q,(.26 if j%2==0 else .15)*level*drums,.3)
-            if j==14:put(mus,hat(),q+st/2,.2*level*drums,.3)
-        if bass and j in(0,6,10):
-            r=ROOT[bar%4];d={0:6,6:4,10:6}[j]*st*.96;put(mus,b808(r+12,min(d,t1-q),r+12+(5 if j==10 else 0) if j==10 else None),q,.62*level*bass)
-        if pad and j==0:
-            r=ROOT[bar%4]+36;d=min(16*st,t1-q);chord(choir,[r,r+7,r+12,r+15 if bar%4<2 else r+16],q,d,.17*pad*level,.5)
-# ---------- AURA BED: slow, dark, cinematic (96 BPM). Original melody, F# minor. ----------
-# aura(t0,t1,'quiet')  piano + low choir, almost no drums: sad or tense telling, leaves room for the voice
-# aura(t0,t1,'build')  heartbeat, rising strings, sub pulses: the seconds before the reveal (ends in a short silence)
-# aura(t0,t1,'drop')   half-time drums, sliding 808, slowed bell-cowbell lead, choir and brass: the power moment
-AST=60/96/4
-AROOT=[42,38,45,40]   # F#m  D  A  E, one bar each
-ATRI=[(0,3,7),(0,4,7),(0,4,7),(0,4,7)]
-LEAD=[[78,None,None,76,None,None,73,None,76,None,None,None,71,None,73,None],[74,None,None,73,None,None,69,None,71,None,None,None,69,None,66,None],
-      [76,None,None,73,None,None,71,None,73,None,None,None,69,None,71,None],[71,None,None,68,None,None,71,None,73,None,75,None,76,None,None,None]]
-PNO=[(0,0),(4,7),(8,12),(11,7),(14,14)]
-def slowlead(m,d=.9):
-    f=hz(m-12);t=tt(d);w=1+.004*np.sin(2*np.pi*4.5*t);ph=2*np.pi*np.cumsum(f*w)/SR
-    y=np.tanh((np.sin(ph)+.55*np.sin(ph*1.504)+.3*np.sign(np.sin(ph)))*1.8);return filt(y,[f*.7,min(f*7,9000)],'bp')*np.exp(-t*2.6)*np.clip(t/.004,0,1)*np.clip((d-t)/.08,0,1)*.5
-def aura(t0,t1,mode='drop',level=1.0):
-    end=t1-(.18 if mode=='build' else 0);n=int(np.ceil((end-t0)/AST))
-    for i in range(n):
-        q=t0+i*AST
-        if q>=end-.03:break
-        j=i%16;bar=i//16%4;r=AROOT[bar];tri=ATRI[bar];left=end-q;k=(q-t0)/max(.01,t1-t0)
-        if j==0:
-            d=min(16*AST+.15,left)
-            if mode=='quiet':chord(choir,[r+12,r+19],q,d,.10*level,.6);put(mus,b808(r-12 if r>=40 else r,d,None,1.1),q,.20*level)
-            if mode=='build':chord(strings,[r]+[r+12+z for z in tri],q,d,(.12+.16*k)*level,.45,bright=900+2600*k,a=.3)
-            if mode=='drop':
-                chord(choir,[r+12+z for z in tri]+[r+24],q,d,.26*level,.6);chord(strings,[r,r+12,r+19],q,d,.16*level,.4,bright=2200)
-                chord(brass,[r-12 if r>=40 else r,r,r+7],q,min(1.5,left),.24*level,.35)
-        if mode=='quiet':
-            for s_,z in PNO:
-                if j==s_:put(mus,piano(r+24+(z if z!=14 else 12+tri[1]),1.9),q,.40*level,.18*(-1)**s_,.65)
-        if mode=='build':
-            if j in(0,3,8,11):put(mus,kick(.9,42,.28),q,(.35+.45*k)*level*(1 if j%8==0 else .7))
-            if j%4==0:put(mus,b808(r-12 if r>=40 else r,min(3*AST,left),None,1.8),q,(.25+.3*k)*level)
-            if k>.5:put(mus,hat(),q,.22*k*level,.3)
-        if mode=='drop':
-            if j in(0,7,10):put(mus,kick(1,44,.4),q,.95*level*(1 if j==0 else .75))
-            if j==8:put(mus,snare(.45),q,.78*level,0,.35);put(mus,clap(),q,.8*level,.1,.3)
-            if j%2==0:put(mus,hat(.05),q,.42*level,.3)
-            if j in(14,15) and bar%2:put(mus,hat(.04),q,.2*level,-.3);put(mus,hat(.04),q+AST/2,.15*level,-.3)
-            if j in(0,7,10):
-                d={0:7,7:3,10:6}[j]*AST*.97;put(mus,b808(r-12 if r>=45 else r,min(d,left),(r-12 if r>=45 else r)+(7 if j==10 else 0) if j==10 else None,3.2),q,.50*level)
-            if LEAD[bar][j] is not None:put(mus,slowlead(LEAD[bar][j],min(.95,left)),q,1.05*level,.1*(-1)**j,.5)
-    if mode=='build':d=min(2.4,t1-t0);put(mus,riser(d,160,9000),t1-.18-d,.36*level,0,.3)
-    if mode=='drop':put(mus,boom(3.0,1.05),t0,.95*level,0,.45)
-# A hook: straight in
-A1=at('this')-.12
-put(mus,boom(1.6,.9),0,.7,0,.2);groove(0,A1,1.0,.50,1,1,pad=.7)
-# record-stop on "I got... this"
-def stop(m,d=.55):t=tt(d);f=hz(m)*(1-t/d*.92);return np.tanh(np.sin(2*np.pi*np.cumsum(f)/SR)*2.5)*np.clip((d-t)/.1,0,1)*.4
-put(mus,stop(42),A1,.7);put(mus,stop(66,.4),A1,.3)
-q=at('this',2);put(mus,bell(66),q+.05,.34,0,.6);put(mus,bell(65),q+.05,.2,.1,.6)
-# B year of waiting -> rock boy: muffled lo-fi version
-B0,B1=at('never')-.08,at('rockboy')-.05
-for k,m in enumerate([66,69,73,72,69,66,64]):put(mus,piano(m,1.9),B0+k*.30,.40,.15*(-1)**k,.6)
-chord(strings,[42,54,61],B0,B1-B0,.18,.4,bright=1000,a=.3)
-# C mockery: bouncy half beat
-C0,C1=at('rockboy')-.05,at('mud')+.72;groove(C0,C1,.72,.34,.75,.8)
-put(mus,stop(42,.6),C1,.6)
-# D never gave up: warm
-D0,D1=at('gave')-.2,at('final')-.12
-prog=[[54,61,66,69],[50,57,66,69],[57,61,64,69]];bl=(D1-D0)/3
-for k,c in enumerate(prog):chord(strings,c,D0+k*bl,bl+.12,.21,.45,bright=1700,a=.35);put(mus,b808(c[0]-12,bl,None,1.2),D0+k*bl,.26)
-for k,m in enumerate([73,69,66,73,76,73,69,74,73,69,66,69]):
-    if D0+k*.27<D1:put(mus,piano(m,1.8),D0+k*.27,.36,.2*(-1)**k,.65)
-put(mus,riser(1.0,300,6000),D1-1.0,.22,0,.2)
-# E final battle
-E0,E1=at('final')-.12,at('fire')-.22;put(mus,boom(1.4,.8),E0,.6,0,.2);groove(E0,E1,.95,.42,1,1,pad=.8,start=0)
-F0,F1=at('fire')-.22,at('fire',5)-.05;chord(strings,[42,54,57,60],F0,F1-F0,.24,.4,bright=2600,a=.05)
-for k in range(5):put(mus,taiko(1,56),F0+k*(F1-F0)/5,.55+.07*k,0,.3)
-# G opening -> eye: silence and tension
-G0,G1=at('fire',5)-.05,at('eye')+.24
-chord(strings,[30,42,43],G0,G1-G0,.24,.5,bright=700,a=.6);chord(choir,[66,67],G0+.5,G1-G0-.5,.15,.8)
-q=G0+.1
-while q<G1-.3:put(mus,kick(.9,42,.28),q,.55);put(mus,kick(.6,42,.28),q+.2,.45);q+=.78
-put(mus,riser(1.5,200,9000),G1-1.5,.34,0,.3)
-put(mus,boom(2.6,1),G1,.95,0,.5);put(mus,bell(54,2.8),G1,.5,0,.7);put(mus,bell(53,2.8),G1,.25,.2,.7)
-# H the owner comes: half-time slowed cowbell
-H0,H1=at('owner')-.2,at('years')+1.08
-for k,m in enumerate([66,69,66,73,72,69]):
-    q=H0+.1+k*.52
-    if q<H1-.1:put(mus,cow(m-12,.6),q,.34+.03*k,0,.55)
-chord(choir,[42,54,57,61],H0,H1-H0,.24,.6);q=H0;gp=.62
-while q<H1-.05:put(mus,taiko(1,48),q,.6+.35*(q-H0)/(H1-H0),0,.35);gp*=.93;q+=gp
-put(mus,riser(2.2,120,9000),H1-2.2,.42,0,.3)
-# I DROP
-I0=H1;I1=at('sorry')-.1
-put(mus,boom(3.4,1.1),I0,1.0,0,.4);groove(I0,I1,1.12,.56,1.05,1.15,oct=0,pad=1.6,double=True)
-for k,(b,d) in enumerate([(42,1.7),(38,1.7)]):
-    q=I0+k*1.818
-    if q<I1:chord(brass,[b-12,b,b+7,b+12],q,min(d,I1-q),.36,.3)
-# J swagger to the end, loops into the hook
-J0=I1;groove(J0,at('callback')-.1,.85,.40,.95,1,pad=.5)
-K0=at('callback',2)+.45;put(mus,stop(42,.5),at('callback')-.1,.5)
-groove(K0,T,1.0,.5,1,1,pad=.8,start=0)
-put(mus,crackle(T),0,.25,.0)
+# ---------- MUSIC: "FAVELA" (slowed) by MXZI, Deno, provided by NCS. Only cut to fit, credit goes in the description ----------
+TRK,_=sf.read('/home/claude/music/favela-slowed.wav')
+DROP=124.0;BEATS=5.45;QUIET=98.5
+trk=np.zeros((N,2))
+def track(t0,t1,src,level=.15,fi=.01,fo=.03):
+    """Play the track from second `src` at time t0 until t1, at an RMS of `level`."""
+    x=TRK[int(src*SR):int(src*SR)+int((t1-t0)*SR)].copy();x*=level/np.sqrt((x**2).mean());n=len(x)
+    a,b=int(fi*SR),int(fo*SR);x[:a]*=np.linspace(0,1,a)[:,None];x[-b:]*=np.linspace(1,0,b)[:,None]
+    i=int(t0*SR);x=x[:N-i];trk[i:i+len(x)]+=x
+S0=at('stop')-.2;BK=L['back']['e']+.05
+track(0,at('friend')-.15,DROP,.17,.002,.12)
+track(at('friend')-.1,at('stole')-.12,QUIET,.06,.5,.05)
+track(at('stole')-.1,S0,BEATS,.14,.005,.02)
+track(at('blind')-.1,BK-.02,DROP-(BK-at('blind')+.08),.07,.8,.02)
+track(BK,T,DROP,.20,.002,.02)
+put(mus,boom(1.6,.9),0,.6,0,.2);put(mus,boom(1.6,.9),at('hook',5)-.06,.6,0,.3)
+put(mus,riser(1.6,200,9000),S0-1.6,.4,0,.3);put(mus,boom(2.6,1),S0,.95,0,.5)
+put(mus,riser(2.0,120,9000),BK-2.0,.36,0,.3);put(mus,boom(3.4,1.1),BK,1.0,0,.4)
+for k in range(3):put(mus,taiko(1.1,46),at('back',k),1.0,0,.5)
 
 # ---------- SFX ----------
 def foot(g=1):t=tt(.12);return (filt(rs.randn(len(t)),900)*np.exp(-t*45)*2+np.sin(2*np.pi*95*t)*np.exp(-t*40))*g*.5
@@ -222,30 +112,23 @@ def crack(d=.35,g=1):
 def splat(d=.6):t=tt(d);x=filt(rs.randn(len(t)),1300)*np.exp(-t*13)*2.4;b_=sum(np.where(t>q,np.sin(2*np.pi*(180+500*(t-q)*6)*(t-q))*np.exp(-np.clip(t-q,0,9)*38),0) for q in(.03,.09,.16,.22,.3));return x+b_*.5+np.sin(2*np.pi*70*t)*np.exp(-t*16)
 def spark(d=.9):t=tt(d);return sum(np.sin(2*np.pi*f*t+i)*np.exp(-t*(3+i*.6)) for i,f in enumerate((740,1108,1480,2217,2960)))*.16
 def flame(d):t=tt(d);n=filt(rs.randn(len(t)),[90,900],'bp')*2.2+filt(rs.randn(len(t)),[900,5000],'bp')*.5;return n*(.75+.25*filt(rs.randn(len(t)),14)*12)*env(d,.12,.35)
-put(fx,crack(.5),0,.6,0,.2);put(fx,roar(1.5,62,1),.3,.40,0,.35);put2(crowd(1.9,False,g=.9),0,.13,.2)
-put(fx,crack(),at('wolf')-.05,.45);put(fx,roar(.6,118,1,1.25),at('wolf',3)+.02,.34,.2,.3)
-put(fx,crack(),at('lion')-.05,.45);put(fx,roar(.75,90,1,1.1),at('lion',3)+.02,.38,-.2,.3)
-put(fx,roar(1.0,60,1,.95),at('drake')+.55,.36,0,.35)
-def cricket(d=.35):t=tt(d);return np.sin(2*np.pi*4300*t)*(np.sin(2*np.pi*28*t)>0)*env(d,.02,.1)*.3
-put(fx,cricket(),at('this',2)+.45,.4,.5,.2)
+put(fx,spark(1.0),.05,.4,0,.6);put(fx,crack(.4),0,.45,0,.2)
 def tick(d=.05):t=tt(d);return np.sin(2*np.pi*2200*t)*np.exp(-t*120)*.5
-for k in range(7):put(fx,tick(),at('never')+k*.25,.3,.3*(-1)**k,.2)
-put2(crowd(at('nice')-at('rockboy')+.3,True,28),at('rockboy')+.05,.34,.2);put2(crowd(1.0,True,14),at('nice')+.55,.16,.2)
-put(fx,foot(1.6),at('mud')+.2,.8);put(fx,splat(),at('mud')+.72,.62,.1,.15)
-for k in range(4):put(fx,foot(),at('gave')-.1+k*.436,.36,.1*(-1)**k,.25)
-put(fx,cricket(.5),at('warm')+.6,.12,-.6,.4)
-for k in range(4):put(fx,foot(),at('final')+.05+k*.37,.35,.1*(-1)**k,.2)
-put(fx,roar(.9,60,1,.95),at('final')+.6,.36,0,.35);put(fx,roar(.8,66,1),at('burn')+.35,.30,-.2,.3)
-put(fx,flame(1.45),at('fire')-.2,.62,-.1,.25);put(fx,crack(.4),at('fire')+.75,.5,.2,.2)
-for k,o in enumerate((0,.35,.6)):put(fx,crack(.35),G0+.15+o,.55+.1*k,.1,.35)
-put(fx,spark(.8),G0+.5,.35,0,.5);put(fx,crack(.5),G1-.02,.7,0,.4);put(fx,spark(1.2),G1,.5,0,.7)
-put(fx,roar(2.4,34,1,.62),at('owner')+.1,.36,0,.5)
-for s_ in(-1,1):put(fx,boom(1.3,.8),at('owner')+1.25+.09*(s_>0),.5,.4*s_,.3)
-put(fx,spark(1.0),at('years')+.15,.35,-.2,.6);put(fx,spark(1.3),H1,.55,0,.7)
-put(fx,roar(1.9,42,1.1,.72),at('years')+1.45,.85,0,.45);put(fx,roar(1.8,84,.8,1.0),at('years')+1.48,.33,.1,.45)
-put(fx,foot(1.5),at('bowed')+.6,.6,.2,.2);put(fx,roar(.6,120,.6,1.4),at('bowed')+.2,.14,.3,.2)
-put(fx,foot(1.4),at('sorry')-.02,.5,0,.2);put(fx,foot(1.5),at('gave2')+.8,.55);put2(crowd(1.0,True,16),at('callback',2)+.35,.2,.2)
-put(fx,spark(.6),at('callback')+1.1,.25,.2,.5);put2(crowd(T-at('loop')+.3,False,22),at('loop')-.3,.12,.2)
+put(fx,roar(1.4,36,1,.62),at('want')+.3,.22,0,.5);put(fx,spark(.8),at('friend')+.1,.35,.1,.6)
+put(fx,roar(2.2,32,1,.55),at('nobody')+.5,.16,0,.6)
+for k in range(8):put(fx,foot(),at('stole')-.05+k*.24,.34,.12*(-1)**k,.15)
+put(fx,spark(.7),at('obey')-.05,.35,.2,.5);put(fx,roar(.8,66,1),at('obey',4)+.1,.26,-.2,.3)
+put2(crowd(1.5,False,26,1.1),at('ran')-.1,.22,.25)
+for k in range(9):put(fx,foot(1.2),at('ran')+k*.15,.34,.4*(-1)**k,.15)
+put(fx,roar(1.7,40,1,.68),at('hand')-.1,.4,0,.5);put(fx,flame(1.5),at('hand')+.1,.25,0,.3)
+put(fx,spark(1.2),at('knew')+.3,.32,0,.7);put(fx,crack(.3),at('warm')+1.9,.2,.1,.3)
+put(fx,roar(1.6,42,1.1,.72),BK-.15,.8,0,.45)
+put(fx,foot(1.5),at('just')-.05,.5,0,.2);put2(crowd(1.2,False,22),at('job')-.05,.14,.2)
+def squeak(f,d=.13):t=tt(d);return np.sin(2*np.pi*np.cumsum(f*(1+.35*t/d))/SR)*env(d,.02,.05)*.4
+for k in range(9):put(fx,squeak(1500 if k%2 else 1250),at('polish')+k*.21,.22,.2,.1)
+put2(crowd(1.7,True,22),at('polish')+.3,.22,.2)
+for k in range(5):put(fx,roar(.22,95,.7,1.2),at('dragon')+.25+k*.26,.24,.2,.2)
+put2(crowd(1.2,True,18),at('spot')+.75,.22,.2);put2(crowd(T-at('loop')+.3,False,22),at('loop')-.3,.13,.2)
 W2=int(.4*SR)
 
 # reverb
@@ -254,7 +137,7 @@ rev=np.stack([fftconvolve(wet[:,c],ir[:,c])[:N] for c in(0,1)],1);rev=np.stack([
 v,_=sf.read('audio/voice.wav');v=np.pad(v,(0,N-len(v)))
 v=v+.35*filt(v,3200,'hp')
 # low octave double on the power lines
-for a in('eye','years'):
+for a in('back',):
     i,j=int(L[a]['t']*SR),int(L[a]['e']*SR);s=v[i:j];lo=resample_poly(s,3,2)
     # overlap-add stretch back to the original length
     W=2400;out=np.zeros(len(s)+W);hop=W//2;w=np.hanning(W)
@@ -263,13 +146,13 @@ for a in('eye','years'):
     v[i:j]+=out[:len(s)]*.55
     wet_v=np.stack([fftconvolve(v[i:j],ir[:,c]) for c in(0,1)],1)*.10;e=min(N,i+len(wet_v));rev[i:e]+=wet_v[:e-i]
 rmsv=np.sqrt((v[np.abs(v)>.02]**2).mean());v*=.16/rmsv;v=np.tanh(v*1.6)/1.6*1.15
-ga=np.full(N,.47);ga[int((at("years")+1.08)*SR):int((at("sorry")-.1)*SR)]=.66
-ga=np.convolve(ga,np.ones(2400)/2400,"same");bed=mus*ga[:,None]+rev*.62
+bed=mus*.40+rev*.55
 # duck under voice
 e=np.abs(v);k=int(.02*SR);e=np.convolve(e,np.ones(k)/k,'same');sm=sosfilt(butter(1,5,fs=SR,output='sos'),np.clip(e/.05,0,1));duck=1-.68*np.clip(sm,0,1)
-mix=bed*duck[:,None]+fx*.85*(1-.3*np.clip(sm,0,1))[:,None]+v[:,None]
+duckt=1-.62*np.clip(sm,0,1)
+mix=bed*duck[:,None]+trk*duckt[:,None]+fx*.85*(1-.3*np.clip(sm,0,1))[:,None]+v[:,None]
 mix=mix[:int(round(T*30)/30*SR)];f=int(.012*SR);mix[-f:]*=np.linspace(1,0,f)[:,None]
 print('voice rms',np.sqrt((v[np.abs(v)>.02]**2).mean()))
-for a in('hook','drake','rockboy','warm','burn','eye','years','sorry','gave2','loop'):
-    i,j=int(L[a]['t']*SR),int(L[a]['e']*SR);print(a,'voice %.3f bed %.3f fx %.3f'%tuple(np.sqrt((x[i:j]**2).mean()) for x in(v,bed*duck[:,None],fx*.85)))
+for a in L:
+    i,j=int(L[a]['t']*SR),int(L[a]['e']*SR);print(a,'voice %.3f bed %.3f fx %.3f'%tuple(np.sqrt((x[i:j]**2).mean()) for x in(v,trk*duckt[:,None],fx*.85)))
 mix=np.tanh(mix*1.05);sf.write('audio/mix.wav',mix,SR,subtype='PCM_24')
