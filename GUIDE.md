@@ -5,7 +5,7 @@ Everything is code and free: three.js picture, Kokoro voice, sound effects synth
 Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside service, plus the owner's own Google Sheet uploader.
 
 ## The owner's rules
-1. One story a day, told in 2 parts (Part 1 and Part 2), 9:16, 30 fps, each about 1 minute: 55-59.5 s, never 60 s or more (YouTube blocks longer Shorts that get a music claim). Render at 1440x2560 (`JW=1440 bash all.sh`).
+1. THREE stories a day, 6 Shorts (owner, 29 Dec 2026), each told in 2 parts (Part 1 and Part 2), 9:16, 30 fps, each about 1 minute: 55-59.5 s, never 60 s or more (YouTube blocks longer Shorts that get a music claim). Render at 1440x2560 (`JW=1440 bash all.sh`).
 2. STORY (owner, 28 Dec 2026: "more interesting better story so that people get attached to the character"). Give the hero a name, one person or thing they love, and one simple wish. Show a small kind moment first, then take something away. Humiliation, then power, then satisfying revenge that is funny or kind.
    The first line may say "In this world..." once. NEVER say "in this world" again at the end, and never end by looping back to it.
    Part 1 ENDS ON A CLIFFHANGER: a question or shock in the last 3 seconds, then cut to black. Don't explain it. Part 2 answers it, and also ends with a small new hook.
@@ -62,8 +62,9 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 
 ## Publishing
 - A row with Status REVIEW or CANCELLED belongs to the owner's decision: never change it or schedule it.
-- Never more than 2 Shorts a day in total: count every row that is WAITING or SCHEDULED for that date, and use the next free day.
-- Put the two videos and two thumbnails on a new branch `videos-YYYY-MM-DD` of this repo (files under 100 MB, no spaces in names). Links: https://raw.githubusercontent.com/Nawajis78/jihanxd-videos/videos-YYYY-MM-DD/NAME. Check that a range request answers 206.
+- Never more than 6 Shorts a day in total: count every row that is WAITING or SCHEDULED for that date. Times in IST, one pair per story: 11:30 and 13:30, 15:30 and 17:30, 19:30 and 21:30. Take the first pair that is free, today or later.
+- THUMBNAILS: the sheet's script sets them by itself, but only after YouTube has finished processing the Short (YouTube drops a thumbnail that arrives earlier and shows a random frame). YouTube also limits how many can be set in a short time; then column H says "thumbnail waits" and the script tries again every hour. So upload early. Column F must hold the working JPG link.
+- Put the two videos and two thumbnails on a new branch `videos-YYYY-MM-DD-NNN` (NNN = story number) of this repo (files under 100 MB, no spaces in names). Links: https://raw.githubusercontent.com/Nawajis78/jihanxd-videos/videos-YYYY-MM-DD-NNN/NAME. Check that a range request answers 206.
 - Uploader sheet: "JihanXD Uploader", spreadsheetId 1vyoh4mk90PcGmI22EhpcPqfqj5X4iBK9K24y0StIXoc, tab Sheet1. Columns A-K: Status, Title, Description, Publish at, Video link, Thumbnail link, Video ID, Message, Session, Tries, Tags.
 - Add rows below the last one. Publish at is text like 2026-12-30T17:30:00+05:30, at least 45 minutes ahead. Write column A = WAITING last. Leave G-J empty. TEST in Publish at makes a private test.
 - Never change old rows, and never set a row with a Video ID back to WAITING. Never touch the CuHan or FactChecks sheets.
