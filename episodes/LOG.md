@@ -11,3 +11,13 @@
 | 004 | The Memory Shop, Part 2 | same | Mom remembers for both; Grin sold his own memories first; she hums and all jars break; terrible pancakes; one jar never broke: there are two Theos | Mister Grin | Scheduled 29 Dec 2026, 22:00 IST, youtu.be/VkfPcek5Z2g |
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
+
+## Used stories and endings (never use any of these again, also not with other names or objects)
+| # | Humiliation | Where the power comes from | How the villain pays | Ending and last hook |
+|---|---|---|---|---|
+| 001 | His egg never hatches | The worthless thing is part of a giant who heard him every night | Must keep a rock warm for a year | The rock moves |
+| 002 | The only zero in the city | The zero is a halo; he once gave his number away; all numbers fly to him | Makes paper halos for the little sister | Hero saves the people who laughed; everyone is equal; lift rings from floor -1 |
+| 003 | Weakest class, a candle | Many small lights join into one big one; lost dad had the same power | Walks the dog | The monster is a cold puppy; a third candle is her mother |
+| 004 | Forgotten by his own mom | A mother's song brings the memories back | Had sold his own memories first | All jars break, bad pancakes; one jar left, there are two Theos |
+
+Patterns that are used up because they came back in several stories: "the useless thing was secretly the strongest", a lost or forgetting parent as the big reveal, the villain gets a funny little chore, everyone's power flows together, a last object or person that is mysteriously still there.
