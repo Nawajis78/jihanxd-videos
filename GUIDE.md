@@ -38,7 +38,7 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
 8. TITLES: short and in the style that is popular now, e.g. "In This World, Every Kid Hatches a Beast. Mine Was a ROCK 😳 (Part 1)". Max 100 characters, 1-2 emojis.
    HASHTAGS (researched 29 Dec 2026). Use 3 to 5, only true ones. YouTube shows up to three above the title.
    - In the title, after "(Part 1)", if it still fits in 100 characters: two of them, #robloxstory first, then #inthisworld or #inthistown (the one that matches the first line of the story). Never shorten a good title to fit them.
-   - Description, in this order: #robloxstory, then #inthisworld or #inthistown, #robloxanimation, #roblox, and one that fits this story (#sad, #funny, #mystery or #aura). Add #ncs only when an NCS song is used.
+   - Description, in this order: #robloxstory, then #inthisworld or #inthistown, #robloxanimation, #roblox, and one that fits this story (#sad, #funny, #mystery or #aura). Add #ncs only when an NCS song is used; then leave out #roblox so that it stays at 5.
    - Leave out #shorts (YouTube doesn't need it; in a study of 916,086 Shorts, titles with it had 9% fewer big hits), #fyp, #viral, #trending, and names of games, brands or other creators.
    - Seen on big Shorts of this kind (tubestats.io, Dec 2026): #inthistown #robloxstory #robloxinthistown (3.7M and 5.7M views), #roblox #robloxstory (20.2M), #roblox #robloxanimation #funny #robloxstory (4.5M). Hashtags only help sorting; the first second and the story bring the views.
    - Tags in column K: 5-8 true ones. YouTube says they play a minimal role.
