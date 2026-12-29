@@ -29,7 +29,7 @@ export function drawFace(g,S,f){
       g.strokeStyle=ink;g.lineWidth=8;g.beginPath();g.ellipse(0,0,w+4,h+4,0,Math.PI*1.08,Math.PI*1.92);g.stroke();
       if(f.eye==='half'){g.lineWidth=9;g.beginPath();g.moveTo(-w-4,-9);g.lineTo(w+4,-9);g.stroke()}}
     if(f.tear){g.fillStyle='#8fdcff';g.beginPath();g.ellipse(s*4,36+f.tear*34,7,11,0,0,7);g.fill()}
-    if(f.stream){const L=78*Math.min(1,f.stream);g.fillStyle='rgba(150,218,255,.86)';g.strokeStyle='rgba(60,140,205,.75)';g.lineWidth=2.5;g.beginPath();g.moveTo(s*2-7,26);g.bezierCurveTo(s*2-9,26+L*.5,s*9-9,26+L*.6,s*9-9,26+L);g.arc(s*9,26+L,9,Math.PI,0,true);g.bezierCurveTo(s*9+9,26+L*.6,s*2+9,26+L*.5,s*2+7,26);g.closePath();g.fill();g.stroke();g.fillStyle='rgba(255,255,255,.9)';g.beginPath();g.ellipse(s*9-3,24+L,2.5,4,0,0,7);g.fill()}
+    if(f.stream){g.save();if(f.upTears)g.scale(1,-1);const L=78*Math.min(1,f.stream);g.fillStyle='rgba(150,218,255,.86)';g.strokeStyle='rgba(60,140,205,.75)';g.lineWidth=2.5;g.beginPath();g.moveTo(s*2-7,26);g.bezierCurveTo(s*2-9,26+L*.5,s*9-9,26+L*.6,s*9-9,26+L);g.arc(s*9,26+L,9,Math.PI,0,true);g.bezierCurveTo(s*9+9,26+L*.6,s*2+9,26+L*.5,s*2+7,26);g.closePath();g.fill();g.stroke();g.fillStyle='rgba(255,255,255,.9)';g.beginPath();g.ellipse(s*9-3,24+L,2.5,4,0,0,7);g.fill();g.restore()}
     if(f.bags){g.strokeStyle='rgba(70,30,45,'+.55*f.bags+')';g.lineWidth=4.5;for(const q of[0,1]){g.beginPath();g.moveTo(-20+q*4,36+q*9);g.quadraticCurveTo(0,47+q*9,20-q*4,36+q*9);g.stroke()}}
     if(f.stress){g.strokeStyle='rgba(60,25,35,'+.6*f.stress+')';g.lineWidth=4;for(const q of[0,1,2]){g.beginPath();g.moveTo(s*(31+q*3),-6+q*13);g.lineTo(s*(41+q*4),-11+q*15);g.stroke()}}
     // brow
@@ -88,6 +88,8 @@ export function hair(style,c,seed=1){const G=new THREE.Group(),r=rng(seed);const
     for(let i=0;i<9;i++){const x=.56-i*.14;l.push([x,1.12,.5,2.35+r()*.08,0,-.95+(r()-.5)*.12,.36+i*.022,.17])}for(let j=0;j<2;j++)for(let i=0;i<7;i++)l.push([-.5+i*.167,.94-j*.24,-.6,-2.85,0,(r()-.5)*.2,.46,.19]);for(const s of[-1,1])for(let i=0;i<3;i++)l.push([s*.59,.98,.26-i*.24,2.7,0,s*.08,.4,.14])}
   if(style==='pigtails'){cap(.36);back(.6);for(let i=0;i<8;i++){const x=-.5+i*.143;l.push([x,1.04,.52,2.98,0,x*.35,.32+Math.abs(x)*.3+r()*.06,.15])}
     for(const s of[-1,1]){const k=add(new THREE.IcosahedronGeometry(.13,1));k.position.set(s*.68,.98,-.12);for(let i=0;i<7;i++){const a=i/7*6.28;l.push([s*(.8+.1*Math.cos(a)),1.02+.08*Math.sin(a),-.12+.12*Math.sin(a),2.7+.25*Math.sin(a),0,s*(.55+.28*Math.cos(a)),.85+r()*.15,.17])}l.push([s*.58,.98,.34,3.05,0,0,.5,.13])}}
+  if(style==='pigtailsUp'){cap(.36);back(.6);for(let i=0;i<8;i++){const x=-.5+i*.143;l.push([x,1.04,.52,2.98,0,x*.35,.32+Math.abs(x)*.3+r()*.06,.15])}
+    for(const s of[-1,1]){const k=add(new THREE.IcosahedronGeometry(.13,1));k.position.set(s*.62,1.0,-.12);for(let i=0;i<7;i++){const a=i/7*6.28;l.push([s*(.66+.1*Math.cos(a)),1.0+.08*Math.sin(a),-.12+.12*Math.sin(a),.22*Math.sin(a),0,-s*(.38+.24*Math.cos(a)),.95+r()*.15,.17])}l.push([s*.58,.98,.34,3.05,0,0,.5,.13])}}
   if(l.length)add(hairGeo(l));return G}
 
 /* ---------- characters ---------- */

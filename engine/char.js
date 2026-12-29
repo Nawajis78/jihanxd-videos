@@ -56,7 +56,7 @@ export class Char{
  finish(t,talk){const f=this.f;f.blink=((t*.9+(this.o.seed||1)*.37)%2.7)<.12&&f.eye==='open';if(talk!=null)f.open=talk;const k=JSON.stringify(f);if(k!==this.k){this.k=k;drawFace(this.fc.getContext('2d'),512,f);this.ft.needsUpdate=true}
   this.fm.emissive.set(f.glow?'#b46bff':'#000');this.fm.emissiveMap=f.glow?this.ft:null;this.fm.emissiveIntensity=f.glow?7*f.glow:0;if(!!f.glow!==this.g){this.g=!!f.glow;this.fm.needsUpdate=true}
   if(this.cape){const p=this.cape.geometry.attributes.position,q=this.capeP,w=this.wind||.5;for(let i=0;i<p.count;i++){const y=-q[i*3+1]/2.3;p.setZ(i,-(y*.25+Math.sin(t*5-y*4+q[i*3]*1.5)*.13*y*w*2+y*y*.5*w));p.setX(i,q[i*3]*(1+y*.25))}p.needsUpdate=true;this.cape.geometry.computeVertexNormals()}
-  if(this.scarfT)this.scarfT.rotation.set(-.1-.08*Math.sin(t*3.2)-(this.sw||0)*.5,0,.1+.07*Math.sin(t*2.7))}
+  if(this.scarfT)this.scarfT.position.set(this.scarfUp?.5:.3,1.32,this.scarfUp?-.62:.43);if(this.scarfT)this.scarfUp?this.scarfT.rotation.set(3.0+.16*Math.sin(t*3.2),0,.42+.2*Math.sin(t*2.7)):this.scarfT.rotation.set(-.1-.08*Math.sin(t*3.2)-(this.sw||0)*.5,0,.1+.07*Math.sin(t*2.7))}
 }
 /* ---------- beasts ---------- */
 export class Beast{
