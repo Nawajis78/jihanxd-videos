@@ -10,12 +10,7 @@ const g=document.getElementById('c').getContext('2d');const words=TL.lines.flatM
 words.forEach((w,i)=>{const n=words[i+1];w.end=n&&n.t-w.e<.5?n.t:w.e+.25});
 const hot=sh.cap?.hot||/^(BEAST|DRAGON|HEART|GRANDMA|EGG|WARM|YEAR|NEVER|ROCK|EMPTY|LEFT|BATTLE|FIRE|MOVED|EYE|SKY|HUGE|NAME|GIANT|GIANT'S|BLIND|FALLING|RAN|HIM|HANDS|HUGGED|STOPPED|INCH)$/;
 const VC=sh.cap?.voices||{bm_george:'#c9a2ff',bf_emma:'#ffc9a3',am_fenrir:'#ff6a5a',af_heart:'#8fd0ff',am_puck:'#ffb04a',af_jessica:'#9af0b8'};
-function cap(t){const w=words.find(w=>t>=w.t-.03&&t<w.end-.03);if(!w)return;const q=t-w.t+.03,k=back(q/.13),em=w.em||'',loud=/^(furious|shout|shock|panic|despair|excited|angry)$/.test(em),quiet=/^(whisper|sad|cry|awe|relieved)$/.test(em);
- // the caption acts too: shouting is bigger, tilted and shakes, whispering is small, crying trembles
- let px=(loud?138:quiet?90:104)*(w.st?1.12:1);g.font=px+'px LG';const m=g.measureText(w.w).width;if(m>940)px=Math.floor(px*940/m);const s=lerpS(k)*(loud?1+.22*Math.exp(-q*9):1);const sh1=loud?9*Math.exp(-q*3.2)+2.5:/^(cry|scared)$/.test(em)?2.2:0;
- g.save();g.scale(K,K);g.translate(540+sh1*Math.sin(t*83),sh.S.cap+sh1*Math.sin(t*97+1));g.rotate(loud?-.035+.02*Math.sin(t*71)*Math.exp(-q*4):0);g.scale(s,s);g.globalAlpha=em==='whisper'?.9:1;g.font=px+'px LG';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
- if(loud){g.lineWidth=px*.36;g.strokeStyle='#d3151c';g.strokeText(w.w,0,0)}
- g.lineWidth=px*.23;g.strokeStyle='#17101c';g.shadowColor='rgba(0,0,0,.45)';g.shadowOffsetY=9;g.shadowBlur=10;g.strokeText(w.w,0,0);g.shadowColor='transparent';g.fillStyle=VC[w.who]||(loud||hot.test(w.w.replace(/[!?]/g,''))||hot.test(w.w)?'#ffd34d':'#fff');g.fillText(w.w,0,0);g.restore()}
+function cap(t){const w=words.find(w=>t>=w.t-.03&&t<w.end-.03);if(!w)return;const k=back((t-w.t+.03)/.13);const s=lerpS(k);let px=104;g.font=px+'px LG';const m=g.measureText(w.w).width;if(m>900)px=Math.floor(px*900/m);g.save();g.scale(K,K);g.translate(540,sh.S.cap);g.scale(s,s);g.font=px+'px LG';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=24;g.strokeStyle='#17101c';g.shadowColor='rgba(0,0,0,.45)';g.shadowOffsetY=9;g.shadowBlur=10;g.strokeText(w.w,0,0);g.shadowColor='transparent';g.fillStyle=VC[w.who]||(hot.test(w.w)?'#ffd34d':'#fff');g.fillText(w.w,0,0);g.restore()}
 const lerpS=k=>.72+.28*k;
 window.T=TL.T;window.shots=()=>sh.shots.map(s=>[s.t,s.end]);
 window.draw=(t,q=.93,captions=true)=>{const i=sh.apply(t),S=sh.S;cam.near=.15;cam.updateProjectionMatrix();cam.updateMatrixWorld();
