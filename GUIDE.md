@@ -57,6 +57,9 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 - Check the voice by machine: `pip install faster-whisper`, model base.en, pass the wav as a 16 kHz array. Do it on the voice and again on the final mix.
 - Music "Fearless" by Lost Sky (ncs.io/fearless, 194M Spotify plays, no singing, D# minor): soft beat at 17.42 s, second beat at 34.93 s, drops at 52.33 s and 139.6 s, calm part at 89 s. Piano from code must be moved to the key of the track.
 
+- Time on 2 cores: about 38 minutes of rendering per part at 1440. Join and encode in the background (3-8 minutes); a command killed at 10 minutes leaves a broken mp4, so always check the length with ffprobe. To change one shot, delete only its `seg/` files and render those again.
+- The uploader takes one row per check, so the second part becomes SCHEDULED about 10 minutes after the first.
+
 ## Publishing
 - A row with Status REVIEW or CANCELLED belongs to the owner's decision: never change it or schedule it.
 - Never more than 2 Shorts a day in total: count every row that is WAITING or SCHEDULED for that date, and use the next free day.
