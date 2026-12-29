@@ -5,12 +5,15 @@ Everything is code and free: three.js picture, Kokoro voice, sound effects synth
 Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside service, plus the owner's own Google Sheet uploader.
 
 ## The owner's rules
-1. THREE stories a day, 6 Shorts (owner, 29 Dec 2026), each told in 2 parts (Part 1 and Part 2), 9:16, 30 fps, each about 1 minute: 55-59.5 s, never 60 s or more (YouTube blocks longer Shorts that get a music claim). Render at 1440x2560 (`JW=1440 bash all.sh`).
-2. STORY (owner, 28 Dec 2026: "more interesting better story so that people get attached to the character"). Give the hero a name, one person or thing they love, and one simple wish. Show a small kind moment first, then take something away. Humiliation, then power, then satisfying revenge that is funny or kind.
+1. ONE story a day, 2 Shorts (owner, evening of 29 Dec 2026; this replaces three stories a day: fewer, better videos), told in 2 parts (Part 1 and Part 2), 9:16, 30 fps, each about 1 minute: 55-59.5 s, never 60 s or more (YouTube blocks longer Shorts that get a music claim). Render at 1440x2560 (`JW=1440 bash all.sh`).
+2. STORY (owner, 28 Dec 2026: "more interesting better story so that people get attached to the character"). Give the hero a name, one person or thing they love, and one simple wish. Show a small kind moment first, then take something away.
+   FIRST SECOND (owner, 29 Dec 2026): both parts open on their most dramatic picture, already moving, with a voice line within 0.4 s. No calm establishing shot, no slow fade, no explaining first. The small kind moment and the rule of the world come right after it.
+   EACH PART WORKS ALONE: many people see Part 2 first. Part 1 gives a small win or answer before its cliffhanger. Part 2 is clear to someone who never saw Part 1.
+   PLOT SHAPE: "humiliation, power, revenge" at most every second story, and never two in a row. Between them use another shape: a mystery, a funny mistake, a hard choice, a friendship, a race against time, a secret rule. Write the shape in LOG.md. Reason: YouTube can refuse to monetise channels whose characters go through the same situation with the same outcome again and again.
    The first line may say "In this world..." once. NEVER say "in this world" again at the end, and never end by looping back to it.
    Part 1 ENDS ON A CLIFFHANGER: a question or shock in the last 3 seconds, then cut to black. Don't explain it. Part 2 answers it, and also ends with a small new hook.
-   Part 2 opens with a 2 s recap.
-   POWER SYSTEMS (owner, 28 Dec 2026, for SOME videos, not all): build the world on a clear ranking everyone understands in one line. Examples: S-tier heroes, S-class to F-class ranks, power levels with numbers (a normal hero is 100, the best is 1000), or element classes such as fire, ice, shadow. Use one system per story and explain it in the first 5 s. Show it on screen as our own glowing rank badge, level number or class colour above the head, never a design from a game or anime. The rank drives the feeling: the hero is judged by it, and the cliffhanger can be the number changing, breaking or being hidden. The person they love matters more than the rank. Story 002 should use one; after that mix them with other kinds of worlds, and never repeat a system the same way.
+   Part 2 opens on its own shock, then one short recap line (about 2 s) that tells a new viewer who the hero is and what is wrong.
+   POWER SYSTEMS (owner, 28 Dec 2026, for SOME videos, not all): build the world on a clear ranking everyone understands in one line. Examples: S-tier heroes, S-class to F-class ranks, power levels with numbers (a normal hero is 100, the best is 1000), or element classes such as fire, ice, shadow. Use one system per story and explain it in one line within the first 8 s, after the opening shock. Show it on screen as our own glowing rank badge, level number or class colour above the head, never a design from a game or anime. The rank drives the feeling: the hero is judged by it, and the cliffhanger can be the number changing, breaking or being hidden. The person they love matters more than the rank. Story 002 should use one; after that mix them with other kinds of worlds, and never repeat a system the same way.
 3. Look: match episode 001 in its remade form (episodes/001-rock-boy/). Block characters with detailed clothes, real sets, cinematic lighting. New characters, sets and creatures for each story where possible.
    LIGHT (owner's reference: instagram.com/reel/DhIPnUJTQlO): faces are always lit by a warm key light (`warm()`), so skin looks like skin even in purple or blue scenes. Warm lamp or fire inside, cool blue night outside. Cold light without warmth only for loss.
    FACES: change the expression inside a shot, and push it: `water` (wet eyes), `stream` (running tears), `bags`, `stress` (wrinkles), `sweat`, eye `tiny` (shock), mouth `quiver`, `sob`, `shout`. Go to an extreme close-up for each strong feeling and hold it 0.5-1 s after the line.
@@ -23,7 +26,7 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
    - NORMAL stories (funny, cosy, adventure): "harinezumi" by waera (ncs.io/harinezumi).
    - NEVER again: "Sky High" by Elektronomia (the owner called it "the worst possible song") or anything bright, happy and melodic like it.
    - NOT allowed: "True Aura (Super Slowed)" by Idle Merchant RNG (youtu.be/_9SwTOYiVBg). The owner likes it, but it is another creator's own track without permission to reuse. Don't download it or copy its melody unless this line says the creator has said yes.
-   - Of the three stories in a day, make them different kinds where you can.
+   - Change the kind from day to day where you can.
    - Pattern (see `track()` in episodes/001-rock-boy/part2/audio.py): drop under the hook, quiet part under the humiliation and sad lines, build, silence or a boom, then the drop exactly on the power moment and to the end. Our own code still makes the sound effects.
    - Leave real silence before the biggest line. Voices must stay clearly above the music.
    - Only cut a track to fit, no other changes. Never commit music files to this repo. "No copyright" in a video title is not proof: read the licence on the source's own page (ncs.io/usage-policy, scottbuckley.com.au/library/using-this-music).
@@ -33,7 +36,12 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
    - ncs.io sometimes refuses downloads (403 or 429) after a few requests. Download only the one song you need. If it is refused, wait 5 minutes and try once more, at most 3 tries. If it still fails, make an EMOTIONAL story with Moonlight instead.
 7. THUMBNAIL for every Short: made in `studio.html` (see `thumb1`), 1080x1920 JPG under 2 MB, 2-4 huge words, one shocked or powerful face, one glowing object, and a red badge that says PART 1 or PART 2. The title says the part too.
 8. TITLES: short and in the style that is popular now, e.g. "In This World, Every Kid Hatches a Beast. Mine Was a ROCK 😳 (Part 1)". Max 100 characters, 1-2 emojis.
-   Hashtags at the end of the description: #inthisworld #inthistown #robloxstory #robloxanimation #roblox #animation #aura #ncs #shorts (at most 10, only true ones).
+   HASHTAGS (researched 29 Dec 2026). Use 3 to 5, only true ones. YouTube shows up to three above the title.
+   - In the title, after "(Part 1)", if it still fits in 100 characters: two of them, #robloxstory first, then #inthisworld or #inthistown (the one that matches the first line of the story). Never shorten a good title to fit them.
+   - Description, in this order: #robloxstory, then #inthisworld or #inthistown, #robloxanimation, #roblox, and one that fits this story (#sad, #funny, #mystery or #aura). Add #ncs only when an NCS song is used.
+   - Leave out #shorts (YouTube doesn't need it; in a study of 916,086 Shorts, titles with it had 9% fewer big hits), #fyp, #viral, #trending, and names of games, brands or other creators.
+   - Seen on big Shorts of this kind (tubestats.io, Dec 2026): #inthistown #robloxstory #robloxinthistown (3.7M and 5.7M views), #roblox #robloxstory (20.2M), #roblox #robloxanimation #funny #robloxstory (4.5M). Hashtags only help sorting; the first second and the story bring the views.
+   - Tags in column K: 5-8 true ones. YouTube says they play a minimal role.
 9. The picture is Roblox-STYLE. Never use the Roblox logo, official avatars or items, and put this line in every description: "Fan-style animation. Not affiliated with or endorsed by Roblox Corporation."
 
 ## Style reference from the owner (28 Dec 2026)
@@ -69,7 +77,7 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 
 ## Publishing
 - A row with Status REVIEW or CANCELLED belongs to the owner's decision: never change it or schedule it.
-- Never more than 6 Shorts a day in total: count every row that is WAITING or SCHEDULED for that date. Times in IST, one pair per story: 11:30 and 13:30, 15:30 and 17:30, 19:30 and 21:30. Take the first pair that is free, today or later.
+- Never more than 2 Shorts (one story) a day in total: count every row that is WAITING or SCHEDULED for that date, and use the next date if it already has one. Times in IST: 19:30 and 21:30; if Part 1 would be less than 45 minutes away, use the next free date.
 - THUMBNAILS: the sheet's script sets them by itself, but only after YouTube has finished processing the Short (YouTube drops a thumbnail that arrives earlier and shows a random frame). YouTube also limits how many can be set in a short time; then column H says "thumbnail waits" and the script tries again every hour. So upload early. Column F must hold the working JPG link.
 - UPLOAD LIMIT: on 29 Dec 2026 YouTube refused the 11th upload in about 24 hours (uploadLimitExceeded). So no extra or test uploads. Column H then says "upload waits", the row stays WAITING and the script tries again after 2 hours. If the publish time would come too close, move both parts to the next free pair.
 - Put the two videos and two thumbnails on a new branch `videos-YYYY-MM-DD-NNN` (NNN = story number) of this repo (files under 100 MB, no spaces in names). Links: https://raw.githubusercontent.com/Nawajis78/jihanxd-videos/videos-YYYY-MM-DD-NNN/NAME. Check that a range request answers 206.
