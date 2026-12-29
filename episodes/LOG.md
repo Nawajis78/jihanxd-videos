@@ -10,6 +10,8 @@
 | 004 | The Memory Shop, Part 1 | You pay with memories, kept in glowing jars | Mom sold every memory but Theo, then him; he swaps his memory of her for hers of him, writes TRUST HER on his hand: "do I know you?" | Mister Grin | Scheduled 29 Dec 2026, 19:00 IST, youtu.be/maBaQATtFJc |
 | 004 | The Memory Shop, Part 2 | same | Mom remembers for both; Grin sold his own memories first; she hums and all jars break; terrible pancakes; one jar never broke: there are two Theos | Mister Grin | Scheduled 29 Dec 2026, 22:00 IST, youtu.be/VkfPcek5Z2g |
 
+005 | in progress | started 30 Dec 2026 04:55 IST | The Sky Fee: gravity costs money, no pay = you fall into the sky. Two friends share one pair of boots. Twist: the town hangs upside down under a flying rock, falling up means falling home; boots are magnets; the thunder was the lost people shouting 'jump'. Ending: everybody lets go and jumps, the landlord cannot let go of his gold and rules an empty town; hook: a boot as big as a house lands.
+
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
 ## Used stories and endings (never use any of these again, also not with other names or objects)
