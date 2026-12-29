@@ -1,7 +1,7 @@
 # JihanXD - how every video is made
 
 Channel: JihanXD-roblox, https://www.youtube.com/channel/UCP4AuW6ZlQiFr7xxj7Rm21A
-Everything is code and free: three.js picture, Kokoro voice, sound effects synthesised in `audio.py`, music from ncs.io (rule 6).
+Everything is code and free: three.js picture, Kokoro voice, sound effects synthesised in `audio.py`, free licensed music (rule 6).
 Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside service, plus the owner's own Google Sheet uploader.
 
 ## The owner's rules
@@ -17,17 +17,20 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
 4. VOICES: every character has their own voice and keeps it. Narrator/hero `am_adam` pitch 1.15. Rock Boy cast: grandma `bf_emma` .95, Drake `am_fenrir` 1.02, Luna `af_heart` 1.05, kids `am_puck` 1.10 and `af_jessica` 1.06, giant `bm_george` .78. At least 4 different voices per story, and characters speak their own lines instead of the narrator telling them. Each voice has its own caption colour (map in index.html).
 5. EMOTION: in emotional lines always use an emotion preset (7th value of a line in `voice.py`): sad, soft, whisper, cry, scared, angry, shout, epic, happy. At least half of all lines need one. Give those lines longer gaps, slower camera, piano, and a matching face.
    The owner tried a stronger acting style on 29 Dec 2026 (pitch-shaped shouting, big shaking captions) and rejected it: keep these voices, presets and captions as they are.
-6. Music: the owner rejected our own synthesised beats (28 Dec 2026). Use POPULAR tracks that are free to use, from ncs.io (NoCopyrightSounds). Their policy (ncs.io/usage-policy) lets small creators monetise YouTube videos with them.
-   - Aura stories: popular phonk, first choice "FAVELA" (slowed) by MXZI, Deno: `bash engine/music.sh favela slowed`. In that version the full drop is at 124.0 s, the build before it starts at about 98 s and the first beat section at 5.45 s. The owner wants ONE signature song for aura stories, not a new random one each time (29 Dec 2026), so every aura story uses FAVELA (slowed); cut it differently each time.
-     The song the owner really wants is "True Aura (Super Slowed)" by Idle Merchant RNG (youtu.be/_9SwTOYiVBg). It is another creator's own track and its page gives no permission to reuse it, so do NOT use it, copy its melody or download it until this line says that the creator has said yes.
-     It is still a good guide to the sound: very slow, heavy bass, dark, one huge drop on the power moment.
-   - Stories in between may use other NCS tracks only when they are not aura stories.
-   - Stories that are not aura (funny, sad, cosy): never the aura phonk. The owner sent instagram.com/reel/DhK7zOrBmt_ as the example of that sound. Instagram calls it only "Original audio", so the song is unknown and not usable. First choice instead: "harinezumi" by waera (nu-jazz, ncs.io/harinezumi, 7.2M Spotify plays). Listen for energy with a loudness plot before cutting it.
-   - Sad and warm scenes: soft piano and strings from code (`pno()` in episodes/001-rock-boy/audio.py), then the licensed track for danger, power and the reveal. Leave real silence before the biggest line.
+6. MUSIC (owner, 28-29 Dec 2026). Never our own synthesised beats, never a different random song each time. Decide first what the story is, then use that group's song:
+   - AURA stories (power, ranks, revenge): "Royalty Funk" (SUPER SLOWED) by LXNGVX, Maestro Chives: `bash engine/music.sh royaltyfunk super-slowed`. Dark quiet beat from 0 s, a little fuller from 16 s and 32 s, THE DROP at 59.90 s (+11 dB) until 92 s, quiet again, second drop at 158.22 s until 188 s. Put 59.90 or 158.22 exactly on the power moment. Spares if the owner wants a change: Montagem Favela (slowed), FAVELA (slowed, full drop at 124.0 s).
+   - EMOTIONAL stories (loss, family, tears): "Moonlight" by Scott Buckley, slow piano and strings: `bash engine/music.sh moonlight`. Starts at 1.84 s, full from 24 s, calm from 156 s, thin and lonely from 224 s. Spares: `ghosts` = "I Walk With Ghosts" (sad strings, grows slowly, fullest 360-460 s) and `snowfall` = "Snowfall" (quiet piano, fullest from 176 s). No phonk in these stories, not even at the reveal: let the strings grow instead.
+   - NORMAL stories (funny, cosy, adventure): "harinezumi" by waera (ncs.io/harinezumi).
+   - NEVER again: "Sky High" by Elektronomia (the owner called it "the worst possible song") or anything bright, happy and melodic like it.
+   - NOT allowed: "True Aura (Super Slowed)" by Idle Merchant RNG (youtu.be/_9SwTOYiVBg). The owner likes it, but it is another creator's own track without permission to reuse. Don't download it or copy its melody unless this line says the creator has said yes.
+   - Of the three stories in a day, make them different kinds where you can.
    - Pattern (see `track()` in episodes/001-rock-boy/part2/audio.py): drop under the hook, quiet part under the humiliation and sad lines, build, silence or a boom, then the drop exactly on the power moment and to the end. Our own code still makes the sound effects.
-   - Only cut a track to fit. Never commit the music file to this repo. "No copyright" in a video title is not proof: read the licence on the source's own page.
-   - REQUIRED in every description, with the line from the track's own page: "Song: ARTIST - TITLE", "Music provided by NoCopyrightSounds @nocopyrightsounds", "Free Download/Stream: https://ncs.io/..." and #ncs.
-   - Never use a famous track without such a licence. 
+   - Leave real silence before the biggest line. Voices must stay clearly above the music.
+   - Only cut a track to fit, no other changes. Never commit music files to this repo. "No copyright" in a video title is not proof: read the licence on the source's own page (ncs.io/usage-policy, scottbuckley.com.au/library/using-this-music).
+   - CREDIT IS REQUIRED in every description, otherwise the video gets a copyright claim.
+     NCS: "Song: LXNGVX, Maestro Chives - Royalty Funk" (or the song used), "Music provided by NoCopyrightSounds @nocopyrightsounds", "Free Download/Stream: https://ncs.io/royaltyfunk", and #ncs.
+     Scott Buckley: "'Moonlight' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au" (no #ncs then).
+   - ncs.io sometimes refuses downloads (403 or 429) after a few requests. Download only the one song you need. If it is refused, wait 5 minutes and try once more, at most 3 tries. If it still fails, make an EMOTIONAL story with Moonlight instead.
 7. THUMBNAIL for every Short: made in `studio.html` (see `thumb1`), 1080x1920 JPG under 2 MB, 2-4 huge words, one shocked or powerful face, one glowing object, and a red badge that says PART 1 or PART 2. The title says the part too.
 8. TITLES: short and in the style that is popular now, e.g. "In This World, Every Kid Hatches a Beast. Mine Was a ROCK 😳 (Part 1)". Max 100 characters, 1-2 emojis.
    Hashtags at the end of the description: #inthisworld #inthistown #robloxstory #robloxanimation #roblox #animation #aura #ncs #shorts (at most 10, only true ones).

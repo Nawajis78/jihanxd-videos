@@ -1,8 +1,18 @@
 #!/bin/bash
-# Fetches an NCS track for a video: bash music.sh favela slowed  ->  /home/claude/music/favela-slowed.wav
-# Never commit the audio file: NCS does not allow the music to be shared on its own.
+# Fetches the music for a video into /home/claude/music:
+#   bash music.sh royaltyfunk super-slowed   (NCS track and version)
+#   bash music.sh moonlight | ghosts | snowfall   (Scott Buckley, CC BY 4.0)
+# Never commit the audio files. Credit lines: GUIDE.md rule 6.
 set -e
 s=$1; v=$2; D=/home/claude/music; mkdir -p $D; cd $D; n=$s${v:+-$v}
-curl -fsSL -c jar -b jar -o page.html "https://ncs.io/$s"
-curl -fsSL -c jar -b jar -e "https://ncs.io/$s" -o "$n.mp3" "https://ncs.io/api/download/$s${v:+?v=$v}"
+B=https://www.scottbuckley.com.au/library/wp-content/uploads
+case $s in
+  moonlight) u=$B/2022/07/Moonlight.mp3;; ghosts) u=$B/2021/04/sb_iwalkwithghosts.mp3;; snowfall) u=$B/2018/12/sb_snowfall.mp3;;
+esac
+if [ ! -s "$n.mp3" ]; then
+  if [ -n "$u" ]; then curl -fsSL -o "$n.part" "$u"
+  else curl -fsSL -c jar -b jar -o page.html "https://ncs.io/$s"; sleep 3
+    curl -fsSL -c jar -b jar -e "https://ncs.io/$s" -o "$n.part" "https://ncs.io/api/download/$s${v:+?v=$v}"; fi
+  mv "$n.part" "$n.mp3"
+fi
 ffmpeg -v error -y -i "$n.mp3" -ar 48000 -ac 2 "$n.wav"; echo "$D/$n.wav"
