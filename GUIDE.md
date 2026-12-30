@@ -61,12 +61,15 @@ Before choosing a story, read "Performance" in episodes/LOG.md and do this in a 
 4. OTHER CREATORS: one search for what works now in "In this town / In this world" stories. Learn the method, never the story, title or characters.
 5. CHANGE ONE THING per story, write it in the table as "tested", and look at the result later. Keep what works, drop what does not.
 
-What we believe now (30 Dec 2026; mostly advice from guides and a few big examples, not proof):
-- The rule must be so simple and strange that a child can repeat it. The biggest known stories have a one-line everyday rule ("nobody steps on the ground"). Avoid worlds that need two or three explanations.
-- More jokes: the format is mostly funny. All our first five stories were sad. Put 2-3 quick visual jokes about the rule in Part 1 before the sad part, and make about every second story mainly funny.
-- Pace: picture changes every 1-2 s in the jokes, longer on the reveal. Speak 160-175 words a minute: 005 had about 190 and is probably too full. Cut lines, not pauses.
-- PART 2 MUST WORK ALONE. A stranger sees it first in the feed. After "Part 2" the first two lines must show, inside the action, who the hero is, what they want and the strange rule. Not a recap of events. The title of Part 2 starts from the rule as well, not from a name or an event only Part 1 explains.
-- Not many uploads on one day: 28 and 29 December had up to six. One story a day is enough.
+What we know now (30 Dec 2026, from vidIQ: our own views and 80 breakout Shorts of this format):
+- None of the 80 breakout Shorts we listed was titled "(Part 1)" or "(Part 2)". Winners tell one complete story in one Short, about 40 s to 2 min 45 s. Our second parts mostly get far fewer views than the first. The owner has been asked whether to change to one complete story; until he answers, keep two parts.
+- Tiny channels can win: 169 subscribers -> 78,000 views (a name disappears if nobody says it), 357 -> 26,000 in 22 hours (only ten words a day), 1,300 -> 92,000 (everyone has a guardian except me).
+- How those are written: the rule is the FIRST sentence. "I" tells the story, a normal kid with a normal family (brother, grandpa, school, lunchbox, dog). A small joke about the rule every one or two sentences for the first third. Then one problem, one kind or brave act, one warm last line. Everyday words, very short sentences, hardly any made-up names, no villain needed.
+- Titles: the rule itself, short, from everyday life. Examples of the pattern: "In This Town, Your Name Disappears", "you can only say TEN words a day". Never copy their rules or stories.
+- PART 2 MUST WORK ALONE. After "Part 2" the first two lines must show, inside the action, who the hero is, what they want and the strange rule. The title of Part 2 starts from the rule as well.
+- Speed is NOT our problem: winners speak about 140-210 words a minute, we speak 160-190. Clear and simple matters more. (An earlier note here said to slow down to 160-175; that was a guess and is withdrawn.)
+- One story a day at most. Before choosing a rule, search vidIQ outliers for it, so that we do not repeat a story another channel already tells.
+- vidIQ gives 150 free credits a month and most calls cost 5. Per run use at most one call for our own Shorts (vidiq_channel_videos) and, once a week, two or three calls to study others. Never use its paid generators, and never post, edit titles or thumbnails or reply to comments with it.
 
 ## Content limits
 Teens and general viewers. No gore, weapons used on people, self-harm, romance, real people, brands or copyrighted characters. Revenge is always funny or clever, never cruel. Never copy another creator's story, title, characters or script. Read `episodes/LOG.md` and never repeat a rule, twist, setting or villain.

@@ -26,12 +26,20 @@ Rock Boy is handled in the project chat with the owner. Scheduled runs never mak
 Patterns that are used up because they came back in several stories: "the useless thing was secretly the strongest", a lost or forgetting parent as the big reveal, the villain gets a funny little chore, everyone's power flows together, a last object or person that is mysteriously still there. Also used now (005): "the place everybody fears is the safe one", jumping after a friend, a scary sound that was people calling. Music so far: Favela, Fearless, Sky High, harinezumi, Moonlight.
 
 ## Performance (never compare promoted with other videos; the owner has promoted 2, which ones is not known yet)
-| Checked | Video | Views | Comments | Promoted | Note |
+Checked 30 Dec 2026, about 12:30 IST, with vidIQ (public numbers, not the traffic source, so promoted views are still mixed in):
+| Video | Published IST | Views | Likes | Likes per 100 views | Promoted |
 |---|---|---|---|---|---|
-| 30 Dec 2026 (owner's screenshot) | 004 Part 2, I Forgot My Own Mom | 4 | 0 | not known | published 29 Dec, 22:00 IST |
-| 30 Dec 2026 (owner's screenshot) | 002 Part 2, Every Number in the City Was MINE | 6 | 0 | not known | published 29 Dec, 20:30 IST |
+| 002 Zero Boy P1 | 29 Dec 17:30 | 2,187 | 47 | 2.1 | not known |
+| 004 Memory Shop P1 | 29 Dec 19:00 | 1,438 | 27 | 1.9 | not known |
+| 003 Candle Girl P1 | 29 Dec 14:00 | 1,255 | 18 | 1.4 | not known |
+| 001 Rock Boy P1 | 28 Dec 19:45 | 1,226 | 19 | 1.5 | not known |
+| 001 Rock Boy P2 | 28 Dec 21:30 | 1,215 | 25 | 2.1 | not known |
+| 003 Candle Girl P2 | 29 Dec 15:45 | 548 | 8 | 1.5 | not known |
+| 002 Zero Boy P2 | 29 Dec 20:30 | 6 | 3 | - | not known |
+| 004 Memory Shop P2 | 29 Dec 22:00 | 4 | 2 | - | not known |
 
-First reading: both weak ones are second parts, their openings and titles need Part 1, and they came out on a day with six Shorts. With 4 and 6 views YouTube has hardly shown them, so this says little about the quality of the story.
+At the same age (14.5 hours): 002 P1 1,876; 003 P1 1,251; 004 P1 1,175; 003 P2 545; 004 P2 4.
+Reading: every first part got over 1,200 views. The last two Shorts of a six-Short day, both second parts, got almost none. No ranking of stories until the two promoted videos are known.
 
 | Story | Words a minute (P1 / P2) | Seconds per shot (P1 / P2) | Tested |
 |---|---|---|---|
