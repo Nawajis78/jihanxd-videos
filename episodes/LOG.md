@@ -26,21 +26,22 @@ Rock Boy is handled in the project chat with the owner. Scheduled runs never mak
 
 Patterns that are used up because they came back in several stories: "the useless thing was secretly the strongest", a lost or forgetting parent as the big reveal, the villain gets a funny little chore, everyone's power flows together, a last object or person that is mysteriously still there. Also used now (005): "the place everybody fears is the safe one", jumping after a friend, a scary sound that was people calling. Music so far: Favela, Fearless, Sky High, harinezumi, Moonlight.
 
-## Performance (never compare promoted with other videos; the owner has promoted 2, which ones is not known yet)
+## Performance (never compare promoted with other videos)
+PROMOTED (owner's screenshot, 30 Dec 2026, both "Audience growth"): 004 Memory Shop Part 1 (until 2 Jan 2027) and 002 Zero Boy Part 1 (until 3 Jan 2027). Leave both out of every comparison.
 Checked 30 Dec 2026, about 12:30 IST, with vidIQ (public numbers, not the traffic source, so promoted views are still mixed in):
 | Video | Published IST | Views | Likes | Likes per 100 views | Promoted |
 |---|---|---|---|---|---|
-| 002 Zero Boy P1 | 29 Dec 17:30 | 2,187 | 47 | 2.1 | not known |
-| 004 Memory Shop P1 | 29 Dec 19:00 | 1,438 | 27 | 1.9 | not known |
-| 003 Candle Girl P1 | 29 Dec 14:00 | 1,255 | 18 | 1.4 | not known |
-| 001 Rock Boy P1 | 28 Dec 19:45 | 1,226 | 19 | 1.5 | not known |
-| 001 Rock Boy P2 | 28 Dec 21:30 | 1,215 | 25 | 2.1 | not known |
-| 003 Candle Girl P2 | 29 Dec 15:45 | 548 | 8 | 1.5 | not known |
-| 002 Zero Boy P2 | 29 Dec 20:30 | 6 | 3 | - | not known |
-| 004 Memory Shop P2 | 29 Dec 22:00 | 4 | 2 | - | not known |
+| 002 Zero Boy P1 | 29 Dec 17:30 | 2,187 | 47 | 2.1 | YES |
+| 004 Memory Shop P1 | 29 Dec 19:00 | 1,438 | 27 | 1.9 | YES |
+| 003 Candle Girl P1 | 29 Dec 14:00 | 1,255 | 18 | 1.4 | no |
+| 001 Rock Boy P1 | 28 Dec 19:45 | 1,226 | 19 | 1.5 | no |
+| 001 Rock Boy P2 | 28 Dec 21:30 | 1,215 | 25 | 2.1 | no |
+| 003 Candle Girl P2 | 29 Dec 15:45 | 548 | 8 | 1.5 | no |
+| 002 Zero Boy P2 | 29 Dec 20:30 | 6 | 3 | - | no |
+| 004 Memory Shop P2 | 29 Dec 22:00 | 4 | 2 | - | no |
 
 At the same age (14.5 hours): 002 P1 1,876; 003 P1 1,251; 004 P1 1,175; 003 P2 545; 004 P2 4.
-Reading: every first part got over 1,200 views. The last two Shorts of a six-Short day, both second parts, got almost none. No ranking of stories until the two promoted videos are known.
+Reading, corrected after the owner named the promoted ones: without promotion 001 P1 (1,226), 001 P2 (1,216), 003 P1 (1,255) are equal, 003 P2 has 548, 002 P2 and 004 P2 almost nothing. Between about 12:30 and 13:35 IST on 30 Dec none of these six gained more than one view: they seem to have stopped at about 1,200. The best likes per 100 views without promotion: 001 P2 (2.1). The two near-zero videos were the last two of a six-Short day; whether the day or the "Part 2" was the reason is not known. That second parts do worse is proven for no story except 003. First full Short to compare: 005 (30 Dec, 19:30).
 
 | Story | Words a minute (P1 / P2) | Seconds per shot (P1 / P2) | Tested |
 |---|---|---|---|
