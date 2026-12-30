@@ -24,3 +24,19 @@ Rock Boy is handled in the project chat with the owner. Scheduled runs never mak
 | 005 | Too poor for two boots, laughed at as "the one-boots", must choose who stays | No power: courage to let go, and the truth that the world is upside down | Nobody punishes him: he keeps holding his gold, rules an empty town and pays himself every morning | Everyone jumps and lands safely; tears fall down here; a boot as big as a house falls from the sky |
 
 Patterns that are used up because they came back in several stories: "the useless thing was secretly the strongest", a lost or forgetting parent as the big reveal, the villain gets a funny little chore, everyone's power flows together, a last object or person that is mysteriously still there. Also used now (005): "the place everybody fears is the safe one", jumping after a friend, a scary sound that was people calling. Music so far: Favela, Fearless, Sky High, harinezumi, Moonlight.
+
+## Performance (never compare promoted with other videos; the owner has promoted 2, which ones is not known yet)
+| Checked | Video | Views | Comments | Promoted | Note |
+|---|---|---|---|---|---|
+| 30 Dec 2026 (owner's screenshot) | 004 Part 2, I Forgot My Own Mom | 4 | 0 | not known | published 29 Dec, 22:00 IST |
+| 30 Dec 2026 (owner's screenshot) | 002 Part 2, Every Number in the City Was MINE | 6 | 0 | not known | published 29 Dec, 20:30 IST |
+
+First reading: both weak ones are second parts, their openings and titles need Part 1, and they came out on a day with six Shorts. With 4 and 6 views YouTube has hardly shown them, so this says little about the quality of the story.
+
+| Story | Words a minute (P1 / P2) | Seconds per shot (P1 / P2) | Tested |
+|---|---|---|---|
+| 001 | 167 / 180 | 2.0 / 2.2 | |
+| 002 | 177 / 166 | 1.9 / 1.7 | |
+| 003 | 160 / 166 | 1.7 / 1.8 | |
+| 004 | 179 / 176 | 1.6 / 1.8 | |
+| 005 | 186 / 192 | 1.4 / 1.4 | first line is a shout, the rule comes second; clues for a twist; parts 15 minutes apart |

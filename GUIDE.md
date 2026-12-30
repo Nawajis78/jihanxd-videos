@@ -52,6 +52,22 @@ Reel instagram.com/reel/DhdoBuHEUCm. Learn from its craft, never copy its story,
 - Captions of 1-3 words with one word coloured. Each speaker has their own colour: narrator yellow, each other voice one fixed colour (for example ice blue, red, violet).
 - Music stays low for about the first third, builds, then lands hard on the reveal.
 
+## Learn and improve in every run (owner, 30 Dec 2026: "always keep improving, check always")
+Before choosing a story, read "Performance" in episodes/LOG.md and do this in a few minutes:
+1. NUMBERS: if a YouTube statistics connector (vidIQ, for example) is in the run, read views, likes and comments of every video and add them to the table with the date. YouTube refuses automatic reading of its pages: never work around that. No connector: use the numbers the owner sent last, and ask for a new Studio screenshot in the closing message at most once a week. Never invent or guess a number.
+2. PROMOTED VIDEOS: the owner pays to promote some. Mark them "promoted" and never compare them with the others. In Studio, bought views have the traffic source "YouTube advertising". If it is not known which ones are promoted, say so and draw no conclusion from an unusually high one.
+3. COMPARE FAIRLY: same age (views after 24 h or 48 h), Part 1 with Part 1, Part 2 with Part 2. Under about 100 views nothing is proven about the video itself: YouTube has hardly shown it. Best numbers when the owner shares them: "stayed to watch" (viewed vs swiped away) for the first second, average percentage viewed for the story.
+   Low "stayed" = weak opening. Good "stayed" but low percentage = the middle is slow or confusing. Both good but few views = only little reach so far, so change nothing big.
+4. OTHER CREATORS: one search for what works now in "In this town / In this world" stories. Learn the method, never the story, title or characters.
+5. CHANGE ONE THING per story, write it in the table as "tested", and look at the result later. Keep what works, drop what does not.
+
+What we believe now (30 Dec 2026; mostly advice from guides and a few big examples, not proof):
+- The rule must be so simple and strange that a child can repeat it. The biggest known stories have a one-line everyday rule ("nobody steps on the ground"). Avoid worlds that need two or three explanations.
+- More jokes: the format is mostly funny. All our first five stories were sad. Put 2-3 quick visual jokes about the rule in Part 1 before the sad part, and make about every second story mainly funny.
+- Pace: picture changes every 1-2 s in the jokes, longer on the reveal. Speak 160-175 words a minute: 005 had about 190 and is probably too full. Cut lines, not pauses.
+- PART 2 MUST WORK ALONE. A stranger sees it first in the feed. After "Part 2" the first two lines must show, inside the action, who the hero is, what they want and the strange rule. Not a recap of events. The title of Part 2 starts from the rule as well, not from a name or an event only Part 1 explains.
+- Not many uploads on one day: 28 and 29 December had up to six. One story a day is enough.
+
 ## Content limits
 Teens and general viewers. No gore, weapons used on people, self-harm, romance, real people, brands or copyrighted characters. Revenge is always funny or clever, never cruel. Never copy another creator's story, title, characters or script. Read `episodes/LOG.md` and never repeat a rule, twist, setting or villain.
 
