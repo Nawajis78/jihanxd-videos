@@ -56,8 +56,8 @@ Checked 31 Dec 2026, about 04:50 IST (vidIQ, public numbers):
 | 003 P2, 002 P2, 004 P2 | 1.5 days | 552, 8, 5 | 8, 3, 2 | - | no |
 
 Reading: the first full story had about 1,050 views after only 9 hours; the old unpromoted first parts stopped at about 1,200. So it is at least as good, more is not proven yet. Look at it again at 24 h.
-Other channels, 31 Dec: rules about rain, tears, moods and heavy words are told by several channels already (two of our ideas were dropped for that). A sun pulled up by hand exists too, but not a bicycle, the unknown moon girl or the eclipse. Short everyday rules with a joke do best ("farting is illegal", 2.5M; "illegal to finish a...", 1.5M).
-vidIQ credits: about 5 left until 30 Jan 2027. Use none of the paid calls before that, or only one for our own videos.
+Other channels, 31 Dec: rules about rain, tears, moods and heavy words are told by several channels already (two of our ideas were dropped for that). A sun pulled up by hand exists too, but not a bicycle, the unknown moon girl or the eclipse. CORRECTION, later on 31 Dec: "I unplugged the sun" (youtu.be/6WaQsktE9EU, Vexlo Animations, 30 Nov, 356,000 views) shares beats with 006: one person nobody thanks keeps the sun going, it goes out, and at the end the town takes turns. We made ours without knowing it; the bicycle, the pen friend, the moon, the eclipse and the villain are different. Never use a sun or moon keeper again. Short everyday rules with a joke do best ("farting is illegal", 2.5M; "illegal to finish a...", 1.5M).
+vidIQ credits: 5 left until 30 Jan 2027. Use none of the paid calls before that, or only one for our own videos.
 
 | Story | Words a minute (P1 / P2) | Seconds per shot (P1 / P2) | Tested |
 |---|---|---|---|

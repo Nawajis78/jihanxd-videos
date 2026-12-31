@@ -73,6 +73,15 @@ What we know now (30 Dec 2026, from vidIQ: our own views and 80 breakout Shorts 
 - vidIQ is linked to the owner's horror channel only (its free plan takes one channel, 30 Dec 2026). For JihanXD it gives public views, likes and comments, not traffic sources or retention. Never use the horror channel's numbers or change anything there.
 - vidIQ gives 150 free credits a month and most calls cost 5. Per run use at most one call for our own Shorts (vidiq_channel_videos) and, once a week, two or three calls to study others. If vidIQ is not in the run, use the last numbers in LOG.md. Never use its paid generators, and never post, edit titles or thumbnails or reply to comments with it.
 
+Study of 30 Shorts of this format, 31 Dec 2026 (all did well for their channel; one full transcript, the rest from title, description, numbers and cover):
+- LENGTH: the 14 with over 100,000 views were either 56-71 s (5) or 118-180 s (9). Both work; do not stretch a small idea.
+- TITLES: those 14 had a median of 37 characters, ours have 56-72. Only 6 of them said "in this town" in the title. Aim for under 45: the rule or the odd event, everyday words ("Our House Sneaks Out Every Night").
+- HASHTAGS: median 4-5. Most used: #roblox, #inthistown, #shorts, #robloxstory. Our 4 are fine; hashtags do not separate the big ones from the small ones.
+- COMMENTS: we get almost none. "I unplugged the sun" got 3,099 on 356,000 views because the question had a reward (comment your colour, your name may be in the next episode) and it was part of the plot. Ask ONE question that anyone can answer in one word. Promise names in a video only if the owner agrees.
+- HOW THAT ONE IS WRITTEN (169 s, about 215 words a minute): rule in the first sentence, 5 small jokes about living with it in 15 s, the disaster is announced at 0:22, one person to love at 0:31, a sentence that comes back at the end, disaster at 1:22, the hero's weakness helps him, a quiet twist at 2:28, a last joke. Every object shown early is used later.
+- COVERS: 17 of 18 looked like a plain frame of the video: one big face in the middle, daylight, a simple place. Bright and simple beats dark and full.
+- Before choosing a rule, also search the FEELING and the ending, not only the rule.
+
 ## Content limits
 Teens and general viewers. No gore, weapons used on people, self-harm, romance, real people, brands or copyrighted characters. Revenge is always funny or clever, never cruel. Never copy another creator's story, title, characters or script. Read `episodes/LOG.md` and never repeat a rule, twist, setting or villain.
 
