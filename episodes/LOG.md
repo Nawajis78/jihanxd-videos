@@ -16,6 +16,8 @@
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
+NEXT STORY: episodes/planned/lost-things.md (mittens, two sisters). Use it for the next free number.
+
 ## Used stories and endings (never use any of these again, also not with other names or objects)
 | # | Humiliation | Where the power comes from | How the villain pays | Ending and last hook |
 |---|---|---|---|---|

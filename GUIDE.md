@@ -54,6 +54,18 @@ Reel instagram.com/reel/DhdoBuHEUCm. Learn from its craft, never copy its story,
 - Captions of 1-3 words with one word coloured. Each speaker has their own colour: narrator yellow, each other voice one fixed colour (for example ice blue, red, violet).
 - Music stays low for about the first third, builds, then lands hard on the reveal.
 
+## Story writing: always use hooked-story-writer (owner, 31 Dec 2026: "Use this from now onwards always")
+Every story is written with the skill `hooked-story-writer` (load it with the Skill tool, full name `anthropic-skills:hooked-story-writer`) BEFORE any voice line or shot. If the skill is not in the run, follow this short version:
+1. ENGINE first, all seven: who (one trait shown by an action), want, wound, wall (with its own reason), stakes with a deadline, turn, cost. Say the story in one sentence; if that is dull, choose another.
+2. THREE HOOKS of different types (impossible fact, unfair moment, countdown, wrong object, confession, rule and break), keep one. Clear within 3 s, works without sound, raises one question that the story answers.
+3. Beats are linked by BUT or THEREFORE, never "and then". Something changes every 2-4 s. The hero acts and chooses; he does not only watch.
+4. TWIST: two clues early that look like ordinary details; it changes what an earlier scene meant; it comes from a choice, not luck.
+5. LINES: concrete details, people do not say exactly what they feel, silence before the biggest line, no moral spoken aloud. Cut "little did he know", "everything changed" and lines that repeat the picture.
+6. END on a picture or line that means more on a second watch.
+7. SCORE 1-5: hook, care, rising trouble, surprise, payoff, freshness. Rewrite anything under 4. Write engine, unused hooks and scores into the episode's README.
+Where the skill and this guide differ (opening, length, voices, music, titles, hashtags, content limits, never the same story twice), the owner's rules in this guide win.
+PLANNED STORIES: if `episodes/planned/` holds a script, make the oldest one next instead of a new idea. Move its file into the episode's folder when the row is SCHEDULED.
+
 ## Learn and improve in every run (owner, 30 Dec 2026: "always keep improving, check always")
 Before choosing a story, read "Performance" in episodes/LOG.md and do this in a few minutes:
 1. NUMBERS: if a YouTube statistics connector (vidIQ, for example) is in the run, read views, likes and comments of every video and add them to the table with the date. YouTube refuses automatic reading of its pages: never work around that. No connector: use the numbers the owner sent last, and ask for a new Studio screenshot in the closing message at most once a week. Never invent or guess a number.
