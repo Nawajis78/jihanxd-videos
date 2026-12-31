@@ -61,6 +61,8 @@ Reading: the first full story had about 1,050 views after only 9 hours; the old 
 Other channels, 31 Dec: rules about rain, tears, moods and heavy words are told by several channels already (two of our ideas were dropped for that). A sun pulled up by hand exists too, but not a bicycle, the unknown moon girl or the eclipse. CORRECTION, later on 31 Dec: "I unplugged the sun" (youtu.be/6WaQsktE9EU, Vexlo Animations, 30 Nov, 356,000 views) shares beats with 006: one person nobody thanks keeps the sun going, it goes out, and at the end the town takes turns. We made ours without knowing it; the bicycle, the pen friend, the moon, the eclipse and the villain are different. Never use a sun or moon keeper again. Short everyday rules with a joke do best ("farting is illegal", 2.5M; "illegal to finish a...", 1.5M).
 vidIQ credits: 5 left until 30 Jan 2027. Use none of the paid calls before that, or only one for our own videos.
 
+Owner's photo of the channel page, 31 Dec 2026, 14:18 IST (rounded by YouTube): 005 FULL 1.1K (about 19 h old), 002 P1 2.9K (promoted), 004 P1 2K (promoted), 002 P2 9, 004 P2 5. So 005 has hardly moved since 1,054 at 9 h: like the older videos it seems to stop at about 1,100-1,250. Thumbnail of 006 is accepted; on the page the first text line at y 280 is just inside the cut, never place it higher.
+
 | Story | Words a minute (P1 / P2) | Seconds per shot (P1 / P2) | Tested |
 |---|---|---|---|
 | 001 | 167 / 180 | 2.0 / 2.2 | |
