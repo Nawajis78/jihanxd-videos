@@ -47,13 +47,44 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
 9. The picture is Roblox-STYLE. Never use the Roblox logo, official avatars or items, and put this line in every description: "Fan-style animation. Not affiliated with or endorsed by Roblox Corporation."
 
 ## Maps: highly detailed and beautiful (owner, 31 Dec 2026, with instagram.com/reel/DhirD7AF2f5 as the example)
-Only the cover of that reel could be seen: floating cliff islands with temples and blossom trees, a sea of clouds, a strong sunset sky, one very detailed dragon. Learn the craft, never copy that dragon, those islands or its characters.
+The whole reel was studied on 31 Dec 2026: see "What that reel does" below. Learn the craft, never copy its dragons, statues, arena, islands, clan story, characters or voices.
 - Every story gets its own real place, built with `engine/maps.js`: `Bucket` (hundreds of small parts, one mesh per material), `terrain` + `fbm`/`ridge` (hills and mountains with colour by slope), `firs`, `aurora`, `mist`, `pools` (warm light on the ground), `smoke`. Example and quality to match: `episodes/planned/snow-village/world.js`.
 - Checklist: three depths (detail near the camera, the place itself, far mountains or sea), one landmark that shows where we are, a winding path that leads the eye, ground that is never flat or one colour, 3-4 materials per house (stone, wood, plaster, roof), small signs of life (smoke, lamps, fence, wood pile), something moving in the background, a sky with its own idea, two light colours (cold air, warm windows).
 - Show it: start or end at least four shots per story wide, with a moving camera (crane, slow push, low walk behind the hero).
 - ANIMATION: `walk` in `shots-demo.js` (weight shift, counter-turning shoulders, delayed head and hands, props that swing after the step) replaces the old stiff walk. Every moving thing starts slowly, goes a little too far and settles; hands and head come later than the body.
 - These maps render about twice as slowly (plan 3.5 to 4.5 hours for 1:45 at 1440 on 2 cores). In close-ups hide what the camera cannot see.
 - Kokoro voices can be made higher with the pitch value: divide the speed by the same factor, so that they do not get faster. Never copy the voice of another creator.
+
+### What that reel does (full study, 31 Dec 2026)
+Watched frame by frame in the owner's Chrome: 90 s, 720x1280. Cuts and sound were measured by code; nobody listened to it, so nothing here judges how the voices sound. Where this and the owner's rules above differ, the rules win (complete ending, voices, captions, music).
+MAPS
+- ONE BIG PLACE carries the film: about half of the shots are in the same arena. It is shown from straight above, from the back row, at eye level and in close-ups, so it feels huge and we always know where we are. Build one such hero set per story very well; the 5-7 other places are small (one room, one courtyard, one sky view) and seen from one or two sides.
+- SCALE: something enormous stands behind tiny people, and the first wide shots keep rows of heads at the bottom edge. Always put people in front of the big thing.
+- SMALL THINGS IN ROWS make it rich: candles along every edge, hanging lanterns, banners, braziers, a crowd in 4-5 clothing colours, a pattern on the floor that leads to the middle.
+- EVERY PLACE HAS ITS OWN LIGHT, so a cut to a new place is clear at once: warm low sun on stone with a blue sky; purple dusk with orange lanterns; brown wooden room with a cold blue window; white-gold clouds under a deep blue sky. The same place may change its light when the story turns.
+- Close-ups keep the map: soft, blurred lanterns, banners and crowd stay visible behind the face, never an empty wall.
+CAMERA
+- About 75 shots in 90 s: 1.2 s on average (ours: 1.4-1.65). Action and explaining 0.5-1.3 s, a feeling or an important line 1.5-2.2 s. Try 1.2-1.4 in fast parts and keep the sad ones long.
+- The camera almost never stands still, but does ONE simple move per shot: slow push to a face, sideways track along a row of people with someone passing close to the lens, crane down behind the crowd, pull back from two people to the whole place, rising with something that climbs.
+- Order that repeats: huge wide shot -> middle shot of the people -> object or face very close -> wide again. The size changes clearly at almost every cut.
+- First second: seen from above, the big event is already exploding in several colours and the voice starts at about 0.1 s; at 1.2 s a cut to a bright, calm wide shot. The jump from dark to bright is a hook by itself.
+- Before the big result there is a chain: hand to the object -> light bursts -> the big thing -> its eye fills the frame -> the face of the judge -> the face of the hero. Give each its own shot of 0.4-1.3 s.
+- Come back to an earlier wide angle instead of building a new one: it saves work and helps people find their way.
+ANIMATION
+- FACES do the acting: 2-3 expressions inside a shot of 1.3 s (smile, open laugh, smirk). Brows, pupil size and mouth change together and the head tilts at the same moment. Fear: the pupils get small, then the teeth show.
+- HOLD, THEN POP: a figure stays nearly still for about 0.7 s, then both hands jump up in about 0.1 s exactly on the key word. One clear gesture per line; no constant waving.
+- The body leans into a step before it moves; hair, ribbons and sleeves follow later.
+- CUT ON THE MOVE: somebody starts to step out, and the next shot shows them already arriving. This hides hard animation such as long walks or sitting down.
+- Magic is made of simple parts: thin light threads that run to the body, a small glowing spiral, a ring on the ground, a dome, then cracks in the floor. Light from the effect falls on face and clothes.
+- Only the front people act; the far crowd hardly moves. Spend the work on the leading faces.
+VOICE AND SOUND
+- Speech is about 200 words a minute in the opening (counted from the captions of the first 10 s) with hardly a gap; ours is 160-199. Use about 195-205 only for hook, rule and jokes, and slow down for feelings.
+- The narrator's pitch moves a lot, over almost an octave (about 120-235 Hz, middle about 165 Hz; music in the mix makes this rough). For us: vary with the presets of rule 5 and with the words we stress, not with new voices or shouting.
+- The narrator ("I") tells the facts in short sentences, characters break in with one short line each, often a question and its answer. Narrator and dialogue change places the whole time.
+- The level of the voice hardly changes between loud and quiet scenes. In the quiet scenes the music underneath drops by several dB, not the voice.
+- At the biggest moment (light, giant, eye) nobody speaks for about 1.5 s; then comes the short result.
+- Captions there are one white word at a time and move up or down from shot to shot so that they stay off the eyes. We keep our own caption style; take over only the placing (S.cap for every shot).
+CHECK before rendering: one hero set seen from at least 4 angles? people in front of something huge? own light for every place? one camera move in every shot? size change at every cut? 2 expressions in every close-up? a silent moment before the result?
 
 ## Style reference from the owner (28 Dec 2026)
 Reel instagram.com/reel/DhdoBuHEUCm. Learn from its craft, never copy its story, characters or designs:
