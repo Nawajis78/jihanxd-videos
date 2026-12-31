@@ -16,7 +16,9 @@
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
-NEXT STORY: episodes/planned/lost-things.md (mittens, two sisters). Use it for the next free number.
+007 | in progress | started 2027-01-01 04:50 IST | planned script lost-things.md: snow village where lost things walk home to whoever misses them most (Eddie, a red mitten); twist: it was two mittens, each walking to the OTHER sister; ending: Eddie opens his own closet, his friend's cap, both meet halfway
+
+NEXT STORY: no planned script is left, think of a new one.
 
 ## Used stories and endings (never use any of these again, also not with other names or objects)
 | # | Humiliation | Where the power comes from | How the villain pays | Ending and last hook |
