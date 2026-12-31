@@ -12,7 +12,7 @@
 | 005 | The Sky Fee, Part 1 | Gravity costs one coin a day; no coin, you fall up into the sky (hair, scarves and tears point up: clues) | June and Bo share one pair of boots; Bo lets go to save her, she throws the coin back and jumps after him; she lands on grass: "look up" | Baron Brass (landlord of gravity) | Cancelled: the owner deleted it on YouTube, 30 Dec 2026 |
 | 005 | The Sky Fee, Part 2 | same | The town hangs upside down under a flying rock: falling up is falling home; the boots are magnets; the thunder was the lost people shouting "jump"; June goes back with balloons made of coats and everybody lets go | Baron Brass, who cannot let go of his gold | Cancelled: the owner deleted it on YouTube, 30 Dec 2026 |
 | 005 | The Sky Fee, FULL (1:54) | same | both parts in one Short, new silent reveal instead of "Part 2" | Baron Brass | Scheduled 30 Dec 2026, 19:30 IST, youtu.be/8xKOZuKOLoA. First full story in one longer Short: compare its views after 24 h with the old first parts |
-| 006 | in progress, started 2026-12-31 05:00 IST: The Sun Bicycle | The sun over a seaside town hangs on a rail and runs on a bicycle; one tired kid (Ray) pedals it, a girl he never met (Mona) pedals the moon | He collapses, the sun falls, and the moon comes up at noon and catches it: an eclipse; the two meet for the first time | Sir Bronze, owner of the beach, who forbids the night | in progress |
+| 006 | The Sun Bicycle, FULL (1:51) | The sun over a seaside town hangs on a rail and runs on a bicycle; one tired kid (Ray) pedals it, and a girl he has never met (Mona) pedals the moon | He collapses, the sun falls, and the moon comes up at noon and catches it: an eclipse. She knew because "you stopped snoring" | Sir Bronze, owner of the beach, who forbids the night | In the sheet as row 17 for 31 Dec 2026, 19:30 IST |
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
@@ -24,8 +24,9 @@ Rock Boy is handled in the project chat with the owner. Scheduled runs never mak
 | 003 | Weakest class, a candle | Many small lights join into one big one; lost dad had the same power | Walks the dog | The monster is a cold puppy; a third candle is her mother |
 | 004 | Forgotten by his own mom | A mother's song brings the memories back | Had sold his own memories first | All jars break, bad pancakes; one jar left, there are two Theos |
 | 005 | Too poor for two boots, laughed at as "the one-boots", must choose who stays | No power: courage to let go, and the truth that the world is upside down | Nobody punishes him: he keeps holding his gold, rules an empty town and pays himself every morning | Everyone jumps and lands safely; tears fall down here; a boot as big as a house falls from the sky |
+| 006 | Everybody complains about his work, nobody ever says thank you | No power: a stranger with the same job notices that he went silent and comes in the middle of the day | He tries the job himself, lasts four seconds and lands in a rubber duck; he keeps the tan lines of his sunglasses | They sit down together, somebody finally asks how he is, the whole town takes turns; the pink evening sky is the two of them saying hi |
 
-Patterns that are used up because they came back in several stories: "the useless thing was secretly the strongest", a lost or forgetting parent as the big reveal, the villain gets a funny little chore, everyone's power flows together, a last object or person that is mysteriously still there. Also used now (005): "the place everybody fears is the safe one", jumping after a friend, a scary sound that was people calling. Music so far: Favela, Fearless, Sky High, harinezumi, Moonlight.
+Patterns that are used up because they came back in several stories: "the useless thing was secretly the strongest", a lost or forgetting parent as the big reveal, the villain gets a funny little chore, everyone's power flows together, a last object or person that is mysteriously still there. Also used now (005): "the place everybody fears is the safe one", jumping after a friend, a scary sound that was people calling. Also used now (006): a secret pen friend, an exhausted helper who stops working, an eclipse, "everybody takes turns", a sunset as a greeting. Music so far: Favela, Fearless, Sky High, harinezumi, Moonlight, Pumpkin Polka with Snowfall.
 
 ## Performance (never compare promoted with other videos)
 PROMOTED (owner's screenshot, 30 Dec 2026, both "Audience growth"): 004 Memory Shop Part 1 (until 2 Jan 2027) and 002 Zero Boy Part 1 (until 3 Jan 2027). Leave both out of every comparison.
@@ -44,6 +45,20 @@ Checked 30 Dec 2026, about 12:30 IST, with vidIQ (public numbers, not the traffi
 At the same age (14.5 hours): 002 P1 1,876; 003 P1 1,251; 004 P1 1,175; 003 P2 545; 004 P2 4.
 Reading, corrected after the owner named the promoted ones: without promotion 001 P1 (1,226), 001 P2 (1,216), 003 P1 (1,255) are equal, 003 P2 has 548, 002 P2 and 004 P2 almost nothing. Between about 12:30 and 13:35 IST on 30 Dec none of these six gained more than one view: they seem to have stopped at about 1,200. The best likes per 100 views without promotion: 001 P2 (2.1). The two near-zero videos were the last two of a six-Short day; whether the day or the "Part 2" was the reason is not known. That second parts do worse is proven for no story except 003. First full Short to compare: 005 (30 Dec, 19:30).
 
+Checked 31 Dec 2026, about 04:50 IST (vidIQ, public numbers):
+| Video | Age | Views | Likes | Likes per 100 views | Promoted |
+|---|---|---|---|---|---|
+| 005 Sky Fee FULL | 9 h | 1,054 | 20 | 1.9 | not known |
+| 002 Zero Boy P1 | 35 h | 2,626 | 88 | 3.4 | YES |
+| 004 Memory Shop P1 | 33 h | 1,849 | 46 | 2.5 | YES |
+| 003 Candle Girl P1 | 38 h | 1,250 | 18 | 1.4 | no |
+| 001 Rock Boy P1 / P2 | 56 / 54 h | 1,230 / 1,222 | 19 / 25 | 1.5 / 2.1 | no |
+| 003 P2, 002 P2, 004 P2 | 1.5 days | 552, 8, 5 | 8, 3, 2 | - | no |
+
+Reading: the first full story had about 1,050 views after only 9 hours; the old unpromoted first parts stopped at about 1,200. So it is at least as good, more is not proven yet. Look at it again at 24 h.
+Other channels, 31 Dec: rules about rain, tears, moods and heavy words are told by several channels already (two of our ideas were dropped for that). A sun pulled up by hand exists too, but not a bicycle, the unknown moon girl or the eclipse. Short everyday rules with a joke do best ("farting is illegal", 2.5M; "illegal to finish a...", 1.5M).
+vidIQ credits: about 5 left until 30 Jan 2027. Use none of the paid calls before that, or only one for our own videos.
+
 | Story | Words a minute (P1 / P2) | Seconds per shot (P1 / P2) | Tested |
 |---|---|---|---|
 | 001 | 167 / 180 | 2.0 / 2.2 | |
@@ -51,3 +66,4 @@ Reading, corrected after the owner named the promoted ones: without promotion 00
 | 003 | 160 / 166 | 1.7 / 1.8 | |
 | 004 | 179 / 176 | 1.6 / 1.8 | |
 | 005 | 186 / 192 | 1.4 / 1.4 | first line is a shout, the rule comes second; clues for a twist; parts 15 minutes apart |
+| 006 (full) | 175 | 1.65 | the story is told by "I", with jokes about the rule in the first 12 seconds and one funny and one sad song instead of a sad tone from the start |

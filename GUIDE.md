@@ -96,6 +96,8 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 - Time on 2 cores: about 38 minutes of rendering per part at 1440. Join and encode in the background (3-8 minutes); a command killed at 10 minutes leaves a broken mp4, so always check the length with ffprobe. To change one shot, delete only its `seg/` files and render those again.
 - The uploader takes one row per check, so the second part becomes SCHEDULED about 10 minutes after the first.
 
+- From story 006: `episodes/006-sun-bicycle` is a good start for a bright day world with moving light (README there). Two songs in one video work well: `pumpkin` for the jokes and `snowfall` for the feelings; then BOTH credit lines go into the description. Look at a contact sheet at 432 px first; put crowds behind the leading characters (z below -2). Small black dots in the sky came from `post.js` and are fixed in the engine.
+
 ## Publishing
 - A row with Status REVIEW or CANCELLED belongs to the owner's decision: never change it or schedule it.
 - One Short a day: never two WAITING or SCHEDULED rows on the same date. Time: 19:30 IST; if that is less than 45 minutes away or the date is taken, use the next free date.
