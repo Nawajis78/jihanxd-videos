@@ -46,6 +46,15 @@ Never use ElevenLabs, Higgsfield or any paid service. GitHub is the only outside
    Tags in column K: 5-8 true ones. YouTube says they play a minimal role.
 9. The picture is Roblox-STYLE. Never use the Roblox logo, official avatars or items, and put this line in every description: "Fan-style animation. Not affiliated with or endorsed by Roblox Corporation."
 
+## Maps: highly detailed and beautiful (owner, 31 Dec 2026, with instagram.com/reel/DhirD7AF2f5 as the example)
+Only the cover of that reel could be seen: floating cliff islands with temples and blossom trees, a sea of clouds, a strong sunset sky, one very detailed dragon. Learn the craft, never copy that dragon, those islands or its characters.
+- Every story gets its own real place, built with `engine/maps.js`: `Bucket` (hundreds of small parts, one mesh per material), `terrain` + `fbm`/`ridge` (hills and mountains with colour by slope), `firs`, `aurora`, `mist`, `pools` (warm light on the ground), `smoke`. Example and quality to match: `episodes/planned/snow-village/world.js`.
+- Checklist: three depths (detail near the camera, the place itself, far mountains or sea), one landmark that shows where we are, a winding path that leads the eye, ground that is never flat or one colour, 3-4 materials per house (stone, wood, plaster, roof), small signs of life (smoke, lamps, fence, wood pile), something moving in the background, a sky with its own idea, two light colours (cold air, warm windows).
+- Show it: start or end at least four shots per story wide, with a moving camera (crane, slow push, low walk behind the hero).
+- ANIMATION: `walk` in `shots-demo.js` (weight shift, counter-turning shoulders, delayed head and hands, props that swing after the step) replaces the old stiff walk. Every moving thing starts slowly, goes a little too far and settles; hands and head come later than the body.
+- These maps render about twice as slowly (plan 3.5 to 4.5 hours for 1:45 at 1440 on 2 cores). In close-ups hide what the camera cannot see.
+- Kokoro voices can be made higher with the pitch value: divide the speed by the same factor, so that they do not get faster. Never copy the voice of another creator.
+
 ## Style reference from the owner (28 Dec 2026)
 Reel instagram.com/reel/DhdoBuHEUCm. Learn from its craft, never copy its story, characters or designs:
 - Each world has a strong two-colour look, for example a deep purple night with orange firelight, and embers or snow in the air.

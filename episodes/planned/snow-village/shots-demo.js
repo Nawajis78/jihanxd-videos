@@ -1,0 +1,12 @@
+import {THREE,lerp,clamp,ss,eo} from './kit.js';import {helpers,V} from './base.js';
+export function makeShots(W,TL,cam){const K=helpers(W,TL,cam,{set:'night',pre:t=>W.clear(t)});const{S,loc,mv,key,key2,roll}=K;const e=W.ch.eddie,H=W.H,PX=W.PX;
+ /* a softer walk: weight shift, counter-turning shoulders, delayed head, lantern that swings behind the step */
+ const walk=(c,t,sp,o={})=>{const f=t*sp,a=Math.sin(f),b=Math.cos(f);c.leg[0].rotation.x=a*.62-.04;c.leg[1].rotation.x=-a*.62-.04;c.hip.position.y=1.26-.075*Math.abs(a)+.03*Math.abs(b);c.hip.position.x=.05*b;c.hip.rotation.z=b*.045;c.hip.rotation.y=a*.10;c.torso.rotation.y=-a*.17;c.torso.rotation.z=-b*.035;c.torso.rotation.x=.07;c.arm[0].rotation.set(-Math.sin(f-.35)*.55,0,-.10);c.arm[1].rotation.set(o.hold?-1.15+.05*Math.sin(f*2-.5):Math.sin(f-.35)*.55,0,.10);c.head.rotation.y=a*.07+(o.look||0);c.head.rotation.x=.03*Math.sin(f*2-.8);c.head.rotation.z=.03*Math.sin(f-.9)};
+ const lant=(c,t,sp)=>{const h=K.hand(c,1,-1.2,.05);W.lant.visible=true;W.lant.position.copy(h);W.lant.rotation.set(.22*Math.sin(t*sp-1.1),c.root.rotation.y,.12*Math.sin(t*sp*.5-.6));W.lant.scale.setScalar(.8);return h};
+ const fin=()=>{W.smk.tick(S.t,cam);W.moon.quaternion.copy(cam.quaternion)};
+ const at=(t,z,r)=>{e.root.scale.setScalar(.66);const x=PX(z);e.at(x,H(x,z)+.02,z,r)};
+ const shots=[
+ {t:0,f(t,p){loc('v','night');W.setParts('snow',t,[0,0,2]);at(t,1-t*.9,Math.PI);walk(e,t,7,{hold:1});const h=lant(e,t,7);key('#ffb45a',20,h.x,h.y-.1,h.z);key2('#ffa040',16,-3.0,2.8,-3.6);const q=ss(0,1,p);mv([3.5,15.5,23],[1.0,3.0,9.5],[0,9.5,-40],[0,3.7,-24],q,54);S.focus=lerp(34,14,q);S.ap=.05;S.cap=1600;S.sbc=V(0,2,-8);S.sb=26;S.after=fin}},
+ {t:3.6,f(t,p){loc('v','night');W.setParts('snow',t,[0,0,-6]);const z=-5.5+(t-3.6)*.95;at(t,z,0);walk(e,t,7,{hold:1,look:.25*ss(.4,.8,p)});e.face({eye:'open',mouth:p>.55?'smile':'flat',brow:-.3,browY:4,blush:1,look:.5*ss(.4,.8,p),lookY:-.3*ss(.4,.8,p)});const h=lant(e,t,7),x=PX(z);key('#ffc48a',7.5,h.x-.9,h.y-.1,h.z+1.7);key2('#8fb8ff',12,x+3,4,z-3);mv([x+.9,1.15,z+5.0],[x+.5,1.5,z+3.9],[x,1.75,z],[x,1.85,z],eo(p),46);S.focus=lerp(4.7,3.7,p);S.ap=.26;S.cap=1600;S.sbc=V(x,1,z);S.sb=14;S.after=fin}},
+ {t:6.6,f(t,p){loc('v','dawn');W.setParts('dust',t,[0,0,2]);W.U.sunDir.value.set(-.55,.42,.62).normalize();const q=ss(0,1,p);mv([-6,7,15],[5,10.5,13],[2,6,-30],[-1,9,-40],q,56);S.focus=34;S.ap=.04;S.cap=1600;S.sbc=V(0,2,-14);S.sb=30;S.after=fin}}];
+ return K.run(shots,{cap:{hot:/^(KNOCKED|HAND|LOST|HOME|MISSES|BUS|SHOES)$/,voices:{x:1}},thumb(){}})}

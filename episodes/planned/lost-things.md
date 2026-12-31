@@ -26,3 +26,5 @@ World rule: lost things walk home at night, to whoever misses them most.
 Title: Lost Things Walk Home in My Town + one mitten emoji. Thumbnail: tiny mitten at a huge door, "IT KNOCKED AGAIN". Question: What lost thing should walk home to you?
 Hashtags: #roblox #robloxstory #inthistown. Music: `snowfall` was used in 006; prefer `ghosts` or `moonlight` for the feelings, `origami` for the jokes.
 Tested: a story without a villain, a title under 45 characters, a question that can be answered in one word.
+
+Map: `snow-village/world.js` in this folder is ready (night with aurora, dawn; houses, bell tower, bus stop, snowman, forest, Eddie with a lantern). Use night for the story and dawn for the last meeting. Voice: the owner is choosing between three higher voices; until he answers, use the voices from the guide.
