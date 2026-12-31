@@ -12,7 +12,7 @@
 | 005 | The Sky Fee, Part 1 | Gravity costs one coin a day; no coin, you fall up into the sky (hair, scarves and tears point up: clues) | June and Bo share one pair of boots; Bo lets go to save her, she throws the coin back and jumps after him; she lands on grass: "look up" | Baron Brass (landlord of gravity) | Cancelled: the owner deleted it on YouTube, 30 Dec 2026 |
 | 005 | The Sky Fee, Part 2 | same | The town hangs upside down under a flying rock: falling up is falling home; the boots are magnets; the thunder was the lost people shouting "jump"; June goes back with balloons made of coats and everybody lets go | Baron Brass, who cannot let go of his gold | Cancelled: the owner deleted it on YouTube, 30 Dec 2026 |
 | 005 | The Sky Fee, FULL (1:54) | same | both parts in one Short, new silent reveal instead of "Part 2" | Baron Brass | Scheduled 30 Dec 2026, 19:30 IST, youtu.be/8xKOZuKOLoA. First full story in one longer Short: compare its views after 24 h with the old first parts |
-| 006 | The Sun Bicycle, FULL (1:51) | The sun over a seaside town hangs on a rail and runs on a bicycle; one tired kid (Ray) pedals it, and a girl he has never met (Mona) pedals the moon | He collapses, the sun falls, and the moon comes up at noon and catches it: an eclipse. She knew because "you stopped snoring" | Sir Bronze, owner of the beach, who forbids the night | In the sheet as row 17 for 31 Dec 2026, 19:30 IST |
+| 006 | The Sun Bicycle, FULL (1:51) | The sun over a seaside town hangs on a rail and runs on a bicycle; one tired kid (Ray) pedals it, and a girl he has never met (Mona) pedals the moon | He collapses, the sun falls, and the moon comes up at noon and catches it: an eclipse. She knew because "you stopped snoring" | Sir Bronze, owner of the beach, who forbids the night | Scheduled 31 Dec 2026, 19:30 IST, youtu.be/VG4-n1PRBpI |
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
@@ -66,4 +66,4 @@ vidIQ credits: about 5 left until 30 Jan 2027. Use none of the paid calls before
 | 003 | 160 / 166 | 1.7 / 1.8 | |
 | 004 | 179 / 176 | 1.6 / 1.8 | |
 | 005 | 186 / 192 | 1.4 / 1.4 | first line is a shout, the rule comes second; clues for a twist; parts 15 minutes apart |
-| 006 (full) | 175 | 1.65 | the story is told by "I", with jokes about the rule in the first 12 seconds and one funny and one sad song instead of a sad tone from the start |
+| 006 (full) | 199 | 1.65 | the story is told by "I", with jokes about the rule in the first 12 seconds and one funny and one sad song instead of a sad tone from the start |
