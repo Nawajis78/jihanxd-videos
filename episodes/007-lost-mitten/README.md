@@ -1,0 +1,10 @@
+# The Mitten (one full story, 1:46), 1 January 2027
+Planned as "Lost Things"; the script was tightened with hooked-story-writer before making it.
+**Engine:** Eddie (loses everything, leaves a tiny blanket for a mitten) wants to bring the mitten home; wound: his own fight with Max, whose cap knocks in his closet; wall: both sisters say "not mine", out of pride; stakes: it loses yarn on every walk, one more night and nothing is left; turn: it was two mittens, each walking to the OTHER sister; cost: he must open his own closet and walk.
+**Clues:** thumb left / thumb right; "is it cold?"; Rosa looks for a very long time; "my shoes know the way better than I do" (he has only one shoe from the start, the other one is at Max's door).
+**Unused hooks:** "My best friend's cap has been trying to break out of my closet for a month." / "Two old ladies told me the same lie last night."
+**Scores (own):** hook 5, care 4, trouble 4, surprise 4, payoff 5, freshness 4.
+**Another channel:** leafy, "In This Town, Lost Items Grow Legs After Sunset" (8 Nov 2026) has a similar rule, but it is a thief-with-a-bell heist. To keep away from it the umbrellas, the socks and "lost things" in the title were taken out: hats, an angry teapot, a clock and a teddy instead.
+- `world.js` = the snow village (episodes/planned/snow-village) with other doors; `world_l.js` = cast, second mitten, blanket, cap, shoe, things that march (`W.march`), red threads (`W.thread(0|1,from,to)`, 0 to Rosa, 1 to Fern), doors that open (`W.open(0)` Fern, `W.open(1)` Rosa), bedroom with closet (`W.enter()`, `W.closet(angle)`, `K.R(x,y,z)`), `W.showShoe(true)` gives Eddie his shoe back.
+- `common.js`: `K.P(house,[side,y,distance])` and `K.dc(...)` = camera in front of a door; people must stand at distance 1.28, nearer the little roof hides the head.
+- Voice, stills, render and sound scripts: ../005-sky-fee; `mkaudio.sh ep7 music_l.py /full/path/score.py`. Music: Origami (jokes) and I Walk With Ghosts (feelings), Scott Buckley, CC BY 4.0.
