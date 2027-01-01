@@ -18,6 +18,8 @@
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
+SECOND STORY OF 2 JANUARY: episodes/planned/collector.md (The Boy Who Borrowed Nothing), FOR THE 11:42 RUN. Its monster is finished (`planned/collector/`). The morning run takes the sea bus.
+
 NEXT STORY: episodes/planned/sea-bus.md (the sea monster school bus). RESERVED FOR A MORNING RUN (4:42), because its look needs 4 to 6 hours of rendering. The 11:42 run thinks of its own story with a lighter map. The owner asked on 1 Jan 2027 for beautiful creatures: read "Creatures and graphics" in GUIDE.md and use `engine/creatures.js`. A good chance for a story with a big gentle creature (not the plot of the example reel).
 
 ## Used stories and endings (never use any of these again, also not with other names or objects)

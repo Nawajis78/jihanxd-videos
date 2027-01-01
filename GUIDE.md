@@ -115,6 +115,9 @@ What makes its creatures beautiful, and how we do it:
 - The last line turns an early joke or sentence round.
 - Method only. Never their story (a lost alien child and a government base). DhnwfOFvM2E still has to be studied (`vidiq_watch_shortform_content`, 10 credits).
 
+### Highly detailed characters (owner, 1 Jan 2027 evening: "make characters and monsters like this highly detailed to lowest parts and every single part animated")
+From now on the main character and the monster or villain of every story are built with `engine/detail.js` (README and finished example, the Collector: `episodes/planned/collector/`, or the episode's folder later). Engraved metal, embroidered cloth, stitched leather, fingers with joints, hair strands, belts, chains. Everything that hangs follows the body late. Our own designs only, never the figure from the owner's picture or another artist's. Plan the render time: measure 5 pictures first.
+
 ### Two power reels (owner, 1 Jan 2027 evening: "look at this interesting video"; files sent by him, watched as stills of every shot, text by machine, cuts by code)
 A = the old swordsman who wakes up as a beggar boy (162 s, 105 shots, 1.5 s each). B = the water mage raised by a headless lake knight (110 s, 97 shots, 1.1 s each). METHOD ONLY. Never use: rebirth in a child's body a hundred years later, the broom fighter, a fallen sword school, falling blossoms, the demon that opens his eyes, weak water magic, a headless knight as teacher, the coat that scares the demon, steam that freezes, a teacher who drowned the world.
 WHY THEY HOLD PEOPLE
