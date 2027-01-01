@@ -1,0 +1,12 @@
+# The House That Grows When You Lie (one full story, 1:50), 1 January 2027
+Written with hooked-story-writer.
+**Engine:** Toby (wants to catch a liar, and is one himself at the end) wants his family's good name and their small house back; wound: the whole town laughs at "the honest family"; wall: Mayor Puff hoards the bread and nobody dares to say it; stakes: the old house leans more with every floor; turn: the liar is Grandpa, with "I already ate", and the whole street lies the same way; cost: Toby must say "my grandpa is hungry" in front of everybody.
+**In one sentence:** A boy hunts the liar whose lies make his house grow, finds out that Grandpa gives away his dinner every evening, and uses the same rule as a lie detector on the mayor.
+**Clues:** Grandpa's bowl on the table is empty from the start; two lies = two floors, but Lulu only told one; a loaf of bread sticks out of the mayor's pocket while he says "completely empty"; the house does not move after "Tuesday".
+**Unused hooks:** "Our dentist lives on floor forty." / "My grandpa told one lie in his life. Every evening."
+**Scores (own):** hook 5, care 5, trouble 4, surprise 5, payoff 5, freshness 4.
+**Other channels:** two web searches on 1 Jan 2027 found no story with this rule (vidIQ had no credits left, so its outliers were not searched).
+- `world.js`: autumn town of timber houses. `W.houses[i]` = {n floors, f newest floor 0..1, lean, lz = how far the top leans (sideways, towards the street), noRoof}. 0 ours, 1 Mrs. Plum, 2 dentist, 3 mayor's tower. All floors are instanced, `W.build()` places them (called by `K.fin`). `W.room` is the kitchen at x 400. `W.setSign(number,pos,ry,size)`, `W.bread(0..1,x,z)`, `W.leaves`, `K.sea` = clouds from above.
+- `common.js`: `K.grow(house, floors, [times], t, {down,w,d})` lets floors pop out or sink at given times with wobble and dust; `K.jolt` = the room jumps and the lamp swings; `K.cu(character, p, {d,a,y,q})` = close-up with its own light (in the sunny sets use `ki` 3-8, more burns the face out); `K.cu` and `K.fin` are worth copying.
+- `prev.py STEP` draws the whole film as strips of small pictures in 3 minutes: do it before the render.
+- Scripts from ../005-sky-fee, base.js from ../004-memory-shop. Sound: `mkaudio.sh ep8 music_h.py /full/path/score.py`. Music: Pumpkin Polka (jokes), Moonlight (feelings), Song Of The Forge (the questions to the mayor), Scott Buckley, CC BY 4.0.
