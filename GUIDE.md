@@ -255,3 +255,13 @@ Method only, never its story, characters or looks. 148 s, little talking (about 
 - **Spoken by the characters,** only a few sentences by the narrator. Silence and rain between the lines.
 - Captions: whole short phrases that light up word by word.
 - For our channel: the love is family, a best friend, a pet or a robot, never romance. No weapons, no blood, no killing. The story is finished in one video; "Part 2" only if the owner asks.
+
+## Study: the giant that holds the planet (sent by the owner 1 January 2027, "great views")
+Method only, never its giant, its world or its turns. 125 s, about 340 words (163 a minute), 93 cuts (1.35 s on average).
+- **Scale is the hook.** Frame 0 is one impossible picture nobody has to think about: the biggest thing imaginable with our small world in it, centred, glowing, moving. The first sentence only names what you see. At 3.8 s the danger: "This morning, for the first time ever, it lifted one finger." So: impossible normal state (0 to 4 s), then TODAY something changed (4 to 7 s).
+- **A counter runs through the story.** Fingers left: nine, seven, three, one. Everybody can count, so nobody leaves before zero. Build a countdown into every story where it fits.
+- **Everyone believes the wrong reason** ("It's going to drop us"). Every clue (it looks over its shoulder, something swims past at night) fits the wrong reason first and the true one later. At 45 % the turn: it was never dropping us, it was hiding us.
+- **The people's own fix becomes the problem** (the chain), and only the child who was laughed at for a small kind habit (waving) can solve it, by trusting.
+- **The small habit comes back in the last ten seconds** (it waves back), and the last sentence explains everything in everyday words.
+- Short sentences, mostly 4 to 8 words, one picture each. Jokes only in the first 35 s. One glowing detailed giant, simple town: all the detail goes where the eye looks.
+- It shares its bones with our 009 (a feared giant, a laughed-at child, one kind act): this type works, but do not use it twice in a row.
