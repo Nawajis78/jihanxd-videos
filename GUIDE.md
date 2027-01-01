@@ -115,6 +115,24 @@ What makes its creatures beautiful, and how we do it:
 - The last line turns an early joke or sentence round.
 - Method only. Never their story (a lost alien child and a government base). DhnwfOFvM2E still has to be studied (`vidiq_watch_shortform_content`, 10 credits).
 
+### Two power reels (owner, 1 Jan 2027 evening: "look at this interesting video"; files sent by him, watched as stills of every shot, text by machine, cuts by code)
+A = the old swordsman who wakes up as a beggar boy (162 s, 105 shots, 1.5 s each). B = the water mage raised by a headless lake knight (110 s, 97 shots, 1.1 s each). METHOD ONLY. Never use: rebirth in a child's body a hundred years later, the broom fighter, a fallen sword school, falling blossoms, the demon that opens his eyes, weak water magic, a headless knight as teacher, the coat that scares the demon, steam that freezes, a teacher who drowned the world.
+WHY THEY HOLD PEOPLE
+- The hero does not know or does not say how strong he is. The viewer knows it before everybody else and WAITS for the moment when the others find out. That waiting carries the whole middle. Everyone laughs at the small thing (a broom, water), and exactly that small thing wins.
+- He stays calm. No bragging, one tiny sentence ("Was it bad?" / "The youngest student."). The others show the shock with their faces.
+- Kindness before power: half a bowl of rice, a coat on the shoulders. That object comes back in the last third and means something bigger.
+- The power moment is ONE move, with a wind-up: one second of stillness, one word, a flash or a black picture, then silence and the result. The talking stops there.
+- The enemy explains why the hero must lose, and the hero uses exactly this reason to win.
+- The last sentence opens a bigger secret about somebody we trusted or thought beaten. OUR rule stays: the story itself must be complete first.
+HOW THEY LOOK
+- One colour world per chapter: red war, grey mud, gold past, white snow; or blue night, green morning, orange fire, then everything turns ice blue. The colour changes together with the power.
+- Every spell has its parts: a turning circle with signs on the ground, a second one behind the hero, lines that run to the hand, a white star flash, frozen or broken pieces that fly, light on face and floor.
+- Strong body language: hero from behind, small, in front of something huge; then his eyes fill the picture.
+- Time passes in one second: the same place in sun, rain, snow; or lines cut into a tree.
+- Small comedy between big scenes (a squirrel listens, a face turns grey) keeps it light.
+- Captions: A one or two words high above the face, B small and low in the middle. Both stay off the eyes.
+FOR US: the last stories (006, 007, 008) had no power at all. About every second story should be this kind again (the owner likes humiliation, power and payback), with its own rule, power and twist. Our limits stay: no weapons used on people, no killing, no gore; power works on monsters, storms, walls and things.
+
 ## Commas (owner, 1 Jan 2027: "just sometimes use commas, only when necessary, rarely")
 Write voice lines, titles and descriptions in short sentences with hardly any commas. Split a sentence in two instead. Keep a comma only where the meaning or a needed breath would be lost.
 
