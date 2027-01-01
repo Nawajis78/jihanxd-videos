@@ -158,6 +158,8 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 - The uploader takes one row per check, so the second part becomes SCHEDULED about 10 minutes after the first.
 
 - From story 006: `episodes/006-sun-bicycle` is a good start for a bright day world with moving light (README there). Two songs in one video work well: `pumpkin` for the jokes and `snowfall` for the feelings; then BOTH credit lines go into the description. Look at a contact sheet at 432 px first; put crowds behind the leading characters (z below -2). Small black dots in the sky came from `post.js` and are fixed in the engine.
+- From story 007: `episodes/007-lost-mitten` is the start for the detailed snow village (README there). Lessons: look at rows of frames from finished segments DURING the render (`ffmpeg select, tile`), two stills per shot miss things that go through each other; never blend two moods across k = 0.5 inside one shot (the background light jumps there); to redo a part, move its `seg/` files to `old/` and start all.sh again at the end. 1:46 took 3 hours 50 minutes with 3 workers at 1440.
+- vidIQ: `vidiq_daily_credits_claim` is free, once per UTC day, and adds 20 credits.
 
 ## Publishing
 - A row with Status REVIEW or CANCELLED belongs to the owner's decision: never change it or schedule it.
