@@ -86,6 +86,24 @@ VOICE AND SOUND
 - Captions there are one white word at a time and move up or down from shot to shot so that they stay off the eyes. We keep our own caption style; take over only the placing (S.cap for every shot).
 CHECK before rendering: one hero set seen from at least 4 angles? people in front of something huge? own light for every place? one camera move in every shot? size change at every cut? 2 expressions in every close-up? a silent moment before the result?
 
+## Creatures and graphics (owner, 1 Jan 2027, with instagram.com/reel/DhnusJNNe48 as the example: "inspiration for graphics and creatures so beautiful")
+The reel (2:56, about 52 shots) was described shot by shot by vidIQ on 1 Jan 2027; nobody here saw its moving picture. Learn the craft only. NEVER copy its story (everybody gets a beast at fifteen, the boy without one turns out to be a god), its ranks, its names or its beasts: sky whale, frost bird, fire tiger, red dragon, temple elephant, thunder bear, shadow panther, golden lion, thunder stag, eyes in the sky. Our own 001 already used a boy whose beast never hatches.
+What makes its creatures beautiful, and how we do it:
+- SURFACE FROM SMALL BLOCKS: fur, feathers, manes and scales are hundreds of little blocks that lie along the body, never one smooth shape. `engine/creatures.js`: `Fur` puts thousands of blocks on a body in ONE draw call and lets them move in the wind (`ball` for body parts, `one` for single feathers).
+- ONE THING GLOWS: wing glass, paws, belly, antler tips or eyes, and its light falls on the snow, the houses and the faces. The rest of the body stays matt.
+- ONE OWN IDEA PER CREATURE: an animal mixed with a place or an object (a moth with church-window wings). Two main colours and one glow colour.
+- SIZE: show a tiny person and a house in the same picture, from low down; for the first sight start wide, then a very close face.
+- A FACE THAT FEELS: big shiny eyes with two light spots, slow blink, head tilt, a breath. The body moves first, ears, antennae, tail and fur follow later.
+- CUBES, NOT DOTS: dust, sparks, ice and smoke are small cubes in three colours (`cubes`).
+- EVERY PLACE HAS ITS OWN LIGHT and the sky changes when the story turns (clear day, warm room, storm violet, star water).
+- HEAVY STEPS: one white frame, a short camera shake, dust cubes and a deep sound on every step of a giant.
+- Example: `new Moth(W.U)`, 15 units wide (a child is 2.4 tall), `m.at(x,y,z,turn,size)`, `m.tick(t,{fr,flap,open,tilt,blink,nod,roll})`; scene in `episodes/creature-test/shots.js` (needs the files of 007 next to it). Build a NEW creature for each story with the same tools; the lantern moth itself is free for one story.
+- Use a creature when the story wants one, about every second or third story. It must matter in the story, not only decorate it.
+- Give beautiful things time: 2 to 3 seconds without words when the creature is first seen.
+
+## Commas (owner, 1 Jan 2027: "just sometimes use commas, only when necessary, rarely")
+Write voice lines, titles and descriptions in short sentences with hardly any commas. Split a sentence in two instead. Keep a comma only where the meaning or a needed breath would be lost.
+
 ## Style reference from the owner (28 Dec 2026)
 Reel instagram.com/reel/DhdoBuHEUCm. Learn from its craft, never copy its story, characters or designs:
 - Each world has a strong two-colour look, for example a deep purple night with orange firelight, and embers or snow in the air.

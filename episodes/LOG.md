@@ -17,7 +17,7 @@
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
-NEXT STORY: no planned script is left, think of a new one.
+NEXT STORY: no planned script is left, think of a new one. The owner asked on 1 Jan 2027 for beautiful creatures: read "Creatures and graphics" in GUIDE.md and use `engine/creatures.js`. A good chance for a story with a big gentle creature (not the plot of the example reel).
 
 ## Used stories and endings (never use any of these again, also not with other names or objects)
 | # | Humiliation | Where the power comes from | How the villain pays | Ending and last hook |

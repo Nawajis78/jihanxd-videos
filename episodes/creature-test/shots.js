@@ -1,0 +1,11 @@
+import {THREE,lerp,clamp,ss,eo} from './kit.js';import {kitL,CAP,V} from './common.js';import {Moth,cubes} from './creatures.js';
+export function makeShots(W,TL,cam){const K=kitL(W,TL,cam);const{S,mv,key,key2,night,st,lant,hand}=K;const e=W.ch.eddie,H=W.H,PX=W.PX;
+ const m=new Moth(W.U);W.scene.add(m.root);const D=cubes(W.scene,150,[[3.4,2.2,.7],[2.6,1.1,3.2],[.8,2.8,2.8]]);
+ const dust=(t,x,y,z,s)=>D.tick(t,q=>[x+(q[1]-.5)*13*s,y+(q[2]-.3)*2*s,z+(q[3]-.5)*6*s],{s:.13*s,fall:6*s});
+ const bl=t=>(t%2.9)<.13?1:0;
+ const shots=[
+ {t:0,f(t,p){night();W.setParts('snow',t,[0,0,2]);const u=eo(p),y=lerp(17,8.0,u),z=lerp(-26,-9,u);m.at(1.0+1.5*Math.sin(t*.9),y,z,.10*Math.sin(t),1.0);m.root.rotation.x=.30;m.tick(t,{fr:1.1,open:.75,tilt:.30});dust(t,m.root.position.x,y,z,1);st(e,.0,2.9,Math.PI);e.head.rotation.x=-.45;e.idle(t);e.arm[1].rotation.set(-1.0,0,.1);lant(e,t,2);key('#ffb880',15,m.root.position.x,y-2.5,z+5);key2('#ffb866',9,-1.6,2.2,5.4);mv([1.3,1.0,10.4],[.8,1.3,9.8],[0,5.4,-6],[.3,4.9,-6],ss(0,1,p),60);S.focus=14;S.ap=.03;S.sbc=V(0,1,0);S.sb=14;S.cap=1600}},
+ {t:2.5,f(t,p){night();W.setParts('snow',t,[0,0,2]);const y=3.1+.10*Math.sin(t*2);m.at(.4,y,-2.2,.16,1.0);m.tick(t,{fr:.45,flap:.35,open:.62,tilt:.45,blink:bl(t+.6),nod:.12,roll:.10*Math.sin(t*1.5)});dust(t,.4,y+2,-2.5,.6);key('#ffd2a0',26,-2.4,4.6,4.6);key2('#8fb8ff',26,4.4,5.5,-1);mv([-2.4,2.8,8.6],[-1.3,3.1,6.6],[.4,3.9,-1],[.5,3.9,-.8],eo(p),54);S.focus=lerp(8.4,6.5,p);S.ap=.13;S.sbc=V(0,2,-1);S.sb=11;S.cap=1600}},
+ {t:4.6,f(t,p){night();W.setParts('snow',t,[0,0,2]);const u=ss(.15,.5,p);m.at(1.75,lerp(2.6,2.25,u),-.3,-.62,1.0);m.tick(t,{fr:.4,flap:.25,open:.55,tilt:.5,blink:u>.85?1:0,nod:.22*u,roll:-.10*u});dust(t,1.5,4.2,0,.6);st(e,-1.15,2.5,1.15);e.face({eye:u>.6?'happy':'wide',mouth:u>.5?'laugh':'o',open:.5,blush:1,browY:5,brow:-.2});e.arm[1].rotation.set(-1.55*u-.1,0,-.25*u);e.head.rotation.y=-.35;key('#ffd2a0',22,-1.6,3.6,6);key2('#b08aff',22,3.4,5,-3);mv([-.9,1.5,10.2],[-.6,1.8,9.0],[.35,2.75,1],[.25,2.65,1],eo(p),48);S.focus=6.8;S.ap=.09;S.sbc=V(0,1.5,1);S.sb=10;S.cap=1600}}];
+ for(const s of shots){const f=s.f;s.f=(t,p,d)=>{W.showShoe(true);S.after=K.fin;f(t,p,d)}}
+ return K.run(shots,{cap:CAP,thumb(){}})}
