@@ -41,5 +41,5 @@ A=[
 ('e2','toby',"And then one more.",.65,.45,1.15,1),
 ('e3','fer',"Um... is this a window seat?",.75,.45,.24,1),
 ('e4','lulu',"Every seat is a window seat!",1.05,.35,.95,1.04),
-('e5','fer',"My cookie!",1.05,.35,1.0,1),
+('e5','fer',"My cookie!",1.05,.35,1.7,1),
 ]
