@@ -1,0 +1,93 @@
+A=at;E=end
+# ---------------- music
+ap(0,A('rule')-.12,108.5,.115,.005,.05)
+og(A('rule')-.12,A('door')-.16,29.25,.082,.005,.15)
+mo(A('door')-.16,A('never')-.14,1.0,.060,.1,.05)
+og(A('never')-.14,A('stra')-.16,44.5,.080,.005,.35)
+mo(A('stra')-.20,A('midn')-.16,60.0,.056,.5,.10)
+ap(A('midn')-.16,A('saw')-.10,64.0,.075,.02,.3)
+ap(E('saw')+1.9,A('gma')-.18,74.0,.088,.6,.4)
+mo(A('gma')-.18,A('point')-.2,20.0,.082,.3,.9)
+ap(A('point')-.18,E('but')+.10,60.0,.060,.5,.06)
+mo(E('cup')-1.8,A('dou2')-.16,8.0,.045,.3,.05)
+ap(E('dou2')+.08,A('scar')-.20,205.0,.155,.005,.5)
+mo(A('scar')-.35,E('good')+.14,96.0,.066,.5,.10)
+ap(E('good')+.36,A('my')-.05,135.3,.165,.005,.6)
+mo(A('my')-.35,A('now')-.16,132.0,.085,.5,.2)
+og(A('now')-.16,A('two')-.16,45.4,.080,.005,.2)
+mo(A('two')-.3,T-.02,140.0,.075,.3,1.0)
+# ---------------- the giant over the boy
+put(fx,whoosh(.55,1.4,200,3500),-.05,.5,0,.4);put(mus,boom(2.2,1.0),.46,.9,0,.5);put(fx,rumble(.5,1),0,.5,0,.4);step(.48,1.1);put(fx,roar(1.2,46,.8,.8),.34,.40,0,.5);put(fx,groan(1.0,1),0,.5,0,.4);jing(.1,.16,10,3)
+put(fx,whoosh(.3,.9,400,4000),A('hook',6)-.22,.35,0,.3)
+# ---------------- powers
+q=A('rule')-.1
+put(fx,whoosh(1.2,1.3,200,5000),q,.42,0,.4);put(fx,boom(1.0,.6),q+.05,.35,0,.3);put(fx,spark(1.2),q+.1,.12,0,.6)
+for d in(.0,.35,.7):put(fx,whoosh(.35,1,300,3000),A('rule',5)+d,.25,(-1)**int(d*3)*.5,.3)
+put2(crowd(1.0,True,5,.4),A('rule',5),.14,.4)
+chainfx(A('doub')-.05,.22,10);put(fx,bell(900,.9),A('doub',5)-.05,.30,0,.5);put(fx,taiko(1,60,.8),A('doub',5)-.05,.7,0,.4)
+put(fx,whoosh(.9,1.2,250,4000),A('wing')-.05,.36,.3,.3);put(fx,bell(1480,.9),A('wing',6),.10,0,.5)
+for k in range(5):put(fx,whoosh(.16,.7,200,1400),A('wing',4)+k*.20,.20,(-1)**k*.3,.2)
+put(fx,flame(1.0),A('fire')+.05,.42,0,.3);put(fx,whoosh(.4,1,300,3000),A('fire')+.08,.35,0,.3)
+put(fx,spark(.8),A('fire',4),.10,0,.5)
+put(fx,boom(1.4,.8),A('fire',8)-.08,.5,0,.4);put(fx,crack(.5,1.3),A('fire',8)-.06,.5,0,.4)
+for k in range(4):put(fx,foot(1.2),A('fire',8)+.5+k*.14,.35,(-1)**k*.4,.3)
+put(fx,groan(1.2,.8),A('brun')-.05,.40,0,.3);put(fx,creak(.6,260),A('brun')+.5,.28,0,.3);put(fx,taiko(1,58,.8),A('brun')-.08,.6,0,.3)
+put(fx,pop(380,.16),A('jars',2)-.03,.75,0,.3);put(fx,bell(2100,.3),A('jars',2)+.34,.10,.3,.3)
+# ---------------- the black door
+for k in range(3):put(fx,taiko(.9,90,.5),A('door',5)+.05+k*.17,.65,0,.6)
+put(fx,groan(1.4,.7),A('door',12)-.05,.30,0,.5)
+put(fx,bell(520,1.6),A('door',15),.16,0,.7);put(fx,bell(520,1.8),A('yes')-.05,.18,0,.7)
+put(mus,boom(2.4,.8),A('pay',3)-.05,.55,0,.5);put(fx,bell(390,2.4),A('pay',3)-.03,.34,0,.7)
+# ---------------- empty hands
+put(fx,pop(520,.14),A('never')+.1,.20,0,.3);put2(crowd(1.2,True,6,.5),A('never',6),.20,.3)
+put2(crowd(.9,True,3,.5),E('walk')-.2,.10,.3)
+put(fx,spark(1.0),A('carry')-.1,.05,0,.6)
+# ---------------- the stranger
+put(fx,wind(E('alw')-A('stra')),A('stra')-.1,.30,0,.4)
+for k in range(5):put(fx,foot(.9),A('stra')+k*.36,.30,0,.35)
+jing(A('stra')+.3,.05,6,11);put(fx,bell(1900,.3),A('stra',12),.10,0,.3);put(fx,splat(.3),A('stra',13),.06,0,.3)
+jing(A('owe1')-.1,.06,5,12);put(fx,bell(2400,.25),E('owe1')+.02,.07,0,.3)
+for k in range(4):put(fx,foot(.8),A('alw',1)+.2+k*.34,.25,0,.4)
+# ---------------- midnight
+for k in range(2):put(fx,bell(262,2.6),A('midn')-.12+k*.55,.55,0,.8)
+g=A('midn',2);put(fx,spark(1.2),g-.05,.20,0,.6);put(fx,crack(.5,1.0),g-.03,.4,0,.5);put(fx,whoosh(1.5,1.2,3000,200),g+.1,.35,0,.4);put2(crowd(1.5,False,12,.7),g+.15,.26,.5)
+put(fx,groan(1.7,1.2),A('saw')-.1,.55,0,.5);put(fx,creak(1.3,170),A('saw')+.1,.40,0,.5);put(fx,wind(2.5),A('saw'),.4,0,.4)
+# silence, one step, silence, one step
+h=E('saw')+.48;step(h,1.15);put(mus,boom(1.6,.8),h,.45,0,.5)
+h=E('saw')+1.55;step(h,1.5);put(mus,boom(3.0,1.2),h,.9,0,.6);put(fx,groan(1.5,1.2),h+.2,.6,0,.5);jing(h+.5,.2,16,21)
+# ---------------- everybody owes me
+jing(A('every')-.05,.09,10,22);put(fx,groan(2.2,.7),A('every')-.1,.20,0,.5)
+g=A('dbl')+.05;chainfx(g,.34,16);put(mus,boom(1.8,1.0),g,.6,0,.5);put2(crowd(1.0,False,10,.6),g+.1,.20,.4)
+chainfx(A('cant')-.1,.18,8);put(fx,groan(1.4,.8),A('take')-.1,.24,0,.5)
+g=E('take')+.16;put(fx,whoosh(1.0,1.4,300,6000),g,.5,0,.5);put(fx,spark(1.2),g+.05,.24,0,.7);put(fx,creak(.4,300),g,.4,0,.4);put(fx,bell(1180,1.3),g+.85,.26,0,.7)
+for k in range(7):put(fx,bell((1180,990,880,1320,1480,1110,740)[k],1.1),A('light')+.2+k*.33,.13,(-1)**k*.5,.7);put(fx,whoosh(.4,.8,400,4000),A('light')+k*.33,.16,(-1)**k*.5,.4)
+g=A('light',9)+.84;put(fx,taiko(1,70,.9),g,.9,0,.5);put(fx,crack(.35,1.0),g,.4,0,.4);jing(g,.20,12,31)
+# ---------------- grandma
+put(fx,sob(.45,420,5),E('gma')+.0,.05,0,.5);put(fx,spark(1.8),A('hand',7)-.2,.14,0,.8);put(fx,sob(.5,300,8),E('hand')+.14,.07,0,.5)
+# ---------------- he points at me
+put(fx,groan(1.1,1.1),A('point')-.1,.45,0,.5);jing(A('point')+.2,.14,10,41)
+chainfx(E('point')+.14,.22,8);put(fx,whoosh(.4,1,300,3000),E('point')+.12,.35,0,.3)
+g=E('point')+.62;put(fx,taiko(.8,60,.8),g,.5,0,.4);heart(g,A('nil')-.1,.5,.6)
+for k in range(8):put(fx,tickc(),A('nil')+.1+k*.24,.30,(-1)**k*.3,.3)
+put(fx,creak(.4,420),A('nil',3)-.1,.20,0,.4)
+# but you owe me : everything stops
+put(fx,down(.7),E('but')+.14,.30,0,.4);jing(E('but')+.2,.10,6,51);put(fx,tickc(),E('but')+.85,.6,0,.5);put(fx,tickc(),E('but')+1.02,.5,0,.5)
+put(fx,bell(1480,1.6),A('cup')-.33,.16,0,.8);put(fx,splat(.3),A('cup')-.2,.05,0,.3)
+# ---------------- DOUBLE
+g=E('dou2')+.10;put(mus,boom(3.0,1.4),g,1.1,0,.6);chainfx(g,.42,22);chainfx(g+.42,.36,14);put(fx,roar(1.5,46,.9,.8),g+.15,.5,0,.5);put(fx,clap(.3),g,.4,0,.4)
+g=g+1.05;step(g,1.7);put(mus,boom(2.0,1.0),g,.7,0,.5)
+put(fx,creak(.5,260),A('all')-.1,.30,0,.4);put(fx,spark(1.6),A('all')+.1,.14,0,.7)
+put(fx,flame(3.6),A('feel')-.1,.22,0,.4);put(fx,whoosh(.8,1.2,200,4000),A('feel',4)-.1,.34,0,.4)
+g=A('feel',7)-.1;put(mus,boom(1.8,.9),g,.5,0,.5);put(fx,whoosh(1.0,1.2,200,5000),g,.34,0,.4)
+for k in range(4):put(fx,whoosh(.25,.9,150,1100),g+.4+k*.45,.24,0,.3)
+put(fx,sob(.4,300,8),E('scar')+.1,.05,0,.5);put(fx,groan(1.0,.6),A('that')-.1,.18,0,.5);put(fx,tickc(),E('that')+.06,.4,0,.4)
+# ---------------- they come back
+g=E('good')+.38;chainfx(g,.5,22);put(mus,boom(3.0,1.3),g,1.0,0,.6);put(fx,spark(1.8),g,.34,0,.8);put2(crowd(1.9,True,14,.6),g+.35,.20,.5)
+for k in range(8):put(fx,bell((880,990,1110,1320,1480,1760,1980,2220)[k],1.2),g+.1+k*.13,.12,(-1)**k*.5,.7)
+put(fx,sob(.4,420,5),E('bor')+.1,.04,0,.5)
+# ---------------- next days
+for k in range(7):put(fx,foot(.9),A('now')+k*.17,.28,0,.25)
+for k in range(5):put(fx,foot(1.1),A('now',5)+k*.5,.24,.2,.25);put(fx,splat(.25),A('now',5)+.2+k*.5,.05,.2,.2)
+put(fx,bell(1480,1.2),A('two',4),.10,0,.6);put(fx,paper(.35),A('two',12)-.1,.35,0,.3);put(fx,bell(1180,1.6),A('two',13)+.1,.14,0,.7)
+for k in range(6):put(fx,foot(.8),A('end')-.1+k*.36,.22,0,.4)
+jing(A('end')+.2,.05,6,61);put(fx,bell(520,2.4),E('end')+.35,.22,0,.9)
