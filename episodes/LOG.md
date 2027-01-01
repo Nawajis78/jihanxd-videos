@@ -65,6 +65,22 @@ vidIQ credits: 5 left until 30 Jan 2027. Use none of the paid calls before that,
 
 Owner's photo of the channel page, 31 Dec 2026, 14:18 IST (rounded by YouTube): 005 FULL 1.1K (about 19 h old), 002 P1 2.9K (promoted), 004 P1 2K (promoted), 002 P2 9, 004 P2 5. So 005 has hardly moved since 1,054 at 9 h: like the older videos it seems to stop at about 1,100-1,250. Thumbnail of 006 is accepted; on the page the first text line at y 280 is just inside the cut, never place it higher.
 
+Checked 1 Jan 2027, about 04:55 IST (vidIQ, public numbers):
+| Video | Age | Views | Likes | Likes per 100 views | Promoted |
+|---|---|---|---|---|---|
+| 006 Sun Bicycle FULL | 9 h | 1,331 | 26 | 2.0 | not known |
+| 005 Sky Fee FULL | 33 h | 1,110 | 21 | 1.9 | not known |
+| 002 Zero Boy P2 | 56 h | 1,412 | 41 | 2.9 | no |
+| 004 Memory Shop P2 | 54 h | 1,175 | 25 | 2.1 | no |
+| 003 Candle Girl P1 / P2 | 63 / 61 h | 1,252 / 558 | 18 / 9 | 1.4 / 1.6 | no |
+| 001 Rock Boy P1 / P2 | 83 / 81 h | 1,236 / 1,223 | 20 / 25 | 1.6 / 2.0 | no |
+| 002 Zero Boy P1 | 59 h | 3,445 | 238 | 6.9 | YES |
+| 004 Memory Shop P1 | 57 h | 2,923 | 184 | 6.3 | YES |
+
+Reading: 006 has more views after 9 h than 005 had at the same age (1,054), and slightly more likes per view: the best start of an unpromoted story so far, but the difference is small. CORRECTION: the two "dead" second parts (002 P2 and 004 P2, 8 and 5 views on 31 Dec) got 1,412 and 1,175 views one day later. So YouTube sometimes shows a Short only after 1.5 days: never call a video dead before 3 days, and "second parts do worse" is not proven at all. Almost every unpromoted video ends at 1,100-1,400 views, whatever the story: that is the first test audience; to get further more people must stay and like. Comments: 0 or 1 per video.
+Other channels, 1 Jan: "In This Town, Lost Items Grow Legs After Sunset" (leafy, 14,900 views) has nearly the rule of 007; the story is another one (a thief with a bell). Short odd titles without "In this town" did very well for tiny channels: "We All Wake Up With Muddy Shoes" (249 subscribers, 17,500 views in 3 days), "The Polite Ones" (242,000).
+vidIQ: the free daily claim (`vidiq_daily_credits_claim`, once per UTC day, costs nothing) gives 20 credits, so the monthly shortage is no longer a problem: claim first, use at most 3 calls.
+
 | Story | Words a minute (P1 / P2) | Seconds per shot (P1 / P2) | Tested |
 |---|---|---|---|
 | 001 | 167 / 180 | 2.0 / 2.2 | |
@@ -73,3 +89,4 @@ Owner's photo of the channel page, 31 Dec 2026, 14:18 IST (rounded by YouTube): 
 | 004 | 179 / 176 | 1.6 / 1.8 | |
 | 005 | 186 / 192 | 1.4 / 1.4 | first line is a shout, the rule comes second; clues for a twist; parts 15 minutes apart |
 | 006 (full) | 199 | 1.65 | the story is told by "I", with jokes about the rule in the first 12 seconds and one funny and one sad song instead of a sad tone from the start |
+| 007 (full) | 184 | 1.6 | title is one odd event in everyday words without "In this town" and under 45 characters; a story without a villain; the last line repeats an early joke with a new meaning |
