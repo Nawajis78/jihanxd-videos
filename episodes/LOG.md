@@ -18,7 +18,7 @@
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
-009 EXTRA, IN PROGRESS since 1 Jan 19:10 IST: the Collector story (borrowed powers, pay back double, one cup of water) is being made in the 11:42 session of 1 January on the owner's wish and goes up as an extra video. DO NOT TAKE IT. The 11:42 run of 2 January thinks of its own new story. The morning run takes the sea bus.
+009 EXTRA, IN PROGRESS since 1 Jan 19:10 IST: the Collector story (borrowed powers, pay back double, one cup of water) is being made in the 11:42 session of 1 January on the owner's wish and goes up as an extra video. DO NOT TAKE IT. The 11:42 run of 2 January thinks of its own new story. OWNER'S WISH (1 Jan, 20:00): mix aura, emotional and both. 009 is BOTH, so the next 11:42 story is EMOTIONAL after the recipe "the knight with the kind eyes" in GUIDE.md (a soft line against a frightening later picture in the first 4 to 7 seconds, one repeated sentence, one object, two colour worlds, the ending is the opening understood). Read "The first four seconds" in GUIDE.md before writing ANY story. The morning run takes the sea bus.
 
 NEXT STORY: episodes/planned/sea-bus.md (the sea monster school bus). RESERVED FOR A MORNING RUN (4:42), because its look needs 4 to 6 hours of rendering. The 11:42 run thinks of its own story with a lighter map. The owner asked on 1 Jan 2027 for beautiful creatures: read "Creatures and graphics" in GUIDE.md and use `engine/creatures.js`. A good chance for a story with a big gentle creature (not the plot of the example reel).
 

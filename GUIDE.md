@@ -227,3 +227,31 @@ Teens and general viewers. No gore, weapons used on people, self-harm, romance, 
 - Add rows below the last one. Publish at is text like 2026-12-30T17:30:00+05:30, at least 45 minutes ahead. Write column A = WAITING last. Leave G-J empty. TEST in Publish at makes a private test.
 - Never change old rows, and never set a row with a Video ID back to WAITING. Never touch the CuHan or FactChecks sheets.
 - Save the episode's `voice.py`, `shots.js`, `audio.py` and engine changes on `main`, and add a line to `episodes/LOG.md`.
+
+## The first four seconds, and full watches (owner, 1 January 2027: overrides older hook advice)
+The owner said: the mitten story only got interesting in the middle. The first 3 to 4 seconds decide. YouTube sends a Short on only when the first thousand people watch it to the end. And: some videos should have aura, some should be emotional, some should have both.
+- Frame 0 is the strongest picture of the WHOLE story (monster, disaster, impossible thing), already moving, with a sound hit in the first half second. Never open on an explanation or a quiet street.
+- The first sentence is under 9 words, names the danger and leaves ONE question open that is answered only in the last third. 009: "Everybody I know owes this monster. Except me."
+- Second 3: hard cut in picture AND music (big to funny). Then the rule is shown with its result within 3 seconds, and three quick examples of which the last is a joke.
+- Something new at least every 4 seconds: a power, a joke, a turn, a place. If a strip of `prev.py .9` shows four frames in a row that look the same, cut or change the shot.
+- The last shot gives a reason to smile (a face, not a back) and repeats an earlier line with a new meaning, so the loop feels good.
+- Kinds of video, take turns and write the kind in LOG.md: AURA (the quiet hero does one unbelievable calm thing in front of something huge; low camera, cloth in the wind, a second of silence before the word, then the biggest music of the video), EMOTIONAL, BOTH (like 009: "Double." is the aura moment, the scarf the emotional one).
+
+## Study: Wick, "In This Kingdom, The Harder You Punch, The Longer It Takes" (5.7 million views, 25 Dec 2026)
+Method only, never its story or characters. 175 s, 679 words, 233 words a minute, 136 shots (1.29 s on average).
+- Hook: the rule is the very first sentence AND is acted out with its result inside 3 seconds. No greeting, no name, no place.
+- Then three escalating examples with jokes, and by 0:15 a danger with a date. So at 15 seconds the viewer knows the rule, has laughed and waits for a day.
+- The hero is laughed at, has one loyal funny friend and a running joke. An early action looks like a failure and turns out to be the solution at the midpoint (the viewer can count along).
+- Ending: the running joke pays off in the last second.
+- Picture: bright saturated day, a detailed town with floating rocks and mountains, wide lens, the camera swings inside every shot, sky colour follows the story. Captions are small and sit in the middle with coloured key words.
+- Title is the rule itself plus one emoji. The cover seen in the screenshot is a plain bright picture from the video without large text (no separate cover file was available, so this is a guess from the screenshot).
+
+## Study: the knight with the kind eyes (sent by the owner 1 January 2027 as the model for EMOTIONAL videos)
+Method only, never its story, characters or looks. 148 s, little talking (about 45 short lines, many under six words), two worlds cut against each other.
+- **Hook = contradiction between then and now.** Line 1 is soft ("She used to say I had kind eyes"), the picture is a warm bright village. For one blink the later picture flashes in as a broken image (0.8 s). At 5 s the colour dies, at 7 s the same person stands there as something frightening and says the second half. The viewer must know what happened in between. Use this: one warm sentence, one flash of the terrible later, then the second half that turns it round.
+- **The order:** now (7 to 16 s), back to the first meeting as children, little moments of joy of 2 to 4 seconds each with one joke, a sentence that returns three times ("See you tomorrow"), the missed second, the loss, the decision, now again. The last scene is the opening scene, now understood. So the video loops.
+- **Small things carry the feeling:** one repeated sentence, one object (the red scarf) that is there in every age, one thing he did not say in time.
+- **Two colour worlds:** memories are warm, full of flowers and light. Now is nearly black and white with ONE colour (red). The change of colour is the cut. Hard whip pans and short flashes between them.
+- **Spoken by the characters,** only a few sentences by the narrator. Silence and rain between the lines.
+- Captions: whole short phrases that light up word by word.
+- For our channel: the love is family, a best friend, a pet or a robot, never romance. No weapons, no blood, no killing. The story is finished in one video; "Part 2" only if the owner asks.
