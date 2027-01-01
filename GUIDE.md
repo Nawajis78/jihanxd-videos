@@ -89,15 +89,14 @@ CHECK before rendering: one hero set seen from at least 4 angles? people in fron
 ## Creatures and graphics (owner, 1 Jan 2027, with instagram.com/reel/DhnusJNNe48 as the example: "inspiration for graphics and creatures so beautiful")
 The reel (2:56, about 52 shots) was described shot by shot by vidIQ on 1 Jan 2027; nobody here saw its moving picture. Learn the craft only. NEVER copy its story (everybody gets a beast at fifteen, the boy without one turns out to be a god), its ranks, its names or its beasts: sky whale, frost bird, fire tiger, red dragon, temple elephant, thunder bear, shadow panther, golden lion, thunder stag, eyes in the sky. Our own 001 already used a boy whose beast never hatches.
 What makes its creatures beautiful, and how we do it:
-- SURFACE FROM SMALL BLOCKS: fur, feathers, manes and scales are hundreds of little blocks that lie along the body, never one smooth shape. `engine/creatures.js`: `Fur` puts thousands of blocks on a body in ONE draw call and lets them move in the wind (`ball` for body parts, `one` for single feathers).
+- COOL, GIANT, MAJESTIC, HIGHLY DETAILED, EVERY JOINT MOVES (owner, 1 Jan 2027: "No need for small blocks it just has to be cool giant majestic", "highly detailed every joint animated and good texture effects and animations"). No fur made of little blocks and no plush animals. Smooth strong shapes, clean silhouette, real scale or skin textures with depth, horns, fins, a mane of light, slow heavy movement. It fills the sky.
 - ONE THING GLOWS: wing glass, paws, belly, antler tips or eyes, and its light falls on the snow, the houses and the faces. The rest of the body stays matt.
 - ONE OWN IDEA PER CREATURE: an animal mixed with a place or an object (a moth with church-window wings). Two main colours and one glow colour.
 - SIZE: show a tiny person and a house in the same picture, from low down; for the first sight start wide, then a very close face.
-- A FACE THAT FEELS: big shiny eyes with two light spots, slow blink, head tilt, a breath. The body moves first, ears, antennae, tail and fur follow later.
-- CUBES, NOT DOTS: dust, sparks, ice and smoke are small cubes in three colours (`cubes`).
+- A FACE THAT FEELS: calm glowing eyes under a strong brow, one slow blink, a deep breath. The body moves first, ears, antennae, tail and fur follow later.
 - EVERY PLACE HAS ITS OWN LIGHT and the sky changes when the story turns (clear day, warm room, storm violet, star water).
 - HEAVY STEPS: one white frame, a short camera shake, dust cubes and a deep sound on every step of a giant.
-- Example: `new Moth(W.U)`, 15 units wide (a child is 2.4 tall), `m.at(x,y,z,turn,size)`, `m.tick(t,{fr,flap,open,tilt,blink,nod,roll})`; scene in `episodes/creature-test/shots.js` (needs the files of 007 next to it). Build a NEW creature for each story with the same tools; the lantern moth itself is free for one story.
+- `engine/giant.js`: `Serpent`, the sky serpent, is the quality to match (spine, jaw, tongue, lids, pupils, brows, fins, whiskers, legs and toes all move). Build a NEW giant per story with the same tools (`Skin`, `loft`, `cone`, `fan`, `scaleMaps`). `engine/creatures.js` (moth) was the first try and is NOT the wanted style.
 - Use a creature when the story wants one, about every second or third story. It must matter in the story, not only decorate it.
 - Give beautiful things time: 2 to 3 seconds without words when the creature is first seen.
 
