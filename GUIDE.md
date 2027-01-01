@@ -100,6 +100,20 @@ What makes its creatures beautiful, and how we do it:
 - Use a creature when the story wants one, about every second or third story. It must matter in the story, not only decorate it.
 - Give beautiful things time: 2 to 3 seconds without words when the creature is first seen.
 
+### Realistic look (owner, 1 Jan 2027, with reel DhlcltOhPVz: "smooth animations and movement and effects are so realistic ... dont guess follow the best pattern")
+`episodes/planned/fjord` has all of it working, with the sources (README there). Never invent a formula: read the source page or the source code of a known library first.
+- What makes that reel look real, in this order: light of every effect falls on ground and faces; wet and reflecting ground; clear contact shadows; breaking things fall with weight; haze by distance; glow; motion blur on fast things only; smooth ribbons behind moving things; depth of field in close-ups; camera shake on impact; relief on stone.
+- Use what the story needs, not every effect at once. Triplanar rock, sky scattering, fog and grading cost little. Reflection, parallax and motion blur cost much.
+- TIME: this look needs about 3.5 s per picture at 720x1280 on 2 cores, so a 2 minute story is only possible at 1080x1920 (`JW=1080`) and in the morning run. At 1440 use the lighter maps (snow village, seaside town).
+- Detail by distance is a must: full terrain and rich trees only near the camera, light ones far away, sky baked once.
+
+### Hooks nobody can scroll past (owner, 1 Jan 2027, reels DhohPzDpe7z and DhnwfOFvM2E: "look so cinematic ... unique and irresistible story that gets u hooked")
+- Start in the middle: the impossible thing is already in the picture and somebody is already talking about it as if it was normal.
+- Two people who joke with each other carry the story better than one teller. At least every third line is spoken by a character.
+- A promise in the first 30 seconds that is kept at the end. Every answer brings the next problem.
+- The last line turns an early joke or sentence round.
+- Method only. Never their story (a lost alien child and a government base). DhnwfOFvM2E still has to be studied (`vidiq_watch_shortform_content`, 10 credits).
+
 ## Commas (owner, 1 Jan 2027: "just sometimes use commas, only when necessary, rarely")
 Write voice lines, titles and descriptions in short sentences with hardly any commas. Split a sentence in two instead. Keep a comma only where the meaning or a needed breath would be lost.
 

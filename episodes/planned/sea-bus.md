@@ -1,4 +1,5 @@
 # PLANNED: Our School Bus Is a Sea Monster (1 January 2027, written with hooked-story-writer)
+FOR A MORNING RUN ONLY (4:42): render at JW=1080, plan 4 to 6 hours for it. If it is not finished in time, do not schedule it.
 The owner sent two reels as examples of a hook that nobody can scroll past ("so cinematic", "unique and irresistible story that gets u hooked"): DhohPzDpe7z (spoken text was read) and DhnwfOFvM2E (not seen yet: no vidIQ credits left that day, study it first with `vidiq_watch_shortform_content`, 10 credits).
 Learned from the first one, method only: it starts in the middle of a talk, two characters joke with each other all the time, somebody makes a promise early and keeps it, each answer brings a new problem, and the last line turns an early sentence into a joke. NEVER use its story (a lost alien child, a government base, a human who helps her home).
 
