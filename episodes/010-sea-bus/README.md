@@ -1,4 +1,12 @@
-# PLANNED: Our School Bus Is a Sea Monster (1 January 2027, written with hooked-story-writer)
+# 010 Our School Bus Is a Sea Monster (2 January 2027, 1:48)
+Kind: FUNNY first, EMOTIONAL from the thirteenth call. Script and engine of the story: bottom of this file (was planned/sea-bus.md).
+- `world.js` the fjord of `planned/fjord` with a higher sun, fog moods (`fog`, `mist`, `grey`: `fk` = how white, how bright) that also cover sky and sea; `world_s.js` harbour town, ferry, school island, rocky bay, seats and straps, cast. `shots.js` 84 shots. `giant.js` only adds `crest` (so that somebody can sit on the head). Also needed from `planned/fjord`: base.js, post.js, bake.mjs (run `node bake.mjs` once) and the engine.
+- Useful helpers in `shots.js`: `bus(t,opt,id)` = serpent with collar and seats, `board(t)` = 14 passengers on the moving back, `headSeat(c)` = rider between the horns, `ferry()`/`onF()` = deck that tilts with people on it, `num()` = big counter on screen (drawn in index.html), `front(r)` hides the rows in front of the camera.
+- Voice: `voice/` (new samples bram, fer, mum made with our own Kokoro voices). Words that Chatterbox swallowed: one-word shouts ("BRAM!") and "We're sinking!". Two or more words work.
+- Sound: `music_b.py`, `score_b.py` (horn of the monster, whistle) with `mkaudio.sh` of 009 and head.py/tail.py of 005.
+- Rendered at 1440x2560 with 2 workers; at 1080x1920 it was 2.1 s a picture.
+
+## Story: Our School Bus Is a Sea Monster (1 January 2027, written with hooked-story-writer)
 FOR A MORNING RUN ONLY (4:42): render at JW=1080, plan 4 to 6 hours for it. If it is not finished in time, do not schedule it.
 The owner sent two reels as examples of a hook that nobody can scroll past ("so cinematic", "unique and irresistible story that gets u hooked"): DhohPzDpe7z (spoken text was read) and DhnwfOFvM2E (not seen yet: no vidIQ credits left that day, study it first with `vidiq_watch_shortform_content`, 10 credits).
 Learned from the first one, method only: it starts in the middle of a talk, two characters joke with each other all the time, somebody makes a promise early and keeps it, each answer brings a new problem, and the last line turns an early sentence into a joke. NEVER use its story (a lost alien child, a government base, a human who helps her home).
