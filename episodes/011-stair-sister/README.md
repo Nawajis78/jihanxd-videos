@@ -1,0 +1,14 @@
+# 011 That's Not a Statue. That's My Sister. (2 January 2027, 2:08)
+Kind: EMOTIONAL (recipe "the knight with the kind eyes"): a contradiction at the start, one repeated sentence ("Back before dinner"), one object (the yellow bowl), two worlds (white and still / green and fast), and the last scene turns the first sentence round ("That is my big sister" / "This is my little brother").
+**In one sentence:** Ben's sister runs home down a mountain where one step takes a year, and after eleven years of watching her mouth he understands that she is not running home but warning the town about the avalanche behind her, which everybody takes for a pretty cloud.
+**Engine:** who: Ben, who keeps her place at the table; want: his sister back for dinner; wound: she went up for HIS kite; wall: a whole town that loves its statue and its cloud (postcards); stakes: the snow arrives with her; turn: the word is RUN; cost: his whole life, he is 64 and she is still twelve.
+**Clues:** the cloud is in the first picture and on every postcard; "his sandwich is still falling" (things fall slowly up there); the sandwich lands in the last second.
+**Unused hooks:** "My little brother is sixty-four. I am twelve." / "My uncle went up for a photo and missed nine birthdays."
+**Scores (own):** hook 5, care 5, trouble 4, surprise 5, payoff 5, freshness 4 (slow time on a mountain is an old idea; the avalanche taken for a cloud and the word that takes eleven years are ours).
+- `world.js` green valley village (houses of 008/009 as chalets), mountain with 104 steps (`W.step(s)`), `W.av(fs,tau,o)` = avalanche or harmless cloud (`deb:0`), `W.wall(k)`, `W.door(q)` round stone door, `W.season('day'|'fall'|'wint')`, `W.puffs`. `world_m.js` cast (Ben in four ages, Otto in three), kite with string and tail (`W.setKite`), table, telescope, postcards, sandwich, cakes, birds. `char_d.js` joins engine/char.js and engine/detail.js.
+- `shots.js` 80 shots. `IV(step, phase, hertime)` = Ivy frozen in the middle of a step: her own clock drives hair, cloth and kite. `S.hud` = two counters, `S.scope` = view through the telescope (both drawn in `index.html`).
+- Day and night may not flicker faster than three changes a second (viewers with photosensitive epilepsy): the first version did, it was changed.
+- `one.py .2,.8 3,7` = stills of chosen shots at chosen moments as a sheet, with number and length of the shot: the fastest way to fix framing. Write all shots against a dummy timing.json while the voice is still being made.
+- Chatterbox added a noise after "It was never a cloud.": check the loudness after the last word of each line. Two-word shouts again work better than one.
+- Needs also: engine, `../planned/fjord/base.js`. Sound: `mkaudio.sh ep11 music_s.py score.py` (script of 009, head.py and tail.py of 005). Music: Aphelion, Origami, Snowfall.
+- Rendered at 1440x2560 with 2 workers in about 3 hours 20 minutes.
