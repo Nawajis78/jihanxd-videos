@@ -21,7 +21,7 @@
 
 Rock Boy is handled in the project chat with the owner. Scheduled runs never make or schedule it. Story 002 used numbers above the head; the next story is 003 with a completely new world and no number system.
 
-NEXT STORY: the last kinds were 009 BOTH, 010 FUNNY then EMOTIONAL, 011 EMOTIONAL. So the next one should be AURA (power, ranks, payback), without snow, mountain, sea or a giant. Read "The first four seconds" in GUIDE.md before writing ANY story.
+NEXT STORY (3 Jan 2027, first run): AURA, the owner's wish of 2 January ("starts with no power or has secret powers and gets looked down by others", then he solves it). Read "Aura videos" and "The first four seconds" in GUIDE.md first. Last kinds: 009 BOTH, 010 FUNNY then EMOTIONAL, 011 EMOTIONAL. No snow, mountain, sea or giant this time. After that take turns again, not every story is aura.
 
 NEXT STORY: sea-bus.md is finished as story 010. `episodes/planned/` holds no script any more (only maps and models): think of a new one. The fjord, harbour town and serpent of 010 render at 1440 in 3 hours with 2 workers.
 

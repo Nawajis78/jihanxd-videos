@@ -136,6 +136,16 @@ HOW THEY LOOK
 - Captions: A one or two words high above the face, B small and low in the middle. Both stay off the eyes.
 FOR US: the last stories (006, 007, 008) had no power at all. About every second story should be this kind again (the owner likes humiliation, power and payback), with its own rule, power and twist. Our limits stay: no weapons used on people, no killing, no gore; power works on monsters, storms, walls and things.
 
+## Aura videos (owner, 2 January 2027: "Also sometimes make auraful video like he starts with no power or has secret powers and gets looked down by others than solves or any other plot")
+SOMETIMES, not every time: about every second or third story is AURA. Write the kind in LOG.md and take turns with EMOTIONAL, FUNNY and BOTH.
+- The heart: the hero starts with no power, or hides a power, and everybody looks down on him. Then comes a problem that nobody else can solve, and he solves it. Other plots with aura are welcome too.
+- Shapes to choose from, a different one each time: (a) he really has no power and wins with his head, his patience or his work; (b) he hides his power for a good reason, and showing it costs him something; (c) his power looks useless until exactly this problem comes; (d) he does not know it himself, only the viewer sees the signs.
+- Show HOW they look down on him in one concrete scene (his place, his job, a word they call him). Plant two small signs early that there is more in him. The viewer should know it before the others.
+- The aura moment: everyone else has tried and failed, he walks in slowly, one short calm sentence, one second of silence, ONE move, then the biggest music. Low camera, cloth in the wind, light from the move on ground and faces. He does not brag afterwards; the faces of the others tell it.
+- He solves the problem and protects people, also those who laughed. Payback is clever or funny, never cruel. No weapons used on people.
+- This theme may come back, the STORY may not: new world, new power or rule, new humiliation, new problem, new ending each time. Check the table "Used stories and endings" (001, 002, 003 and 009 are of this family). The note there that "the useless thing was secretly the strongest" is used up means: not the same twist again. It does not forbid this theme.
+- Music: Aphelion or Song Of The Forge, the full part exactly on the move.
+
 ## Commas (owner, 1 Jan 2027: "just sometimes use commas, only when necessary, rarely")
 Write voice lines, titles and descriptions in short sentences with hardly any commas. Split a sentence in two instead. Keep a comma only where the meaning or a needed breath would be lost.
 
